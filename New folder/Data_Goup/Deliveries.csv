@@ -1,0 +1,601 @@
+Delivery_ID;Sales_Order_ID;Customer_ID;Warehouse_ID;Delivery_Sequence;Shipment_Date;Expected_Delivery_Date;Actual_Delivery_Date;Transport_Mode;Carrier;Vehicle_Type;Distance_km;Total_Cases_Shipped;Total_Gross_Weight_kg;Freight_Cost_USD;POD_Capture_Method;Delivery_Status;Delay_Reason
+DEL-0001;SO-0002;CUS-0299;WH-040;1;2025-01-04;2025-01-04;2025-01-06;Road;BlueRoute Carriers;Rigid Truck 10T;838;142;1258.1;685.84;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0002;SO-0005;CUS-0192;WH-026;1;2025-01-04;2025-01-06;2025-01-05;Road;TransNova 3PL;Light Truck / Van;40;702;1404.0;70.36;Paper POD;Delivered - On Time;No Delay
+DEL-0003;SO-0011;CUS-0108;WH-016;1;2025-01-05;2025-01-09;2025-01-06;Road;Atlas Haulage;Rigid Truck 10T;135;200;440.2;187.25;Paper POD;Delivered - On Time;No Delay
+DEL-0004;SO-0012;CUS-0150;WH-020;1;2025-01-06;2025-01-07;2025-01-08;Road;Swiftline Logistics;Light Truck / Van;16;293;828.4;47.47;Electronic POD (handheld scan);Delivered - Late;Loading delay at warehouse
+DEL-0005;SO-0016;CUS-0229;WH-032;1;2025-01-06;2025-01-09;2025-01-06;Road;Own Fleet;Light Truck / Van;26;330;1650.2;47.75;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0006;SO-0020;CUS-0018;WH-004;1;2025-01-07;2025-01-08;2025-01-07;Road;Swiftline Logistics;Light Truck / Van;15;240;702.5;54.55;Paper POD;Delivered - Short Shipped;No Delay
+DEL-0007;SO-0021;CUS-0047;WH-008;1;2025-01-07;2025-01-11;2025-01-07;Road;Own Fleet;Heavy Truck (Semi-trailer);28;1155;9423.7;148.89;Paper POD;Delivered - On Time;No Delay
+DEL-0008;SO-0011;CUS-0108;WH-016;2;2025-01-08;2025-01-09;2025-01-09;Road;Own Fleet;Rigid Truck 10T;135;69;152.1;184.37;Paper POD;Delivered - On Time;No Delay
+DEL-0009;SO-0015;CUS-0046;WH-008;1;2025-01-08;2025-01-11;2025-01-11;Road;Own Fleet;Rigid Truck 10T;428;818;5604.4;450.38;Paper POD;Delivered - On Time;No Delay
+DEL-0010;SO-0017;CUS-0257;WH-036;1;2025-01-08;2025-01-11;2025-01-09;Road;TransNova 3PL;Light Truck / Van;32;371;1514.8;54.81;Paper POD;Delivered - On Time;No Delay
+DEL-0011;SO-0023;CUS-0272;WH-038;1;2025-01-08;2025-01-14;2025-01-09;Road;Own Fleet;Rigid Truck 10T;667;102;280.5;799.72;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0012;SO-0022;CUS-0169;WH-024;1;2025-01-09;2025-01-10;2025-01-09;Road;BlueRoute Carriers;Light Truck / Van;27;83;156.9;35.18;Paper POD;Delivered - On Time;No Delay
+DEL-0013;SO-0023;CUS-0272;WH-038;2;2025-01-11;2025-01-14;2025-01-12;Road;TransNova 3PL;Rigid Truck 10T;667;48;132.0;798.23;Paper POD;Delivered - On Time;No Delay
+DEL-0014;SO-0024;CUS-0162;WH-022;1;2025-01-11;2025-01-13;2025-01-14;Road;TransNova 3PL;Rigid Truck 10T;150;550;1512.5;156.16;Electronic POD (handheld scan);Delivered - Late;Customer receiving window missed
+DEL-0015;SO-0028;CUS-0225;WH-030;1;2025-01-11;2025-01-13;2025-01-11;Road;Own Fleet;Light Truck / Van;28;95;262.2;35.57;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0016;SO-0014;CUS-0042;WH-006;1;2025-01-12;2025-01-13;2025-01-13;Road;Own Fleet;Rigid Truck 10T;745;722;3541.3;688.63;Paper POD;Delivered - On Time;No Delay
+DEL-0017;SO-0029;CUS-0009;WH-002;1;2025-01-14;2025-01-14;2025-01-15;Road;BlueRoute Carriers;Rigid Truck 10T;118;30;153.5;171.34;Paper POD;Delivered - Late;Loading delay at warehouse
+DEL-0018;SO-0032;CUS-0091;WH-014;1;2025-01-14;2025-01-18;2025-01-15;Road;Atlas Haulage;Rigid Truck 10T;41;966;5773.3;140.28;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0019;SO-0037;CUS-0194;WH-026;1;2025-01-14;2025-01-18;2025-01-17;Road;BlueRoute Carriers;Rigid Truck 10T;231;340;2707.6;285.88;Paper POD;Delivered - On Time;No Delay
+DEL-0020;SO-0031;CUS-0080;WH-012;1;2025-01-15;2025-01-16;2025-01-18;Road;Own Fleet;Rigid Truck 10T;606;235;2321.8;526.32;Paper POD;Delivered - Late;Loading delay at warehouse
+DEL-0021;SO-0033;CUS-0138;WH-020;1;2025-01-15;2025-01-17;2025-01-18;Road;TransNova 3PL;Rigid Truck 10T;265;417;839.9;270.28;Paper POD;Delivered - Late;Customer receiving window missed
+DEL-0022;SO-0035;CUS-0003;WH-002;1;2025-01-16;2025-01-19;2025-01-18;Road;Atlas Haulage;Rigid Truck 10T;275;245;2640.8;368.91;Paper POD;Delivered - On Time;No Delay
+DEL-0023;SO-0036;CUS-0117;WH-015;1;2025-01-16;2025-01-18;2025-01-17;Road;Meridian Freight;Heavy Truck (Semi-trailer);109;5521;40061.8;865.93;Paper POD;Delivered - On Time;No Delay
+DEL-0024;SO-0039;CUS-0019;WH-004;1;2025-01-16;2025-01-19;2025-01-17;Road;NorthStar Distribution;Rigid Truck 10T;55;523;4411.1;141.6;Paper POD;Delivered - On Time;No Delay
+DEL-0025;SO-0043;CUS-0126;WH-018;1;2025-01-18;2025-01-18;2025-01-18;Road;Swiftline Logistics;Light Truck / Van;36;38;103.0;57.09;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0026;SO-0045;CUS-0164;WH-022;1;2025-01-18;2025-01-21;2025-01-20;Road;Atlas Haulage;Rigid Truck 10T;460;318;2512.9;400.78;Paper POD;Delivered - On Time;No Delay
+DEL-0027;SO-0014;CUS-0042;WH-006;2;2025-01-19;2025-01-13;2025-01-20;Road;BlueRoute Carriers;Rigid Truck 10T;745;587;2875.9;681.98;Paper POD;Delivered - Late;Vehicle breakdown
+DEL-0028;SO-0047;CUS-0150;WH-020;1;2025-01-19;2025-01-20;2025-01-20;Road;TransNova 3PL;Light Truck / Van;8;258;2750.0;62.89;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0029;SO-0049;CUS-0008;WH-002;1;2025-01-21;2025-01-23;2025-01-24;Road;TransNova 3PL;Rigid Truck 10T;379;7;90.3;457.8;Electronic POD (handheld scan);Delivered - Late;Driver shortage
+DEL-0030;SO-0053;CUS-0222;WH-030;1;2025-01-21;2025-01-24;2025-01-22;Road;Own Fleet;Heavy Truck (Semi-trailer);51;5658;40759.2;574.81;Paper POD;Delivered - On Time;No Delay
+DEL-0031;SO-0050;CUS-0010;WH-002;1;2025-01-23;2025-01-24;2025-01-24;Road;Own Fleet;Rigid Truck 10T;562;16;59.0;658.79;Paper POD;Delivered - On Time;No Delay
+DEL-0032;SO-0052;CUS-0131;WH-017;1;2025-01-23;2025-01-26;2025-01-23;Road;Own Fleet;Heavy Truck (Semi-trailer);15;1635;12813.4;179.55;Paper POD;Delivered - On Time;No Delay
+DEL-0033;SO-0054;CUS-0232;WH-032;1;2025-01-23;2025-01-25;2025-01-24;Road;Own Fleet;Rigid Truck 10T;560;27;239.8;371.07;Paper POD;Delivered - On Time;No Delay
+DEL-0034;SO-0059;CUS-0173;WH-024;1;2025-01-23;2025-01-25;2025-01-23;Road;Own Fleet;Light Truck / Van;40;81;591.3;44.19;Paper POD;Delivered - On Time;No Delay
+DEL-0035;SO-0056;CUS-0160;WH-022;1;2025-01-25;2025-01-26;2025-01-27;Road;BlueRoute Carriers;Rigid Truck 10T;590;25;229.4;476.33;Electronic POD (handheld scan);Delivered - Late;Severe weather
+DEL-0036;SO-0050;CUS-0010;WH-002;2;2025-01-26;2025-01-24;2025-01-30;Road;BlueRoute Carriers;Rigid Truck 10T;562;5;18.4;658.38;Paper POD;Delivered - Late;Vehicle breakdown
+DEL-0037;SO-0060;CUS-0168;WH-024;1;2025-01-26;2025-01-30;2025-01-27;Road;Own Fleet;Rigid Truck 10T;160;236;625.4;135.42;Paper POD;Delivered - On Time;No Delay
+DEL-0038;SO-0061;CUS-0201;WH-028;1;2025-01-27;2025-01-27;2025-01-27;Road;Own Fleet;Light Truck / Van;18;96;1166.6;57.89;Paper POD;Delivered - On Time;No Delay
+DEL-0039;SO-0068;CUS-0193;WH-026;1;2025-01-27;2025-01-29;2025-01-28;Road;Meridian Freight;Light Truck / Van;45;109;1412.6;73.09;Paper POD;Delivered - On Time;No Delay
+DEL-0040;SO-0064;CUS-0240;WH-032;1;2025-01-28;2025-01-29;2025-02-03;Road;Own Fleet;Rigid Truck 10T;300;63;127.9;209.22;Paper POD;Delivered - Late;Customer receiving window missed
+DEL-0041;SO-0065;CUS-0031;WH-006;1;2025-01-28;2025-02-01;2025-01-29;Road;TransNova 3PL;Rigid Truck 10T;327;857;5136.2;355.13;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0042;SO-0071;CUS-0181;WH-026;1;2025-01-28;2025-02-02;2025-02-02;Road;Swiftline Logistics;Heavy Truck (Semi-trailer);644;1058;12516.4;783.76;Paper POD;Delivered - On Time;No Delay
+DEL-0043;SO-0070;CUS-0151;WH-022;1;2025-01-29;2025-02-01;2025-02-01;Road;Atlas Haulage;Heavy Truck (Semi-trailer);522;1441;9841.5;520.98;Paper POD;Delivered - On Time;No Delay
+DEL-0044;SO-0063;CUS-0094;WH-014;1;2025-01-30;2025-01-30;2025-02-02;Road;TransNova 3PL;Light Truck / Van;45;334;887.2;73.86;Electronic POD (handheld scan);Delivered - Late;Stock shortage at warehouse
+DEL-0045;SO-0073;CUS-0073;WH-010;1;2025-01-30;2025-02-02;2025-01-31;Road;Meridian Freight;Rigid Truck 10T;78;245;705.2;101.15;Paper POD;Delivered - On Time;No Delay
+DEL-0046;SO-0074;CUS-0090;WH-012;1;2025-01-30;2025-02-02;2025-02-02;Road;Meridian Freight;Rigid Truck 10T;146;973;3987.2;182.7;Paper POD;Delivered - On Time;No Delay
+DEL-0047;SO-0069;CUS-0207;WH-028;1;2025-01-31;2025-02-01;2025-02-02;Road;Swiftline Logistics;Rigid Truck 10T;7;454;4072.4;84.13;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0048;SO-0077;CUS-0147;WH-019;1;2025-01-31;2025-02-01;2025-01-31;Road;Own Fleet;Heavy Truck (Semi-trailer);29;3253;29877.8;412.38;Paper POD;Delivered - On Time;No Delay
+DEL-0049;SO-0078;CUS-0260;WH-036;1;2025-01-31;2025-02-02;2025-02-02;Road;Meridian Freight;Light Truck / Van;15;250;1178.2;44.61;Paper POD;Delivered - On Time;No Delay
+DEL-0050;SO-0075;CUS-0093;WH-014;1;2025-02-01;2025-02-03;2025-02-02;Road;Own Fleet;Rigid Truck 10T;149;594;5092.2;248.7;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0051;SO-0082;CUS-0267;WH-035;1;2025-02-01;2025-02-07;2025-02-04;Road;BlueRoute Carriers;Rigid Truck 10T;451;1945;4360.4;402.79;Paper POD;Delivered - On Time;No Delay
+DEL-0052;SO-0081;CUS-0234;WH-032;1;2025-02-02;2025-02-04;2025-02-03;Road;Own Fleet;Rigid Truck 10T;765;39;107.9;496.48;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0053;SO-0084;CUS-0064;WH-010;1;2025-02-02;2025-02-05;2025-02-04;Road;Own Fleet;Rigid Truck 10T;893;39;100.6;765.69;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0054;SO-0083;CUS-0002;WH-002;1;2025-02-03;2025-02-08;2025-02-04;Road;Atlas Haulage;Rigid Truck 10T;688;494;5866.7;855.47;Paper POD;Delivered - On Time;No Delay
+DEL-0055;SO-0088;CUS-0148;WH-020;1;2025-02-04;2025-02-05;2025-02-07;Road;TransNova 3PL;Light Truck / Van;35;35;73.8;48.93;Paper POD;Delivered - Late;Driver shortage
+DEL-0056;SO-0092;CUS-0071;WH-009;1;2025-02-04;2025-02-11;2025-02-06;Road;Meridian Freight;Heavy Truck (Semi-trailer);295;3507;17220.2;444.85;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0057;SO-0089;CUS-0186;WH-026;1;2025-02-05;2025-02-06;2025-02-06;Road;BlueRoute Carriers;Light Truck / Van;36;60;433.8;58.55;Paper POD;Delivered - On Time;No Delay
+DEL-0058;SO-0090;CUS-0060;WH-008;1;2025-02-05;2025-02-06;2025-02-05;Road;Own Fleet;Light Truck / Van;9;840;2318.6;58.23;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0059;SO-0091;CUS-0060;WH-008;1;2025-02-05;2025-02-06;2025-02-05;Road;Meridian Freight;Light Truck / Van;37;211;1378.8;61.81;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0060;SO-0093;CUS-0075;WH-010;1;2025-02-06;2025-02-05;2025-02-06;Road;Own Fleet;Light Truck / Van;13;426;1961.5;55.37;Paper POD;Delivered - Late;Severe weather
+DEL-0061;SO-0098;CUS-0069;WH-010;1;2025-02-06;2025-02-09;2025-02-07;Road;NorthStar Distribution;Light Truck / Van;43;62;340.9;52.63;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0062;SO-0099;CUS-0107;WH-016;1;2025-02-06;2025-02-11;2025-02-08;Road;Own Fleet;Rigid Truck 10T;676;1028;2915.2;789.24;Paper POD;Delivered - On Time;No Delay
+DEL-0063;SO-0100;CUS-0197;WH-028;1;2025-02-06;2025-02-08;2025-02-06;Road;NorthStar Distribution;Light Truck / Van;31;300;2847.0;81.8;Paper POD;Delivered - On Time;No Delay
+DEL-0064;SO-0095;CUS-0181;WH-026;1;2025-02-07;2025-02-09;2025-02-08;Road;Swiftline Logistics;Rigid Truck 10T;377;764;7358.3;473.72;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0065;SO-0097;CUS-0068;WH-010;1;2025-02-08;2025-02-09;2025-02-09;Road;NorthStar Distribution;Rigid Truck 10T;147;12;25.0;151.12;Paper POD;Delivered - On Time;No Delay
+DEL-0066;SO-0101;CUS-0003;WH-002;1;2025-02-09;2025-02-11;2025-02-14;Road;Own Fleet;Rigid Truck 10T;353;201;542.2;433.72;Paper POD;Delivered - Late;Driver shortage
+DEL-0067;SO-0105;CUS-0085;WH-012;1;2025-02-09;2025-02-09;2025-02-09;Road;Crescent Transport;Light Truck / Van;5;46;132.7;31.94;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0068;SO-0107;CUS-0151;WH-022;1;2025-02-09;2025-02-13;2025-02-12;Road;Own Fleet;Heavy Truck (Semi-trailer);621;838;9102.2;588.51;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0069;SO-0111;CUS-0213;WH-030;1;2025-02-09;2025-02-12;2025-02-10;Road;Atlas Haulage;Rigid Truck 10T;65;153;391.7;68.59;Paper POD;Delivered - On Time;No Delay
+DEL-0070;SO-0112;CUS-0287;WH-040;1;2025-02-09;2025-02-12;2025-02-10;Road;NorthStar Distribution;Rigid Truck 10T;39;754;3674.8;94.78;Paper POD;Delivered - On Time;No Delay
+DEL-0071;SO-0106;CUS-0135;WH-018;1;2025-02-10;2025-02-11;2025-02-13;Road;Own Fleet;Rigid Truck 10T;570;71;687.3;613.84;Electronic POD (handheld scan);Delivered - Late;Vehicle breakdown
+DEL-0072;SO-0108;CUS-0026;WH-003;1;2025-02-10;2025-02-14;2025-02-12;Road;BlueRoute Carriers;Rigid Truck 10T;216;722;3484.5;304.12;Paper POD;Delivered - Short Shipped;No Delay
+DEL-0073;SO-0109;CUS-0136;WH-020;1;2025-02-10;2025-02-13;2025-02-11;Road;NorthStar Distribution;Rigid Truck 10T;530;149;396.3;496.13;Paper POD;Delivered - On Time;No Delay
+DEL-0074;SO-0095;CUS-0181;WH-026;2;2025-02-11;2025-02-09;2025-02-12;Road;Swiftline Logistics;Rigid Truck 10T;377;236;2268.0;422.82;Paper POD;Delivered - Late;Severe weather
+DEL-0075;SO-0115;CUS-0103;WH-014;1;2025-02-11;2025-02-14;2025-02-12;Road;Own Fleet;Rigid Truck 10T;251;196;2096.4;327.58;Paper POD;Delivered - On Time;No Delay
+DEL-0076;SO-0117;CUS-0121;WH-018;1;2025-02-12;2025-02-15;2025-02-13;Road;Crescent Transport;Rigid Truck 10T;82;128;1655.0;135.03;Paper POD;Delivered - Short Shipped;No Delay
+DEL-0077;SO-0110;CUS-0154;WH-022;1;2025-02-15;2025-02-10;2025-02-15;Road;NorthStar Distribution;Light Truck / Van;12;388;1452.5;47.0;Electronic POD (handheld scan);Delivered - Late;Stock shortage at warehouse
+DEL-0078;SO-0106;CUS-0135;WH-018;2;2025-02-17;2025-02-11;2025-02-20;Road;Swiftline Logistics;Rigid Truck 10T;570;23;222.6;609.2;Paper POD;Delivered - Late;Vehicle breakdown
+DEL-0079;SO-0130;CUS-0092;WH-014;1;2025-02-19;2025-02-24;2025-02-21;Road;Own Fleet;Rigid Truck 10T;587;751;3924.5;704.37;Paper POD;Delivered - On Time;No Delay
+DEL-0080;SO-0132;CUS-0272;WH-038;1;2025-02-19;2025-02-23;2025-02-22;Road;NorthStar Distribution;Rigid Truck 10T;234;470;949.4;315.82;Paper POD;Delivered - On Time;No Delay
+DEL-0081;SO-0121;CUS-0009;WH-002;1;2025-02-21;2025-02-19;2025-02-22;Road;Own Fleet;Rigid Truck 10T;95;33;91.6;145.42;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0082;SO-0124;CUS-0200;WH-028;1;2025-02-22;2025-02-21;2025-02-27;Road;Own Fleet;Rigid Truck 10T;898;228;2497.3;960.27;Electronic POD (handheld scan);Delivered - Late;Stock shortage at warehouse
+DEL-0083;SO-0128;CUS-0124;WH-018;1;2025-02-23;2025-02-18;2025-02-23;Road;Own Fleet;Light Truck / Van;33;203;1946.5;73.88;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0084;SO-0137;CUS-0185;WH-026;1;2025-02-23;2025-02-24;2025-02-24;Road;Own Fleet;Rigid Truck 10T;63;152;1974.5;115.93;Paper POD;Delivered - Short Shipped;No Delay
+DEL-0085;SO-0138;CUS-0252;WH-033;1;2025-02-23;2025-02-26;2025-02-26;Road;Own Fleet;Heavy Truck (Semi-trailer);35;4275;33216.5;446.78;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0086;SO-0139;CUS-0018;WH-004;1;2025-02-23;2025-02-24;2025-02-23;Road;NorthStar Distribution;Light Truck / Van;30;349;833.4;64.59;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0087;SO-0143;CUS-0245;WH-034;1;2025-02-23;2025-02-26;2025-02-26;Road;Own Fleet;Rigid Truck 10T;215;243;971.7;211.56;Paper POD;Delivered - On Time;No Delay
+DEL-0088;SO-0150;CUS-0272;WH-038;1;2025-02-27;2025-03-01;2025-03-02;Road;Own Fleet;Rigid Truck 10T;434;111;1386.4;546.79;Paper POD;Delivered - Late;Severe weather
+DEL-0089;SO-0156;CUS-0166;WH-024;1;2025-02-28;2025-03-01;2025-02-28;Road;Own Fleet;Light Truck / Van;10;431;913.7;36.65;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0090;SO-0142;CUS-0213;WH-030;1;2025-03-01;2025-02-25;2025-03-05;Road;Own Fleet;Rigid Truck 10T;143;97;207.6;116.51;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0091;SO-0158;CUS-0170;WH-024;1;2025-03-01;2025-03-01;2025-03-01;Road;NorthStar Distribution;Light Truck / Van;6;250;705.1;33.12;Paper POD;Delivered - On Time;No Delay
+DEL-0092;SO-0151;CUS-0291;WH-040;1;2025-03-02;2025-02-28;2025-03-05;Road;Own Fleet;Rigid Truck 10T;809;9;22.2;651.15;Electronic POD (handheld scan);Delivered - Late;Stock shortage at warehouse
+DEL-0093;SO-0160;CUS-0095;WH-014;1;2025-03-02;2025-03-02;2025-03-02;Road;Own Fleet;Light Truck / Van;30;221;583.6;62.1;Paper POD;Delivered - On Time;No Delay
+DEL-0094;SO-0163;CUS-0107;WH-016;1;2025-03-02;2025-03-08;2025-03-03;Road;NorthStar Distribution;Rigid Truck 10T;477;1232;4031.2;588.07;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0095;SO-0165;CUS-0274;WH-038;1;2025-03-03;2025-03-06;2025-03-03;Road;Swiftline Logistics;Light Truck / Van;14;361;1078.6;60.64;Paper POD;Delivered - On Time;No Delay
+DEL-0096;SO-0166;CUS-0286;WH-040;1;2025-03-05;2025-03-08;2025-03-06;Road;Crescent Transport;Rigid Truck 10T;118;1156;8884.7;207.71;Paper POD;Delivered - On Time;No Delay
+DEL-0097;SO-0169;CUS-0167;WH-024;1;2025-03-06;2025-03-10;2025-03-10;Road;Own Fleet;Rigid Truck 10T;297;382;4770.5;266.99;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0098;SO-0160;CUS-0095;WH-014;2;2025-03-09;2025-03-02;2025-03-09;Road;Own Fleet;Light Truck / Van;30;174;459.4;60.85;Paper POD;Delivered - Late;Driver shortage
+DEL-0099;SO-0173;CUS-0041;WH-005;1;2025-03-11;2025-03-15;2025-03-13;Road;TransNova 3PL;Rigid Truck 10T;158;1914;5131.1;213.8;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0100;SO-0176;CUS-0028;WH-004;1;2025-03-12;2025-03-14;2025-03-13;Road;Own Fleet;Rigid Truck 10T;720;188;727.4;814.31;Paper POD;Delivered - On Time;No Delay
+DEL-0101;SO-0179;CUS-0069;WH-010;1;2025-03-12;2025-03-14;2025-03-13;Road;Crescent Transport;Rigid Truck 10T;139;46;362.8;147.92;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0102;SO-0183;CUS-0031;WH-006;1;2025-03-13;2025-03-17;2025-03-16;Road;TransNova 3PL;Rigid Truck 10T;740;367;928.5;658.33;Paper POD;Delivered - Short Shipped;No Delay
+DEL-0103;SO-0187;CUS-0170;WH-024;1;2025-03-13;2025-03-16;2025-03-13;Road;Atlas Haulage;Rigid Truck 10T;22;233;3425.1;72.64;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0104;SO-0177;CUS-0028;WH-004;1;2025-03-14;2025-03-14;2025-03-15;Road;Own Fleet;Rigid Truck 10T;877;370;1628.2;990.84;Electronic POD (handheld scan);Delivered - Late;Stock shortage at warehouse
+DEL-0105;SO-0178;CUS-0068;WH-010;1;2025-03-14;2025-03-13;2025-03-15;Road;Own Fleet;Rigid Truck 10T;67;8;104.3;86.09;Electronic POD (handheld scan);Delivered - Late;Stock shortage at warehouse
+DEL-0106;SO-0180;CUS-0196;WH-028;1;2025-03-14;2025-03-16;2025-03-16;Road;Own Fleet;Rigid Truck 10T;421;331;724.9;465.07;Paper POD;Delivered - On Time;No Delay
+DEL-0107;SO-0182;CUS-0013;WH-002;1;2025-03-14;2025-03-14;2025-03-14;Road;Own Fleet;Light Truck / Van;40;66;137.6;65.38;Paper POD;Delivered - On Time;No Delay
+DEL-0108;SO-0185;CUS-0124;WH-018;1;2025-03-15;2025-03-14;2025-03-16;Road;Own Fleet;Light Truck / Van;38;55;257.6;59.72;Electronic POD (handheld scan);Delivered - Late;Traffic / route congestion
+DEL-0109;SO-0189;CUS-0047;WH-008;1;2025-03-15;2025-03-18;2025-03-15;Road;Own Fleet;Light Truck / Van;29;305;786.9;52.18;Paper POD;Delivered - On Time;No Delay
+DEL-0110;SO-0190;CUS-0231;WH-032;1;2025-03-15;2025-03-16;2025-03-15;Road;Own Fleet;Light Truck / Van;23;43;271.6;32.95;Paper POD;Delivered - On Time;No Delay
+DEL-0111;SO-0191;CUS-0298;WH-040;1;2025-03-17;2025-03-20;2025-03-20;Road;Swiftline Logistics;Rigid Truck 10T;860;100;254.0;692.74;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0112;SO-0185;CUS-0124;WH-018;2;2025-03-18;2025-03-14;2025-03-18;Road;Own Fleet;Light Truck / Van;38;22;100.0;58.15;Paper POD;Delivered - Late;Loading delay at warehouse
+DEL-0113;SO-0192;CUS-0129;WH-018;1;2025-03-18;2025-03-20;2025-03-20;Road;Own Fleet;Rigid Truck 10T;602;78;191.4;640.92;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0114;SO-0193;CUS-0137;WH-020;1;2025-03-18;2025-03-23;2025-03-20;Road;Own Fleet;Rigid Truck 10T;742;1191;4936.3;725.76;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0115;SO-0196;CUS-0120;WH-016;1;2025-03-18;2025-03-19;2025-03-18;Road;Swiftline Logistics;Light Truck / Van;12;193;518.5;50.97;Paper POD;Delivered - On Time;No Delay
+DEL-0116;SO-0194;CUS-0199;WH-028;1;2025-03-19;2025-03-22;2025-03-21;Road;TransNova 3PL;Rigid Truck 10T;331;408;3052.3;398.25;Paper POD;Delivered - On Time;No Delay
+DEL-0117;SO-0188;CUS-0061;WH-010;1;2025-03-20;2025-03-18;2025-03-22;Road;Own Fleet;Rigid Truck 10T;680;681;5553.2;644.96;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0118;SO-0195;CUS-0062;WH-010;1;2025-03-20;2025-03-20;2025-03-20;Road;NorthStar Distribution;Rigid Truck 10T;15;439;5499.1;97.25;Paper POD;Delivered - On Time;No Delay
+DEL-0119;SO-0199;CUS-0002;WH-002;1;2025-03-21;2025-03-24;2025-03-24;Road;Swiftline Logistics;Rigid Truck 10T;152;758;2058.4;227.78;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0120;SO-0202;CUS-0286;WH-040;1;2025-03-21;2025-03-24;2025-03-22;Road;Own Fleet;Rigid Truck 10T;106;369;991.7;119.54;Paper POD;Delivered - Short Shipped;No Delay
+DEL-0121;SO-0200;CUS-0182;WH-026;1;2025-03-22;2025-03-24;2025-03-22;Road;NorthStar Distribution;Light Truck / Van;20;843;2232.9;68.09;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0122;SO-0203;CUS-0292;WH-040;1;2025-03-24;2025-03-24;2025-03-25;Road;Own Fleet;Rigid Truck 10T;439;31;273.7;368.77;Electronic POD (handheld scan);Delivered - Late;Stock shortage at warehouse
+DEL-0123;SO-0207;CUS-0207;WH-028;1;2025-03-24;2025-03-27;2025-03-24;Road;Own Fleet;Rigid Truck 10T;18;651;7200.1;126.42;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0124;SO-0208;CUS-0118;WH-016;1;2025-03-26;2025-03-27;2025-03-29;Road;Own Fleet;Rigid Truck 10T;117;214;1123.4;174.87;Paper POD;Delivered - Late;Vehicle breakdown
+DEL-0125;SO-0216;CUS-0268;WH-036;1;2025-03-26;2025-03-30;2025-03-28;Road;TransNova 3PL;Rigid Truck 10T;376;310;3198.0;335.89;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0126;SO-0210;CUS-0093;WH-014;1;2025-03-27;2025-03-28;2025-03-31;Road;Own Fleet;Rigid Truck 10T;102;70;219.8;149.83;Paper POD;Delivered - Late;Loading delay at warehouse
+DEL-0127;SO-0215;CUS-0166;WH-024;1;2025-03-27;2025-03-28;2025-03-27;Road;TransNova 3PL;Heavy Truck (Semi-trailer);24;1051;13132.7;171.03;Paper POD;Delivered - On Time;No Delay
+DEL-0128;SO-0212;CUS-0097;WH-014;1;2025-03-28;2025-03-29;2025-03-29;Road;Own Fleet;Light Truck / Van;58;66;333.6;75.89;Paper POD;Delivered - On Time;No Delay
+DEL-0129;SO-0213;CUS-0120;WH-016;1;2025-03-28;2025-03-28;2025-03-28;Road;Own Fleet;Light Truck / Van;13;141;301.7;49.38;Paper POD;Delivered - On Time;No Delay
+DEL-0130;SO-0220;CUS-0151;WH-022;1;2025-03-28;2025-04-02;2025-04-03;Road;Own Fleet;Rigid Truck 10T;295;765;5550.8;306.28;Paper POD;Delivered - Late;Traffic / route congestion
+DEL-0131;SO-0219;CUS-0128;WH-018;1;2025-03-30;2025-03-31;2025-04-02;Road;Own Fleet;Rigid Truck 10T;595;42;565.5;637.65;Electronic POD (handheld scan);Delivered - Late;Customer receiving window missed
+DEL-0132;SO-0223;CUS-0032;WH-006;1;2025-03-30;2025-04-03;2025-03-31;Road;Own Fleet;Rigid Truck 10T;139;313;995.3;156.56;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0133;SO-0208;CUS-0118;WH-016;2;2025-03-31;2025-03-27;2025-04-01;Road;Own Fleet;Rigid Truck 10T;117;105;556.1;169.2;Paper POD;Delivered - Late;Severe weather
+DEL-0134;SO-0226;CUS-0272;WH-038;1;2025-03-31;2025-04-04;2025-04-01;Road;Own Fleet;Rigid Truck 10T;599;133;282.0;722.69;Paper POD;Delivered - On Time;No Delay
+DEL-0135;SO-0229;CUS-0294;WH-040;1;2025-04-01;2025-04-02;2025-04-02;Road;Swiftline Logistics;Rigid Truck 10T;264;22;213.2;233.41;Paper POD;Delivered - On Time;No Delay
+DEL-0136;SO-0232;CUS-0123;WH-018;1;2025-04-01;2025-04-06;2025-04-03;Road;Atlas Haulage;Rigid Truck 10T;537;51;793.1;581.87;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0137;SO-0233;CUS-0239;WH-032;1;2025-04-02;2025-04-02;2025-04-02;Road;Own Fleet;Light Truck / Van;19;127;1668.8;45.57;Paper POD;Delivered - On Time;No Delay
+DEL-0138;SO-0236;CUS-0063;WH-010;1;2025-04-04;2025-04-07;2025-04-09;Road;Atlas Haulage;Rigid Truck 10T;873;190;1372.0;761.94;Paper POD;Delivered - Short Shipped;Customer receiving window missed
+DEL-0139;SO-0239;CUS-0262;WH-036;1;2025-04-04;2025-04-07;2025-04-07;Road;TransNova 3PL;Rigid Truck 10T;662;27;186.3;516.56;Paper POD;Delivered - On Time;No Delay
+DEL-0140;SO-0240;CUS-0183;WH-026;1;2025-04-05;2025-04-10;2025-04-08;Road;Own Fleet;Rigid Truck 10T;759;297;1833.7;788.25;Paper POD;Delivered - On Time;No Delay
+DEL-0141;SO-0241;CUS-0050;WH-008;1;2025-04-06;2025-04-11;2025-04-08;Road;Own Fleet;Rigid Truck 10T;353;614;1901.0;349.66;Paper POD;Delivered - On Time;No Delay
+DEL-0142;SO-0242;CUS-0081;WH-012;1;2025-04-07;2025-04-09;2025-04-10;Road;Own Fleet;Rigid Truck 10T;689;54;136.8;569.47;Paper POD;Delivered - Late;Driver shortage
+DEL-0143;SO-0243;CUS-0096;WH-014;1;2025-04-07;2025-04-10;2025-04-08;Road;Crescent Transport;Rigid Truck 10T;133;32;309.8;183.81;Paper POD;Delivered - On Time;No Delay
+DEL-0144;SO-0248;CUS-0237;WH-031;1;2025-04-08;2025-04-13;2025-04-10;Road;Meridian Freight;Heavy Truck (Semi-trailer);687;4094;26461.5;1158.98;Paper POD;Delivered - On Time;No Delay
+DEL-0145;SO-0246;CUS-0087;WH-012;1;2025-04-09;2025-04-12;2025-04-11;Road;Swiftline Logistics;Rigid Truck 10T;167;1435;3163.6;190.91;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0146;SO-0251;CUS-0019;WH-004;1;2025-04-10;2025-04-12;2025-04-11;Road;Meridian Freight;Rigid Truck 10T;82;247;1326.5;139.56;Paper POD;Delivered - On Time;No Delay
+DEL-0147;SO-0249;CUS-0031;WH-006;1;2025-04-11;2025-04-15;2025-04-13;Road;Swiftline Logistics;Rigid Truck 10T;152;503;6600.5;223.48;Paper POD;Delivered - On Time;No Delay
+DEL-0148;SO-0250;CUS-0182;WH-026;1;2025-04-11;2025-04-11;2025-04-11;Road;Own Fleet;Heavy Truck (Semi-trailer);10;921;10104.9;145.93;Paper POD;Delivered - On Time;No Delay
+DEL-0149;SO-0252;CUS-0048;WH-008;1;2025-04-11;2025-04-15;2025-04-12;Road;Swiftline Logistics;Rigid Truck 10T;697;456;1360.2;636.37;Paper POD;Delivered - On Time;No Delay
+DEL-0150;SO-0255;CUS-0216;WH-030;1;2025-04-11;2025-04-14;2025-04-12;Road;BlueRoute Carriers;Rigid Truck 10T;81;88;516.6;80.04;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0151;SO-0262;CUS-0254;WH-034;1;2025-04-12;2025-04-14;2025-04-12;Road;Crescent Transport;Light Truck / Van;37;176;1194.7;57.35;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0152;SO-0254;CUS-0184;WH-026;1;2025-04-13;2025-04-13;2025-04-15;Road;Crescent Transport;Light Truck / Van;39;165;1572.4;71.52;Electronic POD (handheld scan);Delivered - Late;Vehicle breakdown
+DEL-0153;SO-0257;CUS-0060;WH-008;1;2025-04-13;2025-04-14;2025-04-13;Road;Atlas Haulage;Light Truck / Van;18;334;2108.6;60.3;Paper POD;Delivered - On Time;No Delay
+DEL-0154;SO-0258;CUS-0087;WH-012;1;2025-04-13;2025-04-19;2025-04-14;Road;BlueRoute Carriers;Rigid Truck 10T;770;1272;2740.7;658.95;Paper POD;Delivered - On Time;No Delay
+DEL-0155;SO-0263;CUS-0091;WH-014;1;2025-04-13;2025-04-18;2025-04-14;Road;Meridian Freight;Rigid Truck 10T;143;252;519.1;196.57;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0156;SO-0264;CUS-0116;WH-015;1;2025-04-13;2025-04-16;2025-04-14;Road;NorthStar Distribution;Rigid Truck 10T;140;1002;2911.5;217.3;Paper POD;Delivered - On Time;No Delay
+DEL-0157;SO-0265;CUS-0210;WH-028;1;2025-04-13;2025-04-16;2025-04-18;Road;Meridian Freight;Rigid Truck 10T;815;698;4879.0;901.01;Paper POD;Delivered - Late;Vehicle breakdown
+DEL-0158;SO-0256;CUS-0046;WH-008;1;2025-04-14;2025-04-17;2025-04-17;Road;Own Fleet;Rigid Truck 10T;198;639;1603.5;215.06;Paper POD;Delivered - On Time;No Delay
+DEL-0159;SO-0266;CUS-0236;WH-032;1;2025-04-14;2025-04-19;2025-04-15;Road;Swiftline Logistics;Heavy Truck (Semi-trailer);732;1878;13429.7;609.3;Paper POD;Delivered - On Time;No Delay
+DEL-0160;SO-0246;CUS-0087;WH-012;2;2025-04-15;2025-04-12;2025-04-17;Road;Own Fleet;Rigid Truck 10T;167;374;824.5;167.52;Paper POD;Delivered - Late;Severe weather
+DEL-0161;SO-0276;CUS-0285;WH-038;1;2025-04-15;2025-04-19;2025-04-18;Road;Own Fleet;Rigid Truck 10T;440;258;485.0;544.57;Paper POD;Delivered - On Time;No Delay
+DEL-0162;SO-0260;CUS-0094;WH-014;1;2025-04-16;2025-04-14;2025-04-17;Road;Own Fleet;Rigid Truck 10T;73;331;1050.7;127.2;Electronic POD (handheld scan);Delivered - Late;Stock shortage at warehouse
+DEL-0163;SO-0272;CUS-0089;WH-012;1;2025-04-16;2025-04-17;2025-04-16;Road;Atlas Haulage;Light Truck / Van;18;129;982.4;45.99;Paper POD;Delivered - On Time;No Delay
+DEL-0164;SO-0273;CUS-0106;WH-016;1;2025-04-16;2025-04-19;2025-04-18;Road;NorthStar Distribution;Rigid Truck 10T;281;256;652.0;345.15;Paper POD;Delivered - Short Shipped;No Delay
+DEL-0165;SO-0257;CUS-0060;WH-008;2;2025-04-17;2025-04-14;2025-04-17;Road;Own Fleet;Light Truck / Van;18;203;1288.3;52.1;Electronic POD (handheld scan);Delivered - Late;Vehicle breakdown
+DEL-0166;SO-0271;CUS-0054;WH-008;1;2025-04-17;2025-04-17;2025-04-17;Road;Crescent Transport;Light Truck / Van;30;9;21.2;44.99;Paper POD;Delivered - On Time;No Delay
+DEL-0167;SO-0277;CUS-0001;WH-002;1;2025-04-18;2025-04-23;2025-04-21;Road;TransNova 3PL;Rigid Truck 10T;677;1312;3723.9;821.94;Paper POD;Delivered - On Time;No Delay
+DEL-0168;SO-0280;CUS-0197;WH-028;1;2025-04-18;2025-04-21;2025-04-18;Road;Meridian Freight;Rigid Truck 10T;9;346;4529.1;90.7;Paper POD;Delivered - On Time;No Delay
+DEL-0169;SO-0282;CUS-0241;WH-034;1;2025-04-19;2025-04-23;2025-04-20;Road;Own Fleet;Rigid Truck 10T;35;332;5149.3;108.8;Paper POD;Delivered - On Time;No Delay
+DEL-0170;SO-0287;CUS-0234;WH-032;1;2025-04-19;2025-04-23;2025-04-22;Road;Meridian Freight;Rigid Truck 10T;900;12;38.0;579.24;Paper POD;Delivered - On Time;No Delay
+DEL-0171;SO-0281;CUS-0219;WH-030;1;2025-04-20;2025-04-21;2025-04-23;Road;Own Fleet;Rigid Truck 10T;880;13;47.7;585.12;Paper POD;Delivered - Late;Loading delay at warehouse
+DEL-0172;SO-0285;CUS-0081;WH-012;1;2025-04-20;2025-04-23;2025-04-21;Road;Atlas Haulage;Rigid Truck 10T;164;59;173.7;158.66;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0173;SO-0284;CUS-0049;WH-008;1;2025-04-21;2025-04-22;2025-04-22;Road;Swiftline Logistics;Rigid Truck 10T;73;346;3231.2;125.18;Electronic POD (handheld scan);Delivered - Short Shipped;No Delay
+DEL-0174;SO-0286;CUS-0155;WH-022;1;2025-04-21;2025-04-20;2025-04-21;Road;Crescent Transport;Light Truck / Van;7;75;968.5;40.09;Electronic POD (handheld scan);Delivered - Late;Customer receiving window missed
+DEL-0175;SO-0289;CUS-0079;WH-012;1;2025-04-21;2025-04-25;2025-04-24;Road;Own Fleet;Rigid Truck 10T;627;355;1078.3;530.33;Paper POD;Delivered - Short Shipped;No Delay
+DEL-0176;SO-0292;CUS-0121;WH-018;1;2025-04-22;2025-04-24;2025-04-24;Road;Own Fleet;Rigid Truck 10T;114;500;4450.0;195.01;Paper POD;Delivered - On Time;No Delay
+DEL-0177;SO-0294;CUS-0048;WH-008;1;2025-04-22;2025-04-25;2025-04-26;Road;Crescent Transport;Rigid Truck 10T;598;383;1042.4;549.13;Paper POD;Delivered - Late;Vehicle breakdown
+DEL-0178;SO-0298;CUS-0051;WH-008;1;2025-04-23;2025-04-26;2025-04-24;Road;Own Fleet;Light Truck / Van;34;58;223.3;48.86;Paper POD;Delivered - Short Shipped;No Delay
+DEL-0179;SO-0295;CUS-0110;WH-016;1;2025-04-24;2025-04-26;2025-04-25;Road;Own Fleet;Rigid Truck 10T;94;350;2226.5;161.36;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0180;SO-0300;CUS-0197;WH-028;1;2025-04-24;2025-04-27;2025-04-27;Road;Own Fleet;Light Truck / Van;17;482;1180.9;57.49;Paper POD;Delivered - On Time;No Delay
+DEL-0181;SO-0303;CUS-0152;WH-022;1;2025-04-24;2025-04-30;2025-04-25;Road;Own Fleet;Rigid Truck 10T;320;657;2619.0;295.89;Paper POD;Delivered - On Time;No Delay
+DEL-0182;SO-0299;CUS-0120;WH-016;1;2025-04-25;2025-04-24;2025-04-25;Road;Meridian Freight;Rigid Truck 10T;9;353;3078.5;79.19;Paper POD;Delivered - Late;Customer receiving window missed
+DEL-0183;SO-0304;CUS-0152;WH-022;1;2025-04-25;2025-04-29;2025-04-28;Road;Atlas Haulage;Rigid Truck 10T;269;101;214.1;233.24;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0184;SO-0305;CUS-0098;WH-014;1;2025-04-25;2025-04-28;2025-04-27;Road;NorthStar Distribution;Rigid Truck 10T;637;99;484.8;723.33;Paper POD;Delivered - On Time;No Delay
+DEL-0185;SO-0307;CUS-0243;WH-034;1;2025-04-27;2025-04-29;2025-05-01;Road;NorthStar Distribution;Rigid Truck 10T;438;199;1334.6;394.26;Paper POD;Delivered - Late;Driver shortage
+DEL-0186;SO-0312;CUS-0105;WH-014;1;2025-05-01;2025-05-02;2025-05-02;Road;Own Fleet;Rigid Truck 10T;89;263;782.5;141.59;Paper POD;Delivered - On Time;No Delay
+DEL-0187;SO-0317;CUS-0155;WH-022;1;2025-05-01;2025-05-02;2025-05-01;Road;Own Fleet;Light Truck / Van;16;384;2082.8;54.95;Paper POD;Delivered - On Time;No Delay
+DEL-0188;SO-0318;CUS-0258;WH-036;1;2025-05-01;2025-05-03;2025-05-01;Road;NorthStar Distribution;Light Truck / Van;27;200;1380.0;51.45;Paper POD;Delivered - On Time;No Delay
+DEL-0189;SO-0315;CUS-0194;WH-026;1;2025-05-02;2025-05-04;2025-05-03;Road;Atlas Haulage;Rigid Truck 10T;593;126;1187.9;621.1;Paper POD;Delivered - On Time;No Delay
+DEL-0190;SO-0321;CUS-0174;WH-024;1;2025-05-03;2025-05-05;2025-05-06;Road;Atlas Haulage;Rigid Truck 10T;677;39;92.7;470.18;Paper POD;Delivered - Late;Customer receiving window missed
+DEL-0191;SO-0324;CUS-0075;WH-010;1;2025-05-04;2025-05-05;2025-05-04;Road;Own Fleet;Light Truck / Van;6;312;584.9;38.46;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0192;SO-0326;CUS-0285;WH-038;1;2025-05-04;2025-05-07;2025-05-05;Road;Own Fleet;Rigid Truck 10T;858;222;1412.3;1027.44;Paper POD;Delivered - On Time;No Delay
+DEL-0193;SO-0329;CUS-0155;WH-022;1;2025-05-04;2025-05-05;2025-05-04;Road;Own Fleet;Rigid Truck 10T;38;486;3153.9;87.82;Paper POD;Delivered - On Time;No Delay
+DEL-0194;SO-0323;CUS-0035;WH-006;1;2025-05-05;2025-05-06;2025-05-06;Road;Own Fleet;Rigid Truck 10T;850;311;1951.8;760.52;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0195;SO-0331;CUS-0152;WH-022;1;2025-05-06;2025-05-11;2025-05-07;Road;Atlas Haulage;Rigid Truck 10T;843;469;4174.1;707.24;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0196;SO-0330;CUS-0127;WH-018;1;2025-05-07;2025-05-08;2025-05-08;Road;Crescent Transport;Rigid Truck 10T;603;13;127.4;641.28;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0197;SO-0325;CUS-0098;WH-014;1;2025-05-08;2025-05-06;2025-05-11;Road;TransNova 3PL;Rigid Truck 10T;211;47;288.1;266.82;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0198;SO-0332;CUS-0237;WH-031;1;2025-05-08;2025-05-13;2025-05-10;Road;Crescent Transport;Rigid Truck 10T;772;1262;4647.7;546.21;Paper POD;Delivered - On Time;No Delay
+DEL-0199;SO-0328;CUS-0065;WH-010;1;2025-05-09;2025-05-08;2025-05-10;Road;NorthStar Distribution;Rigid Truck 10T;236;272;3295.3;257.05;Electronic POD (handheld scan);Delivered - Late;Stock shortage at warehouse
+DEL-0200;SO-0335;CUS-0062;WH-010;1;2025-05-09;2025-05-10;2025-05-09;Road;Crescent Transport;Light Truck / Van;38;309;686.0;53.83;Paper POD;Delivered - On Time;No Delay
+DEL-0201;SO-0330;CUS-0127;WH-018;2;2025-05-10;2025-05-08;2025-05-11;Road;Own Fleet;Rigid Truck 10T;603;8;78.4;640.79;Electronic POD (handheld scan);Delivered - Late;Vehicle breakdown
+DEL-0202;SO-0337;CUS-0177;WH-023;1;2025-05-10;2025-05-11;2025-05-11;Road;Meridian Freight;Rigid Truck 10T;32;1295;6230.2;107.27;Paper POD;Delivered - On Time;No Delay
+DEL-0203;SO-0323;CUS-0035;WH-006;2;2025-05-11;2025-05-06;2025-05-12;Road;NorthStar Distribution;Rigid Truck 10T;850;146;913.3;750.13;Electronic POD (handheld scan);Delivered - Late;Vehicle breakdown
+DEL-0204;SO-0341;CUS-0125;WH-018;1;2025-05-11;2025-05-14;2025-05-13;Road;Own Fleet;Rigid Truck 10T;797;180;606.1;840.26;Paper POD;Delivered - On Time;No Delay
+DEL-0205;SO-0342;CUS-0241;WH-034;1;2025-05-11;2025-05-13;2025-05-12;Road;Atlas Haulage;Rigid Truck 10T;103;328;4391.9;155.83;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0206;SO-0343;CUS-0126;WH-018;1;2025-05-11;2025-05-11;2025-05-11;Road;Atlas Haulage;Light Truck / Van;10;35;394.8;45.81;Paper POD;Delivered - On Time;No Delay
+DEL-0207;SO-0334;CUS-0019;WH-004;1;2025-05-12;2025-05-12;2025-05-13;Road;Swiftline Logistics;Light Truck / Van;34;236;682.5;65.41;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0208;SO-0340;CUS-0044;WH-006;1;2025-05-13;2025-05-11;2025-05-14;Road;Meridian Freight;Rigid Truck 10T;117;7;70.6;128.92;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0209;SO-0345;CUS-0126;WH-018;1;2025-05-13;2025-05-13;2025-05-13;Road;Own Fleet;Light Truck / Van;11;50;375.1;46.16;Paper POD;Delivered - On Time;No Delay
+DEL-0210;SO-0346;CUS-0149;WH-020;1;2025-05-13;2025-05-14;2025-05-13;Road;Own Fleet;Light Truck / Van;24;231;2114.6;64.12;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0211;SO-0350;CUS-0267;WH-035;1;2025-05-13;2025-05-20;2025-05-14;Road;Swiftline Logistics;Rigid Truck 10T;620;668;6305.9;546.8;Paper POD;Delivered - On Time;No Delay
+DEL-0212;SO-0348;CUS-0230;WH-032;1;2025-05-14;2025-05-18;2025-05-16;Road;Swiftline Logistics;Rigid Truck 10T;831;22;150.3;537.71;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0213;SO-0349;CUS-0257;WH-036;1;2025-05-14;2025-05-18;2025-05-15;Road;TransNova 3PL;Rigid Truck 10T;63;450;5855.3;131.78;Paper POD;Delivered - On Time;No Delay
+DEL-0214;SO-0353;CUS-0169;WH-024;1;2025-05-14;2025-05-17;2025-05-14;Road;Own Fleet;Light Truck / Van;9;183;1412.8;41.28;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0215;SO-0351;CUS-0143;WH-020;1;2025-05-15;2025-05-15;2025-05-15;Road;TransNova 3PL;Light Truck / Van;21;80;402.1;45.58;Paper POD;Delivered - On Time;No Delay
+DEL-0216;SO-0356;CUS-0139;WH-020;1;2025-05-16;2025-05-20;2025-05-19;Road;Atlas Haulage;Rigid Truck 10T;881;163;430.3;801.49;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0217;SO-0340;CUS-0044;WH-006;2;2025-05-18;2025-05-11;2025-05-19;Road;Own Fleet;Rigid Truck 10T;117;5;50.5;128.72;Paper POD;Delivered - Late;Traffic / route congestion
+DEL-0218;SO-0361;CUS-0243;WH-034;1;2025-05-18;2025-05-21;2025-05-20;Road;Own Fleet;Rigid Truck 10T;155;324;1684.4;170.51;Paper POD;Delivered - On Time;No Delay
+DEL-0219;SO-0363;CUS-0017;WH-004;1;2025-05-18;2025-05-24;2025-05-20;Road;Own Fleet;Rigid Truck 10T;880;482;1071.4;988.47;Paper POD;Delivered - On Time;No Delay
+DEL-0220;SO-0362;CUS-0256;WH-036;1;2025-05-19;2025-05-19;2025-05-19;Road;Own Fleet;Light Truck / Van;11;745;2793.2;59.15;Paper POD;Delivered - On Time;No Delay
+DEL-0221;SO-0366;CUS-0158;WH-022;1;2025-05-21;2025-05-23;2025-05-24;Road;TransNova 3PL;Rigid Truck 10T;281;75;361.4;243.79;Paper POD;Delivered - Late;Traffic / route congestion
+DEL-0222;SO-0368;CUS-0273;WH-038;1;2025-05-21;2025-05-20;2025-05-21;Road;Swiftline Logistics;Light Truck / Van;22;27;74.8;55.54;Paper POD;Delivered - Late;Loading delay at warehouse
+DEL-0223;SO-0370;CUS-0174;WH-024;1;2025-05-22;2025-05-24;2025-05-25;Road;Own Fleet;Rigid Truck 10T;640;51;551.7;450.43;Electronic POD (handheld scan);Delivered - Late;Customer receiving window missed
+DEL-0224;SO-0374;CUS-0126;WH-018;1;2025-05-24;2025-05-25;2025-05-24;Road;Own Fleet;Light Truck / Van;16;54;431.5;49.45;Paper POD;Delivered - On Time;No Delay
+DEL-0225;SO-0369;CUS-0081;WH-012;1;2025-05-25;2025-05-23;2025-05-27;Road;TransNova 3PL;Rigid Truck 10T;713;17;40.1;587.3;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0226;SO-0377;CUS-0077;WH-012;1;2025-05-26;2025-05-30;2025-05-27;Road;Own Fleet;Rigid Truck 10T;854;292;671.6;704.05;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0227;SO-0378;CUS-0190;WH-026;1;2025-05-26;2025-05-29;2025-06-01;Road;Own Fleet;Rigid Truck 10T;430;57;263.2;454.07;Paper POD;Delivered - Late;Customer receiving window missed
+DEL-0228;SO-0381;CUS-0287;WH-040;1;2025-05-26;2025-05-29;2025-05-30;Road;Own Fleet;Rigid Truck 10T;96;733;1706.3;118.98;Electronic POD (handheld scan);Delivered - Late;Vehicle breakdown
+DEL-0229;SO-0376;CUS-0268;WH-036;1;2025-05-27;2025-05-29;2025-05-28;Road;TransNova 3PL;Rigid Truck 10T;567;255;1499.2;459.67;Paper POD;Delivered - On Time;No Delay
+DEL-0230;SO-0380;CUS-0221;WH-029;1;2025-05-27;2025-06-01;2025-05-28;Road;TransNova 3PL;Heavy Truck (Semi-trailer);532;1832;23687.8;962.11;Paper POD;Delivered - On Time;No Delay
+DEL-0231;SO-0382;CUS-0089;WH-012;1;2025-05-29;2025-05-29;2025-05-29;Road;TransNova 3PL;Light Truck / Van;31;118;1052.6;52.25;Paper POD;Delivered - On Time;No Delay
+DEL-0232;SO-0383;CUS-0250;WH-034;1;2025-05-29;2025-05-29;2025-05-29;Road;Own Fleet;Light Truck / Van;19;69;487.8;42.4;Paper POD;Delivered - On Time;No Delay
+DEL-0233;SO-0386;CUS-0002;WH-002;1;2025-05-29;2025-06-04;2025-06-01;Road;Swiftline Logistics;Rigid Truck 10T;728;306;3101.0;871.81;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0234;SO-0390;CUS-0217;WH-030;1;2025-05-29;2025-06-02;2025-05-31;Road;Own Fleet;Rigid Truck 10T;721;37;79.0;483.99;Electronic POD (handheld scan);Delivered - Short Shipped;No Delay
+DEL-0235;SO-0384;CUS-0011;WH-001;1;2025-05-30;2025-06-03;2025-05-31;Road;BlueRoute Carriers;Rigid Truck 10T;65;1967;7033.7;181.84;Paper POD;Delivered - On Time;No Delay
+DEL-0236;SO-0385;CUS-0183;WH-026;1;2025-05-30;2025-05-31;2025-06-01;Road;Own Fleet;Rigid Truck 10T;442;126;304.9;466.11;Paper POD;Delivered - Late;Driver shortage
+DEL-0237;SO-0396;CUS-0273;WH-038;1;2025-05-30;2025-06-02;2025-05-31;Road;Own Fleet;Light Truck / Van;14;206;544.1;55.29;Paper POD;Delivered - On Time;No Delay
+DEL-0238;SO-0388;CUS-0132;WH-018;1;2025-05-31;2025-06-04;2025-06-03;Road;Meridian Freight;Rigid Truck 10T;332;1106;2532.7;394.06;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0239;SO-0395;CUS-0222;WH-030;1;2025-05-31;2025-06-04;2025-06-02;Road;Own Fleet;Light Truck / Van;32;990;2108.7;55.42;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0240;SO-0400;CUS-0159;WH-022;1;2025-05-31;2025-06-01;2025-05-31;Road;Own Fleet;Light Truck / Van;32;24;51.4;41.24;Paper POD;Delivered - On Time;No Delay
+DEL-0241;SO-0393;CUS-0106;WH-016;1;2025-06-01;2025-06-04;2025-06-05;Road;BlueRoute Carriers;Rigid Truck 10T;159;441;1155.4;220.01;Paper POD;Delivered - Late;Driver shortage
+DEL-0242;SO-0397;CUS-0107;WH-016;1;2025-06-02;2025-06-06;2025-06-03;Road;Own Fleet;Rigid Truck 10T;638;262;524.0;724.79;Paper POD;Delivered - On Time;No Delay
+DEL-0243;SO-0398;CUS-0120;WH-016;1;2025-06-02;2025-06-01;2025-06-02;Road;TransNova 3PL;Light Truck / Van;7;499;2246.4;65.34;Paper POD;Delivered - Late;Loading delay at warehouse
+DEL-0244;SO-0399;CUS-0145;WH-020;1;2025-06-02;2025-06-04;2025-06-04;Road;Own Fleet;Rigid Truck 10T;150;39;224.3;164.19;Paper POD;Delivered - On Time;No Delay
+DEL-0245;SO-0385;CUS-0183;WH-026;2;2025-06-03;2025-05-31;2025-06-05;Road;Own Fleet;Rigid Truck 10T;442;64;154.9;464.61;Electronic POD (handheld scan);Delivered - Late;Vehicle breakdown
+DEL-0246;SO-0402;CUS-0003;WH-002;1;2025-06-03;2025-06-05;2025-06-04;Road;Crescent Transport;Rigid Truck 10T;591;268;1982.5;709.93;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0247;SO-0407;CUS-0016;WH-004;1;2025-06-04;2025-06-06;2025-06-04;Road;Own Fleet;Light Truck / Van;32;164;2196.0;79.38;Paper POD;Delivered - On Time;No Delay
+DEL-0248;SO-0408;CUS-0176;WH-023;1;2025-06-04;2025-06-08;2025-06-07;Road;Atlas Haulage;Rigid Truck 10T;444;1202;3798.3;353.97;Paper POD;Delivered - On Time;No Delay
+DEL-0249;SO-0409;CUS-0288;WH-040;1;2025-06-05;2025-06-07;2025-06-06;Road;Own Fleet;Rigid Truck 10T;150;255;956.4;153.06;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0250;SO-0396;CUS-0273;WH-038;2;2025-06-06;2025-06-02;2025-06-06;Road;TransNova 3PL;Light Truck / Van;14;121;319.5;53.05;Paper POD;Delivered - Late;Severe weather
+DEL-0251;SO-0412;CUS-0156;WH-022;1;2025-06-06;2025-06-06;2025-06-07;Road;Own Fleet;Rigid Truck 10T;108;39;458.6;113.84;Paper POD;Delivered - Late;Loading delay at warehouse
+DEL-0252;SO-0415;CUS-0165;WH-022;1;2025-06-06;2025-06-08;2025-06-10;Road;Own Fleet;Rigid Truck 10T;134;384;1219.2;141.12;Paper POD;Delivered - Late;Vehicle breakdown
+DEL-0253;SO-0418;CUS-0261;WH-036;1;2025-06-06;2025-06-07;2025-06-06;Road;Swiftline Logistics;Light Truck / Van;28;104;744.4;45.5;Paper POD;Delivered - On Time;No Delay
+DEL-0254;SO-0413;CUS-0071;WH-009;1;2025-06-07;2025-06-12;2025-06-08;Road;Crescent Transport;Heavy Truck (Semi-trailer);825;5909;49993.8;2626.13;Paper POD;Delivered - On Time;No Delay
+DEL-0255;SO-0414;CUS-0128;WH-018;1;2025-06-07;2025-06-09;2025-06-08;Road;Own Fleet;Rigid Truck 10T;250;49;415.7;290.81;Paper POD;Delivered - On Time;No Delay
+DEL-0256;SO-0416;CUS-0299;WH-040;1;2025-06-07;2025-06-09;2025-06-10;Road;BlueRoute Carriers;Rigid Truck 10T;576;277;1688.7;488.41;Electronic POD (handheld scan);Delivered - Late;Severe weather
+DEL-0257;SO-0422;CUS-0240;WH-032;1;2025-06-07;2025-06-11;2025-06-09;Road;Atlas Haulage;Rigid Truck 10T;790;437;2827.6;539.13;Paper POD;Delivered - On Time;No Delay
+DEL-0258;SO-0426;CUS-0185;WH-026;1;2025-06-08;2025-06-12;2025-06-11;Road;Atlas Haulage;Rigid Truck 10T;84;179;705.6;123.57;Paper POD;Delivered - On Time;No Delay
+DEL-0259;SO-0419;CUS-0006;WH-002;1;2025-06-09;2025-06-09;2025-06-10;Road;Own Fleet;Light Truck / Van;35;49;130.6;62.31;Paper POD;Delivered - Late;Traffic / route congestion
+DEL-0260;SO-0423;CUS-0250;WH-034;1;2025-06-09;2025-06-09;2025-06-09;Road;Own Fleet;Light Truck / Van;40;55;570.9;52.43;Paper POD;Delivered - On Time;No Delay
+DEL-0261;SO-0425;CUS-0148;WH-020;1;2025-06-10;2025-06-09;2025-06-10;Road;TransNova 3PL;Light Truck / Van;35;37;82.1;49.01;Electronic POD (handheld scan);Delivered - Late;Customer receiving window missed
+DEL-0262;SO-0429;CUS-0021;WH-004;1;2025-06-12;2025-06-13;2025-06-13;Road;Crescent Transport;Light Truck / Van;9;33;75.1;44.79;Paper POD;Delivered - On Time;No Delay
+DEL-0263;SO-0427;CUS-0111;WH-016;1;2025-06-13;2025-06-14;2025-06-14;Road;TransNova 3PL;Rigid Truck 10T;63;47;452.9;110.55;Paper POD;Delivered - On Time;No Delay
+DEL-0264;SO-0433;CUS-0026;WH-003;1;2025-06-15;2025-06-17;2025-06-16;Road;NorthStar Distribution;Heavy Truck (Semi-trailer);456;2138;17958.5;704.94;Paper POD;Delivered - On Time;No Delay
+DEL-0265;SO-0431;CUS-0250;WH-034;1;2025-06-16;2025-06-14;2025-06-16;Road;Own Fleet;Light Truck / Van;17;9;29.6;36.94;Electronic POD (handheld scan);Delivered - Late;Stock shortage at warehouse
+DEL-0266;SO-0439;CUS-0192;WH-026;1;2025-06-16;2025-06-20;2025-06-17;Road;Swiftline Logistics;Rigid Truck 10T;105;776;1614.1;152.98;Paper POD;Delivered - On Time;No Delay
+DEL-0267;SO-0443;CUS-0169;WH-024;1;2025-06-16;2025-06-17;2025-06-16;Road;Own Fleet;Light Truck / Van;15;36;91.1;30.21;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0268;SO-0448;CUS-0246;WH-034;1;2025-06-18;2025-06-19;2025-06-19;Road;Meridian Freight;Rigid Truck 10T;131;7;90.0;135.29;Paper POD;Delivered - On Time;No Delay
+DEL-0269;SO-0451;CUS-0167;WH-024;1;2025-06-18;2025-06-24;2025-06-21;Road;Meridian Freight;Rigid Truck 10T;465;530;4567.6;375.47;Paper POD;Delivered - On Time;No Delay
+DEL-0270;SO-0452;CUS-0230;WH-032;1;2025-06-18;2025-06-21;2025-06-21;Road;Own Fleet;Rigid Truck 10T;492;237;611.5;332.75;Paper POD;Delivered - On Time;No Delay
+DEL-0271;SO-0445;CUS-0094;WH-014;1;2025-06-19;2025-06-20;2025-06-20;Road;Own Fleet;Rigid Truck 10T;142;228;907.2;199.39;Electronic POD (handheld scan);Delivered - Short Shipped;No Delay
+DEL-0272;SO-0453;CUS-0278;WH-038;1;2025-06-19;2025-06-19;2025-06-19;Road;Atlas Haulage;Light Truck / Van;12;58;163.8;50.25;Paper POD;Delivered - On Time;No Delay
+DEL-0273;SO-0457;CUS-0266;WH-035;1;2025-06-19;2025-06-23;2025-06-23;Road;Own Fleet;Rigid Truck 10T;150;992;5407.4;191.42;Paper POD;Delivered - On Time;No Delay
+DEL-0274;SO-0454;CUS-0279;WH-038;1;2025-06-20;2025-06-20;2025-06-20;Road;Own Fleet;Light Truck / Van;35;41;96.3;63.79;Paper POD;Delivered - On Time;No Delay
+DEL-0275;SO-0456;CUS-0222;WH-030;1;2025-06-20;2025-06-23;2025-06-21;Road;Own Fleet;Heavy Truck (Semi-trailer);139;1301;23661.6;460.38;Paper POD;Delivered - On Time;No Delay
+DEL-0276;SO-0459;CUS-0253;WH-034;1;2025-06-20;2025-06-23;2025-06-23;Road;Own Fleet;Rigid Truck 10T;870;23;59.8;728.41;Paper POD;Delivered - On Time;No Delay
+DEL-0277;SO-0458;CUS-0031;WH-006;1;2025-06-21;2025-06-24;2025-06-23;Road;Own Fleet;Rigid Truck 10T;618;381;1204.0;559.09;Paper POD;Delivered - On Time;No Delay
+DEL-0278;SO-0442;CUS-0066;WH-010;1;2025-06-22;2025-06-19;2025-06-25;Road;NorthStar Distribution;Rigid Truck 10T;130;78;617.8;143.06;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0279;SO-0461;CUS-0246;WH-034;1;2025-06-23;2025-06-25;2025-06-24;Road;TransNova 3PL;Rigid Truck 10T;131;16;211.8;136.51;Paper POD;Delivered - On Time;No Delay
+DEL-0280;SO-0463;CUS-0095;WH-014;1;2025-06-23;2025-06-25;2025-06-26;Road;Own Fleet;Light Truck / Van;20;53;701.7;57.46;Paper POD;Delivered - Late;Driver shortage
+DEL-0281;SO-0462;CUS-0299;WH-040;1;2025-06-24;2025-06-26;2025-06-25;Road;TransNova 3PL;Rigid Truck 10T;445;159;519.2;375.84;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0282;SO-0464;CUS-0103;WH-014;1;2025-06-25;2025-06-27;2025-06-26;Road;Own Fleet;Rigid Truck 10T;208;190;935.5;270.09;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0283;SO-0466;CUS-0223;WH-030;1;2025-06-25;2025-06-25;2025-06-25;Road;Own Fleet;Light Truck / Van;10;19;243.8;29.12;Paper POD;Delivered - On Time;No Delay
+DEL-0284;SO-0469;CUS-0245;WH-034;1;2025-06-25;2025-06-28;2025-06-28;Road;Swiftline Logistics;Rigid Truck 10T;342;273;3215.5;335.98;Paper POD;Delivered - On Time;No Delay
+DEL-0285;SO-0467;CUS-0091;WH-014;1;2025-06-26;2025-06-30;2025-06-27;Road;NorthStar Distribution;Light Truck / Van;49;498;1329.7;80.61;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0286;SO-0468;CUS-0129;WH-018;1;2025-06-26;2025-06-28;2025-06-28;Road;Swiftline Logistics;Rigid Truck 10T;819;49;618.6;862.41;Paper POD;Delivered - On Time;No Delay
+DEL-0287;SO-0474;CUS-0198;WH-028;1;2025-06-26;2025-06-29;2025-06-28;Road;Crescent Transport;Rigid Truck 10T;329;61;678.3;372.51;Electronic POD (handheld scan);Delivered - Short Shipped;No Delay
+DEL-0288;SO-0476;CUS-0242;WH-034;1;2025-06-26;2025-07-01;2025-06-29;Road;TransNova 3PL;Rigid Truck 10T;215;1897;8687.1;288.72;Paper POD;Delivered - On Time;No Delay
+DEL-0289;SO-0478;CUS-0282;WH-038;1;2025-06-27;2025-07-02;2025-06-28;Road;NorthStar Distribution;Rigid Truck 10T;364;669;1726.0;470.87;Paper POD;Delivered - On Time;No Delay
+DEL-0290;SO-0470;CUS-0026;WH-003;1;2025-06-28;2025-07-03;2025-07-02;Road;Atlas Haulage;Rigid Truck 10T;647;606;1824.1;747.39;Paper POD;Delivered - On Time;No Delay
+DEL-0291;SO-0472;CUS-0043;WH-006;1;2025-06-28;2025-06-29;2025-06-29;Road;TransNova 3PL;Light Truck / Van;57;433;1970.5;76.1;Paper POD;Delivered - On Time;No Delay
+DEL-0292;SO-0475;CUS-0210;WH-028;1;2025-06-28;2025-06-30;2025-07-01;Road;Own Fleet;Rigid Truck 10T;182;177;1243.2;231.01;Electronic POD (handheld scan);Delivered - Late;Traffic / route congestion
+DEL-0293;SO-0480;CUS-0016;WH-004;1;2025-06-29;2025-07-01;2025-06-29;Road;BlueRoute Carriers;Light Truck / Van;14;591;2666.3;73.61;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0294;SO-0483;CUS-0072;WH-009;1;2025-06-30;2025-07-04;2025-07-02;Road;TransNova 3PL;Rigid Truck 10T;533;3121;7075.5;539.23;Paper POD;Delivered - On Time;No Delay
+DEL-0295;SO-0464;CUS-0103;WH-014;2;2025-07-01;2025-06-27;2025-07-02;Road;Atlas Haulage;Rigid Truck 10T;208;82;400.6;264.74;Paper POD;Delivered - Late;Loading delay at warehouse
+DEL-0296;SO-0487;CUS-0241;WH-034;1;2025-07-01;2025-07-03;2025-07-02;Road;Own Fleet;Rigid Truck 10T;148;380;4798.1;196.03;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0297;SO-0475;CUS-0210;WH-028;2;2025-07-02;2025-06-30;2025-07-08;Road;Own Fleet;Rigid Truck 10T;182;132;930.1;227.88;Electronic POD (handheld scan);Delivered - Late;Severe weather
+DEL-0298;SO-0491;CUS-0270;WH-036;1;2025-07-02;2025-07-04;2025-07-03;Road;Own Fleet;Rigid Truck 10T;51;351;4185.3;106.24;Paper POD;Delivered - On Time;No Delay
+DEL-0299;SO-0494;CUS-0272;WH-038;1;2025-07-04;2025-07-07;2025-07-06;Road;Swiftline Logistics;Rigid Truck 10T;632;450;1325.6;770.51;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0300;SO-0498;CUS-0256;WH-036;1;2025-07-04;2025-07-06;2025-07-04;Road;Own Fleet;Rigid Truck 10T;15;1198;6476.1;102.62;Paper POD;Delivered - On Time;No Delay
+DEL-0301;SO-0492;CUS-0094;WH-014;1;2025-07-05;2025-07-05;2025-07-06;Road;Meridian Freight;Rigid Truck 10T;115;223;1370.6;175.21;Paper POD;Delivered - Late;Vehicle breakdown
+DEL-0302;SO-0499;CUS-0048;WH-008;1;2025-07-05;2025-07-10;2025-07-08;Road;Own Fleet;Rigid Truck 10T;481;321;813.0;447.48;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0303;SO-0496;CUS-0228;WH-032;1;2025-07-06;2025-07-09;2025-07-07;Road;Own Fleet;Rigid Truck 10T;492;261;573.5;332.37;Paper POD;Delivered - On Time;No Delay
+DEL-0304;SO-0497;CUS-0243;WH-034;1;2025-07-06;2025-07-08;2025-07-07;Road;Crescent Transport;Rigid Truck 10T;151;321;825.9;158.71;Paper POD;Delivered - On Time;No Delay
+DEL-0305;SO-0503;CUS-0024;WH-004;1;2025-07-07;2025-07-10;2025-07-09;Road;TransNova 3PL;Rigid Truck 10T;538;55;602.6;618.87;Paper POD;Delivered - On Time;No Delay
+DEL-0306;SO-0508;CUS-0139;WH-020;1;2025-07-08;2025-07-13;2025-07-10;Road;Own Fleet;Rigid Truck 10T;850;246;730.6;777.56;Paper POD;Delivered - On Time;No Delay
+DEL-0307;SO-0506;CUS-0049;WH-008;1;2025-07-09;2025-07-09;2025-07-10;Road;Own Fleet;Rigid Truck 10T;70;284;3400.9;124.33;Paper POD;Delivered - Late;Customer receiving window missed
+DEL-0308;SO-0509;CUS-0039;WH-006;1;2025-07-09;2025-07-12;2025-07-12;Road;Own Fleet;Rigid Truck 10T;710;18;279.2;626.75;Paper POD;Delivered - On Time;No Delay
+DEL-0309;SO-0512;CUS-0236;WH-032;1;2025-07-11;2025-07-15;2025-07-13;Road;Meridian Freight;Heavy Truck (Semi-trailer);415;2074;27173.4;829.8;Paper POD;Delivered - On Time;No Delay
+DEL-0310;SO-0517;CUS-0007;WH-002;1;2025-07-11;2025-07-15;2025-07-14;Road;Own Fleet;Rigid Truck 10T;787;61;479.3;910.49;Paper POD;Delivered - On Time;No Delay
+DEL-0311;SO-0513;CUS-0128;WH-018;1;2025-07-12;2025-07-14;2025-07-15;Road;Own Fleet;Rigid Truck 10T;580;67;761.0;624.59;Paper POD;Delivered - Late;Loading delay at warehouse
+DEL-0312;SO-0515;CUS-0137;WH-020;1;2025-07-12;2025-07-16;2025-07-15;Road;Own Fleet;Rigid Truck 10T;495;927;5918.9;520.94;Paper POD;Delivered - On Time;No Delay
+DEL-0313;SO-0516;CUS-0297;WH-039;1;2025-07-13;2025-07-16;2025-07-14;Road;Own Fleet;Rigid Truck 10T;72;1754;5683.0;140.27;Paper POD;Delivered - On Time;No Delay
+DEL-0314;SO-0520;CUS-0087;WH-012;1;2025-07-14;2025-07-17;2025-07-19;Road;Own Fleet;Rigid Truck 10T;847;2851;7131.5;763.17;Paper POD;Delivered - Late;Severe weather
+DEL-0315;SO-0523;CUS-0286;WH-040;1;2025-07-14;2025-07-15;2025-07-15;Road;Swiftline Logistics;Light Truck / Van;46;595;987.7;57.2;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0316;SO-0524;CUS-0256;WH-036;1;2025-07-15;2025-07-16;2025-07-17;Road;Own Fleet;Light Truck / Van;38;151;380.5;45.88;Paper POD;Delivered - Late;Traffic / route congestion
+DEL-0317;SO-0526;CUS-0124;WH-018;1;2025-07-15;2025-07-17;2025-07-15;Road;Own Fleet;Light Truck / Van;31;248;733.8;60.66;Paper POD;Delivered - On Time;No Delay
+DEL-0318;SO-0530;CUS-0067;WH-010;1;2025-07-15;2025-07-17;2025-07-15;Road;Atlas Haulage;Light Truck / Van;19;123;852.9;46.98;Paper POD;Delivered - On Time;No Delay
+DEL-0319;SO-0521;CUS-0090;WH-012;1;2025-07-18;2025-07-15;2025-07-19;Road;Own Fleet;Light Truck / Van;53;258;1487.6;66.0;Electronic POD (handheld scan);Delivered - Late;Stock shortage at warehouse
+DEL-0320;SO-0535;CUS-0002;WH-002;1;2025-07-18;2025-07-21;2025-07-20;Road;Atlas Haulage;Rigid Truck 10T;870;94;252.9;999.53;Paper POD;Delivered - On Time;No Delay
+DEL-0321;SO-0536;CUS-0046;WH-008;1;2025-07-18;2025-07-20;2025-07-21;Road;Crescent Transport;Rigid Truck 10T;275;127;261.6;267.03;Electronic POD (handheld scan);Delivered - Late;Vehicle breakdown
+DEL-0322;SO-0538;CUS-0243;WH-034;1;2025-07-18;2025-07-21;2025-07-20;Road;Own Fleet;Rigid Truck 10T;817;232;1207.3;697.32;Paper POD;Delivered - On Time;No Delay
+DEL-0323;SO-0541;CUS-0070;WH-010;1;2025-07-18;2025-07-21;2025-07-19;Road;Own Fleet;Light Truck / Van;36;41;121.0;47.29;Paper POD;Delivered - On Time;No Delay
+DEL-0324;SO-0542;CUS-0090;WH-012;1;2025-07-18;2025-07-20;2025-07-19;Road;Own Fleet;Rigid Truck 10T;138;23;73.4;137.3;Paper POD;Delivered - On Time;No Delay
+DEL-0325;SO-0539;CUS-0264;WH-036;1;2025-07-20;2025-07-20;2025-07-21;Road;Crescent Transport;Rigid Truck 10T;116;58;395.1;116.24;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0326;SO-0543;CUS-0200;WH-028;1;2025-07-20;2025-07-22;2025-07-22;Road;Swiftline Logistics;Rigid Truck 10T;171;262;1479.3;222.36;Paper POD;Delivered - On Time;No Delay
+DEL-0327;SO-0545;CUS-0216;WH-030;1;2025-07-20;2025-07-20;2025-07-21;Road;Own Fleet;Light Truck / Van;42;27;350.7;41.32;Electronic POD (handheld scan);Delivered - Late;Driver shortage
+DEL-0328;SO-0547;CUS-0104;WH-014;1;2025-07-20;2025-07-20;2025-07-20;Road;Own Fleet;Light Truck / Van;31;176;1153.7;68.38;Paper POD;Delivered - On Time;No Delay
+DEL-0329;SO-0548;CUS-0177;WH-023;1;2025-07-20;2025-07-23;2025-07-21;Road;Atlas Haulage;Rigid Truck 10T;116;1252;3806.1;138.29;Paper POD;Delivered - On Time;No Delay
+DEL-0330;SO-0550;CUS-0211;WH-030;1;2025-07-21;2025-07-23;2025-07-24;Road;TransNova 3PL;Rigid Truck 10T;152;344;1522.2;135.4;Paper POD;Delivered - Late;Customer receiving window missed
+DEL-0331;SO-0551;CUS-0227;WH-032;1;2025-07-21;2025-07-24;2025-07-22;Road;Own Fleet;Rigid Truck 10T;30;483;6467.4;105.7;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0332;SO-0555;CUS-0034;WH-006;1;2025-07-21;2025-07-25;2025-07-24;Road;BlueRoute Carriers;Rigid Truck 10T;312;411;2433.6;315.57;Paper POD;Delivered - On Time;No Delay
+DEL-0333;SO-0537;CUS-0079;WH-012;1;2025-07-22;2025-07-21;2025-07-23;Road;Own Fleet;Rigid Truck 10T;176;222;370.7;170.03;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0334;SO-0557;CUS-0240;WH-032;1;2025-07-22;2025-07-25;2025-07-23;Road;Own Fleet;Rigid Truck 10T;712;172;1268.1;475.32;Paper POD;Delivered - On Time;No Delay
+DEL-0335;SO-0554;CUS-0002;WH-002;1;2025-07-23;2025-07-26;2025-07-26;Road;Own Fleet;Rigid Truck 10T;186;534;4955.2;294.15;Paper POD;Delivered - On Time;No Delay
+DEL-0336;SO-0558;CUS-0181;WH-026;1;2025-07-23;2025-07-27;2025-07-26;Road;Swiftline Logistics;Rigid Truck 10T;629;443;4714.7;691.22;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0337;SO-0559;CUS-0193;WH-026;1;2025-07-23;2025-07-25;2025-07-27;Road;Swiftline Logistics;Light Truck / Van;36;143;762.9;61.84;Electronic POD (handheld scan);Delivered - Late;Severe weather
+DEL-0338;SO-0543;CUS-0200;WH-028;2;2025-07-24;2025-07-22;2025-07-26;Road;TransNova 3PL;Rigid Truck 10T;171;73;416.6;211.74;Electronic POD (handheld scan);Delivered - Late;Customer receiving window missed
+DEL-0339;SO-0564;CUS-0213;WH-030;1;2025-07-25;2025-07-27;2025-07-26;Road;Own Fleet;Rigid Truck 10T;124;168;1488.5;117.2;Paper POD;Delivered - On Time;No Delay
+DEL-0340;SO-0565;CUS-0170;WH-024;1;2025-07-25;2025-07-28;2025-07-25;Road;Own Fleet;Rigid Truck 10T;37;466;5157.5;99.83;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0341;SO-0563;CUS-0117;WH-015;1;2025-07-26;2025-07-30;2025-07-27;Road;Own Fleet;Heavy Truck (Semi-trailer);71;1508;14808.6;262.64;Paper POD;Delivered - On Time;No Delay
+DEL-0342;SO-0569;CUS-0275;WH-038;1;2025-07-26;2025-07-30;2025-07-27;Road;Own Fleet;Rigid Truck 10T;802;121;338.8;953.25;Paper POD;Delivered - Short Shipped;No Delay
+DEL-0343;SO-0566;CUS-0214;WH-030;1;2025-07-27;2025-07-27;2025-07-28;Road;NorthStar Distribution;Rigid Truck 10T;78;153;1636.1;89.33;Electronic POD (handheld scan);Delivered - Late;Vehicle breakdown
+DEL-0344;SO-0562;CUS-0107;WH-016;1;2025-07-28;2025-07-28;2025-07-30;Road;BlueRoute Carriers;Rigid Truck 10T;364;349;1061.2;437.8;Electronic POD (handheld scan);Delivered - Late;Stock shortage at warehouse
+DEL-0345;SO-0567;CUS-0030;WH-004;1;2025-07-28;2025-07-28;2025-07-29;Road;NorthStar Distribution;Rigid Truck 10T;104;282;631.7;156.09;Paper POD;Delivered - Late;Traffic / route congestion
+DEL-0346;SO-0575;CUS-0292;WH-040;1;2025-07-28;2025-08-01;2025-07-31;Road;Own Fleet;Rigid Truck 10T;543;89;253.1;448.64;Paper POD;Delivered - On Time;No Delay
+DEL-0347;SO-0571;CUS-0155;WH-022;1;2025-07-29;2025-07-30;2025-07-30;Road;Swiftline Logistics;Rigid Truck 10T;6;460;3101.6;63.08;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0348;SO-0578;CUS-0135;WH-018;1;2025-07-30;2025-08-01;2025-08-01;Road;TransNova 3PL;Rigid Truck 10T;719;589;5274.0;808.86;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0349;SO-0581;CUS-0191;WH-025;1;2025-07-30;2025-08-06;2025-08-01;Road;TransNova 3PL;Heavy Truck (Semi-trailer);431;2397;28461.1;1189.43;Paper POD;Delivered - On Time;No Delay
+DEL-0350;SO-0582;CUS-0267;WH-035;1;2025-07-30;2025-08-06;2025-08-01;Road;BlueRoute Carriers;Heavy Truck (Semi-trailer);822;1448;13944.2;772.06;Paper POD;Delivered - On Time;No Delay
+DEL-0351;SO-0576;CUS-0078;WH-012;1;2025-07-31;2025-08-03;2025-08-03;Road;NorthStar Distribution;Rigid Truck 10T;810;670;1639.6;679.27;Paper POD;Delivered - On Time;No Delay
+DEL-0352;SO-0583;CUS-0285;WH-038;1;2025-07-31;2025-08-03;2025-08-02;Road;Meridian Freight;Rigid Truck 10T;752;245;607.9;899.3;Paper POD;Delivered - On Time;No Delay
+DEL-0353;SO-0592;CUS-0221;WH-029;1;2025-08-02;2025-08-08;2025-08-03;Road;TransNova 3PL;Heavy Truck (Semi-trailer);206;1188;9265.0;247.28;Paper POD;Delivered - On Time;No Delay
+DEL-0354;SO-0590;CUS-0046;WH-008;1;2025-08-03;2025-08-06;2025-08-06;Road;Own Fleet;Rigid Truck 10T;277;294;623.3;272.34;Paper POD;Delivered - On Time;No Delay
+DEL-0355;SO-0591;CUS-0095;WH-014;1;2025-08-03;2025-08-03;2025-08-03;Road;Swiftline Logistics;Light Truck / Van;18;293;773.7;57.01;Paper POD;Delivered - On Time;No Delay
+DEL-0356;SO-0596;CUS-0227;WH-032;1;2025-08-03;2025-08-07;2025-08-04;Road;Meridian Freight;Rigid Truck 10T;122;346;1070.0;108.6;Paper POD;Delivered - On Time;No Delay
+DEL-0357;SO-0594;CUS-0288;WH-040;1;2025-08-04;2025-08-06;2025-08-05;Road;Own Fleet;Light Truck / Van;37;284;2160.1;65.14;Paper POD;Delivered - On Time;No Delay
+DEL-0358;SO-0600;CUS-0177;WH-023;1;2025-08-04;2025-08-07;2025-08-05;Road;Crescent Transport;Heavy Truck (Semi-trailer);55;1351;13542.6;195.53;Paper POD;Delivered - On Time;No Delay
+DEL-0359;SO-0602;CUS-0113;WH-016;1;2025-08-05;2025-08-08;2025-08-06;Road;TransNova 3PL;Light Truck / Van;30;3;20.9;56.47;Paper POD;Delivered - On Time;No Delay
+DEL-0360;SO-0584;CUS-0128;WH-018;1;2025-08-06;2025-08-04;2025-08-08;Road;Own Fleet;Rigid Truck 10T;182;41;466.5;223.25;Electronic POD (handheld scan);Delivered - Late;Stock shortage at warehouse
+DEL-0361;SO-0583;CUS-0285;WH-038;2;2025-08-07;2025-08-03;2025-08-09;Road;TransNova 3PL;Rigid Truck 10T;752;67;166.8;894.88;Paper POD;Delivered - Late;Customer receiving window missed
+DEL-0362;SO-0595;CUS-0208;WH-028;1;2025-08-07;2025-08-06;2025-08-08;Road;Own Fleet;Rigid Truck 10T;68;258;2575.5;130.22;Electronic POD (handheld scan);Delivered - Late;Stock shortage at warehouse
+DEL-0363;SO-0601;CUS-0111;WH-016;1;2025-08-07;2025-08-08;2025-08-08;Road;Own Fleet;Light Truck / Van;59;54;263.5;75.77;Paper POD;Delivered - On Time;No Delay
+DEL-0364;SO-0603;CUS-0120;WH-016;1;2025-08-07;2025-08-07;2025-08-07;Road;Atlas Haulage;Light Truck / Van;23;328;711.1;59.3;Paper POD;Delivered - On Time;No Delay
+DEL-0365;SO-0604;CUS-0212;WH-030;1;2025-08-07;2025-08-11;2025-08-10;Road;Own Fleet;Rigid Truck 10T;866;216;585.4;581.56;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0366;SO-0606;CUS-0048;WH-008;1;2025-08-07;2025-08-09;2025-08-09;Road;Own Fleet;Rigid Truck 10T;456;259;814.4;426.26;Paper POD;Delivered - On Time;No Delay
+DEL-0367;SO-0609;CUS-0212;WH-030;1;2025-08-07;2025-08-12;2025-08-08;Road;BlueRoute Carriers;Rigid Truck 10T;643;802;6420.7;497.64;Paper POD;Delivered - On Time;No Delay
+DEL-0368;SO-0614;CUS-0278;WH-038;1;2025-08-09;2025-08-10;2025-08-10;Road;Own Fleet;Light Truck / Van;22;65;174.4;56.54;Paper POD;Delivered - On Time;No Delay
+DEL-0369;SO-0616;CUS-0158;WH-022;1;2025-08-09;2025-08-13;2025-08-12;Road;Own Fleet;Rigid Truck 10T;531;24;51.4;429.89;Paper POD;Delivered - On Time;No Delay
+DEL-0370;SO-0615;CUS-0036;WH-006;1;2025-08-10;2025-08-12;2025-08-11;Road;Own Fleet;Light Truck / Van;52;57;185.9;55.97;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0371;SO-0618;CUS-0044;WH-006;1;2025-08-11;2025-08-12;2025-08-15;Road;Atlas Haulage;Rigid Truck 10T;76;397;1118.3;105.12;Electronic POD (handheld scan);Delivered - Late;Loading delay at warehouse
+DEL-0372;SO-0620;CUS-0221;WH-029;1;2025-08-12;2025-08-15;2025-08-13;Road;Own Fleet;Heavy Truck (Semi-trailer);157;3598;25266.0;499.39;Paper POD;Delivered - On Time;No Delay
+DEL-0373;SO-0621;CUS-0034;WH-006;1;2025-08-12;2025-08-15;2025-08-13;Road;Own Fleet;Rigid Truck 10T;562;28;49.3;500.73;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0374;SO-0622;CUS-0065;WH-010;1;2025-08-12;2025-08-16;2025-08-13;Road;Own Fleet;Rigid Truck 10T;515;376;2867.6;482.34;Paper POD;Delivered - On Time;No Delay
+DEL-0375;SO-0624;CUS-0062;WH-010;1;2025-08-12;2025-08-16;2025-08-12;Road;Atlas Haulage;Light Truck / Van;8;371;2899.5;62.51;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0376;SO-0625;CUS-0132;WH-018;1;2025-08-12;2025-08-18;2025-08-15;Road;Atlas Haulage;Heavy Truck (Semi-trailer);452;2868;25755.2;1235.26;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0377;SO-0601;CUS-0111;WH-016;2;2025-08-13;2025-08-08;2025-08-14;Road;Own Fleet;Light Truck / Van;59;15;75.3;73.89;Paper POD;Delivered - Late;Customer receiving window missed
+DEL-0378;SO-0611;CUS-0123;WH-018;1;2025-08-13;2025-08-11;2025-08-16;Road;Own Fleet;Rigid Truck 10T;639;149;1379.4;689.83;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0379;SO-0623;CUS-0119;WH-016;1;2025-08-13;2025-08-14;2025-08-16;Road;Swiftline Logistics;Rigid Truck 10T;537;332;894.7;620.73;Paper POD;Delivered - Late;Loading delay at warehouse
+DEL-0380;SO-0630;CUS-0197;WH-028;1;2025-08-15;2025-08-17;2025-08-17;Road;NorthStar Distribution;Light Truck / Van;12;367;1500.5;57.96;Paper POD;Delivered - On Time;No Delay
+DEL-0381;SO-0626;CUS-0285;WH-038;1;2025-08-16;2025-08-17;2025-08-18;Road;Own Fleet;Rigid Truck 10T;348;86;1115.4;446.64;Paper POD;Delivered - Late;Severe weather
+DEL-0382;SO-0631;CUS-0274;WH-038;1;2025-08-16;2025-08-16;2025-08-16;Road;Own Fleet;Light Truck / Van;8;126;669.3;52.84;Paper POD;Delivered - On Time;No Delay
+DEL-0383;SO-0627;CUS-0018;WH-004;1;2025-08-17;2025-08-18;2025-08-17;Road;BlueRoute Carriers;Light Truck / Van;5;282;2060.7;62.32;Paper POD;Delivered - On Time;No Delay
+DEL-0384;SO-0635;CUS-0259;WH-036;1;2025-08-17;2025-08-20;2025-08-19;Road;Swiftline Logistics;Rigid Truck 10T;122;616;7370.4;190.42;Paper POD;Delivered - On Time;No Delay
+DEL-0385;SO-0633;CUS-0208;WH-028;1;2025-08-18;2025-08-19;2025-08-19;Road;Own Fleet;Rigid Truck 10T;150;172;1089.5;197.45;Paper POD;Delivered - On Time;No Delay
+DEL-0386;SO-0642;CUS-0240;WH-032;1;2025-08-19;2025-08-23;2025-08-22;Road;NorthStar Distribution;Rigid Truck 10T;788;280;1464.9;524.27;Paper POD;Delivered - On Time;No Delay
+DEL-0387;SO-0636;CUS-0077;WH-012;1;2025-08-20;2025-08-22;2025-08-21;Road;Own Fleet;Rigid Truck 10T;167;1672;4132.8;200.6;Paper POD;Delivered - On Time;No Delay
+DEL-0388;SO-0639;CUS-0283;WH-038;1;2025-08-20;2025-08-19;2025-08-20;Road;Own Fleet;Light Truck / Van;25;118;770.6;64.36;Electronic POD (handheld scan);Delivered - Late;Traffic / route congestion
+DEL-0389;SO-0643;CUS-0212;WH-030;1;2025-08-20;2025-08-25;2025-08-23;Road;Own Fleet;Rigid Truck 10T;564;293;2912.4;412.16;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0390;SO-0638;CUS-0243;WH-034;1;2025-08-21;2025-08-23;2025-08-23;Road;Swiftline Logistics;Rigid Truck 10T;851;383;1072.3;723.28;Paper POD;Delivered - On Time;No Delay
+DEL-0391;SO-0645;CUS-0140;WH-020;1;2025-08-22;2025-08-24;2025-08-22;Road;Own Fleet;Light Truck / Van;13;165;1599.0;53.75;Paper POD;Delivered - On Time;No Delay
+DEL-0392;SO-0647;CUS-0219;WH-030;1;2025-08-22;2025-08-25;2025-08-24;Road;Atlas Haulage;Rigid Truck 10T;369;22;99.5;259.62;Paper POD;Delivered - On Time;No Delay
+DEL-0393;SO-0649;CUS-0134;WH-018;1;2025-08-22;2025-08-26;2025-08-23;Road;Own Fleet;Rigid Truck 10T;449;319;3235.4;518.2;Paper POD;Delivered - On Time;No Delay
+DEL-0394;SO-0651;CUS-0156;WH-022;1;2025-08-22;2025-08-24;2025-08-23;Road;BlueRoute Carriers;Light Truck / Van;37;83;889.6;51.69;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0395;SO-0646;CUS-0189;WH-026;1;2025-08-23;2025-08-23;2025-08-24;Road;Own Fleet;Rigid Truck 10T;130;9;97.0;162.01;Paper POD;Delivered - Late;Traffic / route congestion
+DEL-0396;SO-0648;CUS-0277;WH-038;1;2025-08-23;2025-08-24;2025-08-24;Road;Swiftline Logistics;Rigid Truck 10T;111;74;879.6;175.76;Paper POD;Delivered - On Time;No Delay
+DEL-0397;SO-0655;CUS-0064;WH-010;1;2025-08-24;2025-08-29;2025-08-26;Road;Own Fleet;Rigid Truck 10T;897;430;1839.3;786.36;Paper POD;Delivered - On Time;No Delay
+DEL-0398;SO-0656;CUS-0256;WH-036;1;2025-08-24;2025-08-28;2025-08-24;Road;NorthStar Distribution;Heavy Truck (Semi-trailer);28;1070;10737.4;154.81;Paper POD;Delivered - On Time;No Delay
+DEL-0399;SO-0658;CUS-0171;WH-024;1;2025-08-26;2025-08-27;2025-08-26;Road;Own Fleet;Light Truck / Van;21;80;553.9;36.99;Paper POD;Delivered - On Time;No Delay
+DEL-0400;SO-0660;CUS-0256;WH-036;1;2025-08-26;2025-08-29;2025-08-26;Road;Crescent Transport;Light Truck / Van;19;497;1098.4;45.42;Paper POD;Delivered - On Time;No Delay
+DEL-0401;SO-0662;CUS-0064;WH-010;1;2025-08-26;2025-08-31;2025-08-29;Road;Own Fleet;Rigid Truck 10T;215;352;2426.5;231.09;Paper POD;Delivered - On Time;No Delay
+DEL-0402;SO-0652;CUS-0221;WH-029;1;2025-08-27;2025-08-26;2025-08-28;Road;Own Fleet;Heavy Truck (Semi-trailer);366;3441;38537.7;898.79;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0403;SO-0657;CUS-0002;WH-002;1;2025-08-27;2025-08-31;2025-08-30;Road;Crescent Transport;Heavy Truck (Semi-trailer);270;1297;9909.2;436.09;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0404;SO-0663;CUS-0157;WH-022;1;2025-08-27;2025-08-30;2025-08-29;Road;Own Fleet;Rigid Truck 10T;469;18;51.6;382.98;Paper POD;Delivered - On Time;No Delay
+DEL-0405;SO-0666;CUS-0118;WH-016;1;2025-08-27;2025-08-29;2025-08-28;Road;NorthStar Distribution;Rigid Truck 10T;103;145;407.4;152.78;Paper POD;Delivered - On Time;No Delay
+DEL-0406;SO-0667;CUS-0195;WH-026;1;2025-08-27;2025-08-29;2025-08-27;Road;Own Fleet;Light Truck / Van;22;114;1263.0;59.45;Paper POD;Delivered - Short Shipped;No Delay
+DEL-0407;SO-0654;CUS-0204;WH-028;1;2025-08-28;2025-08-27;2025-08-31;Road;Own Fleet;Rigid Truck 10T;441;31;166.8;479.51;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0408;SO-0665;CUS-0011;WH-001;1;2025-08-29;2025-08-31;2025-08-30;Road;Own Fleet;Heavy Truck (Semi-trailer);106;3537;22056.2;533.76;Paper POD;Delivered - On Time;No Delay
+DEL-0409;SO-0664;CUS-0197;WH-028;1;2025-09-01;2025-08-29;2025-09-02;Road;BlueRoute Carriers;Heavy Truck (Semi-trailer);29;921;11887.6;184.31;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0410;SO-0671;CUS-0078;WH-012;1;2025-09-03;2025-09-03;2025-09-04;Road;Atlas Haulage;Rigid Truck 10T;863;499;2030.1;724.68;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0411;SO-0674;CUS-0030;WH-004;1;2025-09-03;2025-09-04;2025-09-05;Road;Own Fleet;Rigid Truck 10T;139;68;1066.2;197.78;Electronic POD (handheld scan);Delivered - Late;Loading delay at warehouse
+DEL-0412;SO-0676;CUS-0048;WH-008;1;2025-09-04;2025-09-07;2025-09-07;Road;Meridian Freight;Rigid Truck 10T;628;296;2078.4;584.96;Paper POD;Delivered - On Time;No Delay
+DEL-0413;SO-0678;CUS-0079;WH-012;1;2025-09-04;2025-09-07;2025-09-06;Road;Atlas Haulage;Rigid Truck 10T;673;506;3414.2;589.72;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0414;SO-0677;CUS-0055;WH-008;1;2025-09-05;2025-09-07;2025-09-08;Road;TransNova 3PL;Rigid Truck 10T;682;26;84.2;610.88;Electronic POD (handheld scan);Delivered - Late;Customer receiving window missed
+DEL-0415;SO-0680;CUS-0012;WH-002;1;2025-09-05;2025-09-09;2025-09-08;Road;BlueRoute Carriers;Heavy Truck (Semi-trailer);294;5103;19463.8;558.04;Paper POD;Delivered - On Time;No Delay
+DEL-0416;SO-0685;CUS-0277;WH-038;1;2025-09-06;2025-09-09;2025-09-07;Road;Own Fleet;Rigid Truck 10T;128;32;182.9;188.05;Paper POD;Delivered - On Time;No Delay
+DEL-0417;SO-0679;CUS-0012;WH-002;1;2025-09-07;2025-09-09;2025-09-08;Road;BlueRoute Carriers;Heavy Truck (Semi-trailer);223;2016;12581.2;411.11;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0418;SO-0684;CUS-0228;WH-032;1;2025-09-07;2025-09-09;2025-09-08;Road;NorthStar Distribution;Rigid Truck 10T;368;714;3060.1;280.58;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0419;SO-0690;CUS-0202;WH-028;1;2025-09-07;2025-09-10;2025-09-10;Road;Own Fleet;Rigid Truck 10T;169;26;321.1;208.78;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0420;SO-0691;CUS-0267;WH-035;1;2025-09-07;2025-09-12;2025-09-09;Road;TransNova 3PL;Rigid Truck 10T;174;804;7565.6;230.69;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0421;SO-0687;CUS-0016;WH-004;1;2025-09-08;2025-09-09;2025-09-08;Road;BlueRoute Carriers;Rigid Truck 10T;13;790;7407.1;126.74;Paper POD;Delivered - On Time;No Delay
+DEL-0422;SO-0689;CUS-0137;WH-020;1;2025-09-08;2025-09-12;2025-09-12;Road;Own Fleet;Rigid Truck 10T;379;623;2128.7;382.24;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0423;SO-0688;CUS-0044;WH-006;1;2025-09-09;2025-09-10;2025-09-10;Road;Meridian Freight;Light Truck / Van;52;190;2079.8;74.91;Paper POD;Delivered - On Time;No Delay
+DEL-0424;SO-0697;CUS-0227;WH-032;1;2025-09-09;2025-09-13;2025-09-10;Road;Swiftline Logistics;Rigid Truck 10T;143;589;3268.0;143.56;Paper POD;Delivered - On Time;No Delay
+DEL-0425;SO-0694;CUS-0175;WH-024;1;2025-09-10;2025-09-11;2025-09-12;Road;TransNova 3PL;Rigid Truck 10T;386;64;405.8;281.89;Electronic POD (handheld scan);Delivered - Late;Customer receiving window missed
+DEL-0426;SO-0695;CUS-0262;WH-036;1;2025-09-10;2025-09-11;2025-09-13;Road;Crescent Transport;Rigid Truck 10T;561;48;544.9;445.71;Paper POD;Delivered - Late;Customer receiving window missed
+DEL-0427;SO-0696;CUS-0003;WH-002;1;2025-09-10;2025-09-13;2025-09-13;Road;BlueRoute Carriers;Rigid Truck 10T;170;84;267.4;229.67;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0428;SO-0676;CUS-0048;WH-008;2;2025-09-11;2025-09-07;2025-09-12;Road;Own Fleet;Rigid Truck 10T;628;218;1523.7;579.41;Electronic POD (handheld scan);Delivered - Late;Severe weather
+DEL-0429;SO-0699;CUS-0086;WH-011;1;2025-09-11;2025-09-18;2025-09-12;Road;Atlas Haulage;Heavy Truck (Semi-trailer);879;4196;12627.9;843.19;Paper POD;Delivered - On Time;No Delay
+DEL-0430;SO-0700;CUS-0113;WH-016;1;2025-09-11;2025-09-13;2025-09-12;Road;Own Fleet;Rigid Truck 10T;87;65;210.8;133.74;Paper POD;Delivered - On Time;No Delay
+DEL-0431;SO-0701;CUS-0293;WH-040;1;2025-09-11;2025-09-12;2025-09-11;Road;NorthStar Distribution;Light Truck / Van;36;67;202.9;45.15;Paper POD;Delivered - Short Shipped;No Delay
+DEL-0432;SO-0691;CUS-0267;WH-035;2;2025-09-12;2025-09-12;2025-09-16;Road;Atlas Haulage;Rigid Truck 10T;174;325;3058.2;185.62;Paper POD;Delivered - Late;Severe weather
+DEL-0433;SO-0705;CUS-0178;WH-024;1;2025-09-12;2025-09-15;2025-09-13;Road;BlueRoute Carriers;Rigid Truck 10T;331;121;372.5;245.38;Paper POD;Delivered - On Time;No Delay
+DEL-0434;SO-0709;CUS-0283;WH-038;1;2025-09-13;2025-09-15;2025-09-13;Road;BlueRoute Carriers;Light Truck / Van;37;261;957.0;73.64;Paper POD;Delivered - On Time;No Delay
+DEL-0435;SO-0702;CUS-0033;WH-006;1;2025-09-14;2025-09-16;2025-09-16;Road;Atlas Haulage;Rigid Truck 10T;350;224;2878.4;351.78;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0436;SO-0703;CUS-0079;WH-012;1;2025-09-14;2025-09-17;2025-09-17;Road;Swiftline Logistics;Rigid Truck 10T;809;321;743.0;669.52;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0437;SO-0704;CUS-0155;WH-022;1;2025-09-15;2025-09-13;2025-09-15;Road;TransNova 3PL;Light Truck / Van;38;126;877.6;51.98;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0438;SO-0708;CUS-0234;WH-032;1;2025-09-15;2025-09-16;2025-09-16;Road;Crescent Transport;Rigid Truck 10T;406;18;172.1;275.19;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0439;SO-0713;CUS-0172;WH-024;1;2025-09-15;2025-09-18;2025-09-19;Road;Own Fleet;Rigid Truck 10T;297;65;246.4;221.75;Paper POD;Delivered - Late;Loading delay at warehouse
+DEL-0440;SO-0714;CUS-0129;WH-018;1;2025-09-15;2025-09-19;2025-09-18;Road;Meridian Freight;Rigid Truck 10T;477;15;195.8;515.84;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0441;SO-0696;CUS-0003;WH-002;2;2025-09-16;2025-09-13;2025-09-19;Road;TransNova 3PL;Rigid Truck 10T;170;68;216.4;229.16;Paper POD;Delivered - Late;Driver shortage
+DEL-0442;SO-0715;CUS-0004;WH-002;1;2025-09-16;2025-09-21;2025-09-18;Road;Atlas Haulage;Rigid Truck 10T;524;269;600.1;622.4;Paper POD;Delivered - On Time;No Delay
+DEL-0443;SO-0704;CUS-0155;WH-022;2;2025-09-18;2025-09-13;2025-09-18;Road;NorthStar Distribution;Light Truck / Van;38;36;252.4;45.73;Electronic POD (handheld scan);Delivered - Late;Customer receiving window missed
+DEL-0444;SO-0720;CUS-0205;WH-028;1;2025-09-18;2025-09-19;2025-09-19;Road;Own Fleet;Light Truck / Van;45;55;327.6;64.25;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0445;SO-0723;CUS-0102;WH-014;1;2025-09-18;2025-09-21;2025-09-19;Road;Own Fleet;Heavy Truck (Semi-trailer);38;3617;29684.1;455.53;Paper POD;Delivered - On Time;No Delay
+DEL-0446;SO-0707;CUS-0221;WH-029;1;2025-09-19;2025-09-17;2025-09-21;Road;Own Fleet;Heavy Truck (Semi-trailer);239;3877;41917.8;946.22;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0447;SO-0718;CUS-0043;WH-006;1;2025-09-19;2025-09-20;2025-09-20;Road;Own Fleet;Rigid Truck 10T;115;121;269.0;129.23;Paper POD;Delivered - On Time;No Delay
+DEL-0448;SO-0721;CUS-0271;WH-038;1;2025-09-19;2025-09-21;2025-09-20;Road;Own Fleet;Rigid Truck 10T;163;841;2361.9;249.5;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0449;SO-0725;CUS-0028;WH-004;1;2025-09-20;2025-09-22;2025-09-22;Road;Own Fleet;Rigid Truck 10T;398;122;403.8;467.5;Paper POD;Delivered - On Time;No Delay
+DEL-0450;SO-0730;CUS-0062;WH-010;1;2025-09-21;2025-09-23;2025-09-23;Road;Own Fleet;Rigid Truck 10T;24;619;5593.0;105.6;Paper POD;Delivered - On Time;No Delay
+DEL-0451;SO-0732;CUS-0078;WH-012;1;2025-09-21;2025-09-24;2025-09-23;Road;Crescent Transport;Rigid Truck 10T;743;477;1724.0;627.64;Paper POD;Delivered - On Time;No Delay
+DEL-0452;SO-0733;CUS-0155;WH-022;1;2025-09-21;2025-09-21;2025-09-21;Road;Meridian Freight;Light Truck / Van;23;187;1727.5;54.29;Paper POD;Delivered - On Time;No Delay
+DEL-0453;SO-0731;CUS-0064;WH-010;1;2025-09-22;2025-09-24;2025-09-23;Road;Own Fleet;Rigid Truck 10T;483;135;987.0;437.2;Paper POD;Delivered - On Time;No Delay
+DEL-0454;SO-0734;CUS-0237;WH-031;1;2025-09-22;2025-09-28;2025-09-24;Road;TransNova 3PL;Rigid Truck 10T;738;1145;3446.4;513.18;Paper POD;Delivered - On Time;No Delay
+DEL-0455;SO-0715;CUS-0004;WH-002;2;2025-09-23;2025-09-21;2025-09-25;Road;Own Fleet;Rigid Truck 10T;524;106;236.5;618.77;Paper POD;Delivered - Late;Severe weather
+DEL-0456;SO-0724;CUS-0179;WH-024;1;2025-09-23;2025-09-21;2025-09-24;Road;Crescent Transport;Rigid Truck 10T;732;26;193.6;507.37;Electronic POD (handheld scan);Delivered - Short Shipped;Stock shortage at warehouse
+DEL-0457;SO-0735;CUS-0123;WH-018;1;2025-09-24;2025-09-26;2025-09-25;Road;NorthStar Distribution;Rigid Truck 10T;831;741;5492.1;923.15;Paper POD;Delivered - On Time;No Delay
+DEL-0458;SO-0740;CUS-0108;WH-016;1;2025-09-24;2025-09-26;2025-09-25;Road;Crescent Transport;Rigid Truck 10T;150;777;4021.5;239.06;Paper POD;Delivered - On Time;No Delay
+DEL-0459;SO-0741;CUS-0152;WH-022;1;2025-09-24;2025-09-30;2025-09-27;Road;Crescent Transport;Rigid Truck 10T;288;160;449.6;249.97;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0460;SO-0742;CUS-0237;WH-031;1;2025-09-25;2025-09-28;2025-09-27;Road;Own Fleet;Heavy Truck (Semi-trailer);374;1956;25506.2;762.44;Paper POD;Delivered - On Time;No Delay
+DEL-0461;SO-0745;CUS-0145;WH-020;1;2025-09-26;2025-09-29;2025-09-30;Road;Own Fleet;Rigid Truck 10T;365;40;189.1;350.68;Paper POD;Delivered - Late;Severe weather
+DEL-0462;SO-0748;CUS-0095;WH-014;1;2025-09-27;2025-09-30;2025-09-28;Road;NorthStar Distribution;Light Truck / Van;13;221;1611.9;62.48;Paper POD;Delivered - On Time;No Delay
+DEL-0463;SO-0751;CUS-0155;WH-022;1;2025-09-27;2025-09-30;2025-09-27;Road;Crescent Transport;Light Truck / Van;25;108;1440.7;52.25;Paper POD;Delivered - On Time;No Delay
+DEL-0464;SO-0733;CUS-0155;WH-022;2;2025-09-28;2025-09-21;2025-09-28;Road;Atlas Haulage;Light Truck / Van;23;152;1397.2;50.99;Paper POD;Delivered - Late;Customer receiving window missed
+DEL-0465;SO-0746;CUS-0182;WH-026;1;2025-09-28;2025-09-28;2025-09-29;Road;Own Fleet;Rigid Truck 10T;32;345;3267.2;98.85;Paper POD;Delivered - Late;Vehicle breakdown
+DEL-0466;SO-0752;CUS-0201;WH-028;1;2025-09-28;2025-09-29;2025-09-28;Road;Own Fleet;Light Truck / Van;36;64;653.6;62.59;Paper POD;Delivered - On Time;No Delay
+DEL-0467;SO-0754;CUS-0110;WH-016;1;2025-09-29;2025-10-03;2025-10-01;Road;Own Fleet;Rigid Truck 10T;91;20;50.4;136.4;Paper POD;Delivered - On Time;No Delay
+DEL-0468;SO-0757;CUS-0121;WH-018;1;2025-09-30;2025-10-04;2025-10-01;Road;Own Fleet;Rigid Truck 10T;96;145;411.8;136.61;Paper POD;Delivered - On Time;No Delay
+DEL-0469;SO-0755;CUS-0287;WH-040;1;2025-10-01;2025-10-02;2025-10-02;Road;Own Fleet;Light Truck / Van;44;131;292.1;49.4;Paper POD;Delivered - On Time;No Delay
+DEL-0470;SO-0750;CUS-0135;WH-018;1;2025-10-02;2025-10-01;2025-10-04;Road;TransNova 3PL;Rigid Truck 10T;499;59;657.3;542.47;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0471;SO-0761;CUS-0131;WH-017;1;2025-10-03;2025-10-05;2025-10-03;Road;NorthStar Distribution;Heavy Truck (Semi-trailer);17;2062;16276.0;216.18;Paper POD;Delivered - On Time;No Delay
+DEL-0472;SO-0762;CUS-0258;WH-036;1;2025-10-03;2025-10-03;2025-10-03;Road;Meridian Freight;Rigid Truck 10T;26;522;5161.3;97.57;Paper POD;Delivered - On Time;No Delay
+DEL-0473;SO-0763;CUS-0279;WH-038;1;2025-10-05;2025-10-05;2025-10-05;Road;TransNova 3PL;Light Truck / Van;5;24;113.6;45.43;Paper POD;Delivered - Short Shipped;No Delay
+DEL-0474;SO-0758;CUS-0002;WH-002;1;2025-10-06;2025-10-07;2025-10-09;Road;Own Fleet;Rigid Truck 10T;253;697;2247.9;340.78;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0475;SO-0765;CUS-0002;WH-002;1;2025-10-06;2025-10-10;2025-10-08;Road;NorthStar Distribution;Rigid Truck 10T;377;1102;6556.2;520.26;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0476;SO-0766;CUS-0168;WH-024;1;2025-10-07;2025-10-10;2025-10-10;Road;Meridian Freight;Rigid Truck 10T;227;445;2785.3;201.09;Paper POD;Delivered - On Time;No Delay
+DEL-0477;SO-0755;CUS-0287;WH-040;2;2025-10-08;2025-10-02;2025-10-12;Road;Own Fleet;Light Truck / Van;44;47;104.8;47.53;Paper POD;Delivered - Late;Driver shortage
+DEL-0478;SO-0771;CUS-0171;WH-024;1;2025-10-11;2025-10-10;2025-10-11;Road;Crescent Transport;Light Truck / Van;28;45;171.7;35.68;Paper POD;Delivered - Late;Severe weather
+DEL-0479;SO-0776;CUS-0067;WH-010;1;2025-10-12;2025-10-14;2025-10-12;Road;Own Fleet;Light Truck / Van;18;40;101.2;39.01;Paper POD;Delivered - On Time;No Delay
+DEL-0480;SO-0777;CUS-0108;WH-016;1;2025-10-12;2025-10-14;2025-10-13;Road;NorthStar Distribution;Rigid Truck 10T;149;186;2472.4;222.51;Paper POD;Delivered - On Time;No Delay
+DEL-0481;SO-0775;CUS-0035;WH-006;1;2025-10-13;2025-10-15;2025-10-16;Road;Own Fleet;Rigid Truck 10T;351;393;2621.1;350.05;Electronic POD (handheld scan);Delivered - Late;Driver shortage
+DEL-0482;SO-0782;CUS-0164;WH-022;1;2025-10-13;2025-10-16;2025-10-19;Road;NorthStar Distribution;Rigid Truck 10T;166;202;1604.3;169.19;Paper POD;Delivered - Late;Loading delay at warehouse
+DEL-0483;SO-0774;CUS-0030;WH-004;1;2025-10-14;2025-10-14;2025-10-15;Road;BlueRoute Carriers;Rigid Truck 10T;114;506;2656.0;187.0;Paper POD;Delivered - Late;Loading delay at warehouse
+DEL-0484;SO-0781;CUS-0123;WH-018;1;2025-10-14;2025-10-18;2025-10-17;Road;Own Fleet;Rigid Truck 10T;362;423;951.6;408.28;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0485;SO-0786;CUS-0244;WH-034;1;2025-10-14;2025-10-18;2025-10-15;Road;Own Fleet;Rigid Truck 10T;545;358;3975.4;506.59;Paper POD;Delivered - On Time;No Delay
+DEL-0486;SO-0791;CUS-0076;WH-012;1;2025-10-17;2025-10-20;2025-10-18;Road;BlueRoute Carriers;Rigid Truck 10T;89;513;1328.7;111.47;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0487;SO-0795;CUS-0051;WH-008;1;2025-10-17;2025-10-20;2025-10-18;Road;Own Fleet;Rigid Truck 10T;62;95;537.6;88.91;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0488;SO-0798;CUS-0104;WH-014;1;2025-10-17;2025-10-18;2025-10-17;Road;Own Fleet;Light Truck / Van;29;280;1462.4;70.3;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0489;SO-0800;CUS-0240;WH-032;1;2025-10-17;2025-10-20;2025-10-19;Road;Crescent Transport;Rigid Truck 10T;749;668;7942.4;564.94;Paper POD;Delivered - On Time;No Delay
+DEL-0490;SO-0785;CUS-0166;WH-024;1;2025-10-18;2025-10-16;2025-10-18;Road;Swiftline Logistics;Light Truck / Van;18;152;1138.5;41.76;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0491;SO-0788;CUS-0002;WH-002;1;2025-10-18;2025-10-21;2025-10-19;Road;Own Fleet;Rigid Truck 10T;889;477;1311.8;1031.02;Paper POD;Delivered - On Time;No Delay
+DEL-0492;SO-0801;CUS-0269;WH-036;1;2025-10-18;2025-10-19;2025-10-18;Road;Swiftline Logistics;Light Truck / Van;20;33;436.9;39.21;Paper POD;Delivered - On Time;No Delay
+DEL-0493;SO-0799;CUS-0197;WH-028;1;2025-10-19;2025-10-21;2025-10-19;Road;Crescent Transport;Rigid Truck 10T;24;771;7042.2;130.85;Paper POD;Delivered - On Time;No Delay
+DEL-0494;SO-0804;CUS-0300;WH-040;1;2025-10-19;2025-10-20;2025-10-19;Road;Own Fleet;Light Truck / Van;31;74;184.3;42.86;Paper POD;Delivered - On Time;No Delay
+DEL-0495;SO-0802;CUS-0136;WH-020;1;2025-10-20;2025-10-24;2025-10-22;Road;TransNova 3PL;Rigid Truck 10T;509;576;956.2;483.48;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0496;SO-0808;CUS-0219;WH-030;1;2025-10-20;2025-10-23;2025-10-21;Road;Meridian Freight;Rigid Truck 10T;588;57;477.4;403.12;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0497;SO-0807;CUS-0191;WH-025;1;2025-10-21;2025-10-24;2025-10-24;Road;Crescent Transport;Heavy Truck (Semi-trailer);593;2862;42719.0;2254.86;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0498;SO-0810;CUS-0241;WH-034;1;2025-10-23;2025-10-26;2025-10-24;Road;TransNova 3PL;Rigid Truck 10T;135;920;2633.2;163.94;Paper POD;Delivered - On Time;No Delay
+DEL-0499;SO-0812;CUS-0288;WH-040;1;2025-10-23;2025-10-25;2025-10-24;Road;TransNova 3PL;Light Truck / Van;30;432;1132.4;51.92;Paper POD;Delivered - On Time;No Delay
+DEL-0500;SO-0814;CUS-0107;WH-016;1;2025-10-23;2025-10-27;2025-10-25;Road;Own Fleet;Rigid Truck 10T;829;466;1765.4;941.0;Paper POD;Delivered - On Time;No Delay
+DEL-0501;SO-0815;CUS-0161;WH-021;1;2025-10-23;2025-10-27;2025-10-26;Road;BlueRoute Carriers;Light Truck / Van;36;412;848.7;50.87;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0502;SO-0816;CUS-0194;WH-026;1;2025-10-23;2025-10-26;2025-10-25;Road;Own Fleet;Rigid Truck 10T;598;348;3287.1;646.94;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0503;SO-0817;CUS-0231;WH-032;1;2025-10-23;2025-10-23;2025-10-23;Road;Own Fleet;Light Truck / Van;25;44;280.7;33.72;Paper POD;Delivered - On Time;No Delay
+DEL-0504;SO-0821;CUS-0235;WH-032;1;2025-10-23;2025-10-25;2025-10-23;Road;Atlas Haulage;Light Truck / Van;37;30;219.8;37.15;Paper POD;Delivered - On Time;No Delay
+DEL-0505;SO-0822;CUS-0282;WH-038;1;2025-10-24;2025-10-29;2025-10-25;Road;NorthStar Distribution;Rigid Truck 10T;747;1253;3587.8;923.43;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0506;SO-0785;CUS-0166;WH-024;2;2025-10-25;2025-10-16;2025-10-25;Road;Own Fleet;Light Truck / Van;18;48;359.5;33.97;Paper POD;Delivered - Late;Loading delay at warehouse
+DEL-0507;SO-0819;CUS-0092;WH-014;1;2025-10-25;2025-10-29;2025-10-28;Road;Meridian Freight;Rigid Truck 10T;367;369;992.6;440.31;Paper POD;Delivered - On Time;No Delay
+DEL-0508;SO-0824;CUS-0141;WH-020;1;2025-10-25;2025-10-26;2025-10-25;Road;Atlas Haulage;Light Truck / Van;30;9;22.9;46.05;Paper POD;Delivered - On Time;No Delay
+DEL-0509;SO-0825;CUS-0231;WH-032;1;2025-10-25;2025-10-26;2025-10-25;Road;Own Fleet;Light Truck / Van;16;31;126.7;29.14;Paper POD;Delivered - On Time;No Delay
+DEL-0510;SO-0830;CUS-0199;WH-028;1;2025-10-26;2025-10-30;2025-10-28;Road;Own Fleet;Rigid Truck 10T;473;390;3720.5;547.08;Paper POD;Delivered - Short Shipped;No Delay
+DEL-0511;SO-0832;CUS-0077;WH-012;1;2025-10-27;2025-11-02;2025-10-29;Road;Own Fleet;Rigid Truck 10T;708;972;7824.8;661.23;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0512;SO-0807;CUS-0191;WH-025;2;2025-10-28;2025-10-24;2025-10-31;Road;Meridian Freight;Heavy Truck (Semi-trailer);593;953;14222.0;751.44;Paper POD;Delivered - Late;Customer receiving window missed
+DEL-0513;SO-0828;CUS-0100;WH-014;1;2025-10-28;2025-10-30;2025-10-31;Road;Own Fleet;Rigid Truck 10T;281;28;291.6;341.54;Electronic POD (handheld scan);Delivered - Late;Customer receiving window missed
+DEL-0514;SO-0829;CUS-0196;WH-028;1;2025-10-28;2025-11-01;2025-10-29;Road;Meridian Freight;Heavy Truck (Semi-trailer);533;977;9142.6;661.36;Paper POD;Delivered - On Time;No Delay
+DEL-0515;SO-0834;CUS-0251;WH-033;1;2025-10-28;2025-11-02;2025-11-02;Road;NorthStar Distribution;Heavy Truck (Semi-trailer);302;2807;25375.8;797.17;Paper POD;Delivered - On Time;No Delay
+DEL-0516;SO-0836;CUS-0018;WH-004;1;2025-10-28;2025-10-29;2025-10-28;Road;Swiftline Logistics;Light Truck / Van;32;33;104.3;58.47;Paper POD;Delivered - On Time;No Delay
+DEL-0517;SO-0837;CUS-0152;WH-022;1;2025-10-28;2025-11-01;2025-10-31;Road;TransNova 3PL;Rigid Truck 10T;563;268;2980.2;483.4;Paper POD;Delivered - On Time;No Delay
+DEL-0518;SO-0827;CUS-0037;WH-006;1;2025-10-29;2025-10-28;2025-10-30;Road;Atlas Haulage;Rigid Truck 10T;119;16;45.4;130.34;Paper POD;Delivered - Short Shipped;Stock shortage at warehouse
+DEL-0519;SO-0833;CUS-0118;WH-016;1;2025-10-29;2025-10-30;2025-10-30;Road;Own Fleet;Rigid Truck 10T;149;97;271.6;200.5;Paper POD;Delivered - On Time;No Delay
+DEL-0520;SO-0835;CUS-0268;WH-036;1;2025-10-29;2025-10-31;2025-11-02;Road;Swiftline Logistics;Rigid Truck 10T;247;95;219.5;211.03;Paper POD;Delivered - Late;Loading delay at warehouse
+DEL-0521;SO-0842;CUS-0035;WH-006;1;2025-10-31;2025-11-05;2025-11-02;Road;Own Fleet;Rigid Truck 10T;679;282;859.2;606.64;Paper POD;Delivered - On Time;No Delay
+DEL-0522;SO-0844;CUS-0141;WH-020;1;2025-10-31;2025-11-01;2025-10-31;Road;Own Fleet;Light Truck / Van;39;62;127.7;51.36;Paper POD;Delivered - On Time;No Delay
+DEL-0523;SO-0850;CUS-0138;WH-020;1;2025-11-02;2025-11-05;2025-11-03;Road;Atlas Haulage;Rigid Truck 10T;273;176;561.4;274.45;Paper POD;Delivered - On Time;No Delay
+DEL-0524;SO-0851;CUS-0264;WH-036;1;2025-11-02;2025-11-03;2025-11-03;Road;Own Fleet;Rigid Truck 10T;148;18;50.6;136.38;Paper POD;Delivered - On Time;No Delay
+DEL-0525;SO-0852;CUS-0173;WH-024;1;2025-11-02;2025-11-03;2025-11-02;Road;Meridian Freight;Light Truck / Van;37;80;453.4;41.73;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0526;SO-0849;CUS-0086;WH-011;1;2025-11-03;2025-11-07;2025-11-04;Road;Own Fleet;Heavy Truck (Semi-trailer);274;3762;19603.9;439.12;Paper POD;Delivered - On Time;No Delay
+DEL-0527;SO-0856;CUS-0217;WH-030;1;2025-11-04;2025-11-07;2025-11-08;Road;TransNova 3PL;Rigid Truck 10T;201;38;106.0;152.5;Paper POD;Delivered - Late;Severe weather
+DEL-0528;SO-0858;CUS-0014;WH-002;1;2025-11-04;2025-11-07;2025-11-05;Road;Own Fleet;Rigid Truck 10T;105;102;242.4;157.92;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0529;SO-0840;CUS-0182;WH-026;1;2025-11-05;2025-11-02;2025-11-05;Road;Atlas Haulage;Light Truck / Van;33;612;2299.9;75.62;Electronic POD (handheld scan);Delivered - Late;Stock shortage at warehouse
+DEL-0530;SO-0854;CUS-0155;WH-022;1;2025-11-05;2025-11-04;2025-11-05;Road;BlueRoute Carriers;Light Truck / Van;20;219;946.0;45.24;Paper POD;Delivered - Late;Customer receiving window missed
+DEL-0531;SO-0859;CUS-0197;WH-028;1;2025-11-06;2025-11-07;2025-11-06;Road;Swiftline Logistics;Rigid Truck 10T;17;425;5056.6;103.98;Paper POD;Delivered - On Time;No Delay
+DEL-0532;SO-0864;CUS-0042;WH-006;1;2025-11-07;2025-11-11;2025-11-10;Road;BlueRoute Carriers;Heavy Truck (Semi-trailer);251;4631;36060.8;841.08;Paper POD;Delivered - On Time;No Delay
+DEL-0533;SO-0866;CUS-0041;WH-005;1;2025-11-09;2025-11-14;2025-11-11;Road;NorthStar Distribution;Rigid Truck 10T;744;1925;5293.8;705.32;Paper POD;Delivered - On Time;No Delay
+DEL-0534;SO-0870;CUS-0287;WH-040;1;2025-11-12;2025-11-13;2025-11-14;Road;Atlas Haulage;Rigid Truck 10T;42;553;5375.2;114.09;Paper POD;Delivered - Late;Severe weather
+DEL-0535;SO-0874;CUS-0282;WH-038;1;2025-11-13;2025-11-15;2025-11-16;Road;Own Fleet;Heavy Truck (Semi-trailer);530;3920;9877.5;740.47;Electronic POD (handheld scan);Delivered - Late;Driver shortage
+DEL-0536;SO-0876;CUS-0214;WH-030;1;2025-11-14;2025-11-14;2025-11-15;Road;Own Fleet;Rigid Truck 10T;74;264;1012.2;80.53;Paper POD;Delivered - Late;Traffic / route congestion
+DEL-0537;SO-0879;CUS-0250;WH-034;1;2025-11-14;2025-11-14;2025-11-14;Road;Own Fleet;Light Truck / Van;36;3;39.1;45.36;Paper POD;Delivered - On Time;No Delay
+DEL-0538;SO-0880;CUS-0079;WH-012;1;2025-11-15;2025-11-19;2025-11-17;Road;Meridian Freight;Rigid Truck 10T;527;737;2804.6;469.27;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0539;SO-0884;CUS-0168;WH-024;1;2025-11-15;2025-11-18;2025-11-17;Road;Own Fleet;Rigid Truck 10T;650;383;3054.3;482.03;Paper POD;Delivered - On Time;No Delay
+DEL-0540;SO-0882;CUS-0248;WH-034;1;2025-11-16;2025-11-17;2025-11-17;Road;TransNova 3PL;Rigid Truck 10T;85;47;613.1;103.59;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0541;SO-0885;CUS-0241;WH-034;1;2025-11-17;2025-11-18;2025-11-18;Road;Meridian Freight;Rigid Truck 10T;121;357;3420.1;160.56;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0542;SO-0883;CUS-0096;WH-014;1;2025-11-20;2025-11-17;2025-11-23;Road;Own Fleet;Rigid Truck 10T;79;36;110.8;124.2;Electronic POD (handheld scan);Delivered - Late;Stock shortage at warehouse
+DEL-0543;SO-0891;CUS-0226;WH-032;1;2025-11-21;2025-11-24;2025-11-23;Road;Meridian Freight;Rigid Truck 10T;410;306;792.5;283.87;Paper POD;Delivered - On Time;No Delay
+DEL-0544;SO-0896;CUS-0211;WH-030;1;2025-11-21;2025-11-27;2025-11-22;Road;BlueRoute Carriers;Rigid Truck 10T;824;892;8204.9;630.96;Electronic POD (handheld scan);Delivered - Short Shipped;No Delay
+DEL-0545;SO-0897;CUS-0095;WH-014;1;2025-11-24;2025-11-26;2025-11-24;Road;Own Fleet;Light Truck / Van;8;274;1272.8;56.18;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0546;SO-0900;CUS-0297;WH-039;1;2025-11-27;2025-11-29;2025-11-28;Road;Own Fleet;Rigid Truck 10T;96;1371;7762.0;179.54;Paper POD;Delivered - On Time;No Delay
+DEL-0547;SO-0901;CUS-0079;WH-012;1;2025-11-27;2025-12-01;2025-11-28;Road;Own Fleet;Rigid Truck 10T;337;331;1786.9;310.29;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0548;SO-0902;CUS-0129;WH-018;1;2025-11-28;2025-11-30;2025-11-29;Road;Own Fleet;Rigid Truck 10T;235;16;198.2;273.62;Paper POD;Delivered - On Time;No Delay
+DEL-0549;SO-0903;CUS-0287;WH-040;1;2025-11-28;2025-11-30;2025-12-02;Road;TransNova 3PL;Rigid Truck 10T;31;726;3906.7;90.94;Paper POD;Delivered - Late;Traffic / route congestion
+DEL-0550;SO-0909;CUS-0179;WH-024;1;2025-11-29;2025-12-03;2025-11-30;Road;Own Fleet;Rigid Truck 10T;265;115;349.6;201.73;Paper POD;Delivered - On Time;No Delay
+DEL-0551;SO-0910;CUS-0230;WH-032;1;2025-11-29;2025-12-04;2025-12-01;Road;NorthStar Distribution;Rigid Truck 10T;599;168;485.5;397.64;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0552;SO-0911;CUS-0295;WH-040;1;2025-11-29;2025-12-02;2025-11-30;Road;Own Fleet;Rigid Truck 10T;607;55;276.1;498.15;Paper POD;Delivered - On Time;No Delay
+DEL-0553;SO-0906;CUS-0045;WH-006;1;2025-11-30;2025-11-29;2025-11-30;Road;Own Fleet;Light Truck / Van;34;274;2977.2;75.68;Paper POD;Delivered - Late;Vehicle breakdown
+DEL-0554;SO-0907;CUS-0067;WH-010;1;2025-11-30;2025-12-01;2025-11-30;Road;Meridian Freight;Light Truck / Van;10;101;567.2;40.08;Paper POD;Delivered - On Time;No Delay
+DEL-0555;SO-0912;CUS-0068;WH-010;1;2025-11-30;2025-12-02;2025-12-01;Road;TransNova 3PL;Rigid Truck 10T;71;25;58.5;88.92;Paper POD;Delivered - Short Shipped;No Delay
+DEL-0556;SO-0908;CUS-0096;WH-014;1;2025-12-01;2025-12-02;2025-12-05;Road;Own Fleet;Rigid Truck 10T;118;39;120.1;165.91;Paper POD;Delivered - Late;Vehicle breakdown
+DEL-0557;SO-0915;CUS-0288;WH-040;1;2025-12-02;2025-12-03;2025-12-03;Road;Swiftline Logistics;Rigid Truck 10T;127;333;2029.5;146.09;Paper POD;Delivered - On Time;No Delay
+DEL-0558;SO-0918;CUS-0114;WH-016;1;2025-12-02;2025-12-03;2025-12-02;Road;Own Fleet;Light Truck / Van;30;89;412.1;60.38;Paper POD;Delivered - On Time;No Delay
+DEL-0559;SO-0919;CUS-0167;WH-024;1;2025-12-02;2025-12-07;2025-12-03;Road;Crescent Transport;Rigid Truck 10T;673;588;5624.4;522.86;Paper POD;Delivered - On Time;No Delay
+DEL-0560;SO-0916;CUS-0018;WH-004;1;2025-12-03;2025-12-02;2025-12-03;Road;Own Fleet;Light Truck / Van;14;284;2076.2;67.71;Paper POD;Delivered - Late;Loading delay at warehouse
+DEL-0561;SO-0921;CUS-0242;WH-034;1;2025-12-03;2025-12-08;2025-12-06;Road;Swiftline Logistics;Rigid Truck 10T;280;441;917.3;263.21;Paper POD;Delivered - Short Shipped;No Delay
+DEL-0562;SO-0920;CUS-0167;WH-024;1;2025-12-04;2025-12-07;2025-12-07;Road;Own Fleet;Heavy Truck (Semi-trailer);456;2071;19463.5;518.51;Paper POD;Delivered - On Time;No Delay
+DEL-0563;SO-0925;CUS-0182;WH-026;1;2025-12-05;2025-12-08;2025-12-05;Road;Own Fleet;Rigid Truck 10T;24;944;5288.5;111.32;Paper POD;Delivered - On Time;No Delay
+DEL-0564;SO-0930;CUS-0151;WH-022;1;2025-12-05;2025-12-10;2025-12-08;Road;Meridian Freight;Rigid Truck 10T;223;343;740.9;203.7;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0565;SO-0927;CUS-0034;WH-006;1;2025-12-06;2025-12-09;2025-12-07;Road;NorthStar Distribution;Rigid Truck 10T;181;686;3856.3;220.28;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0566;SO-0931;CUS-0184;WH-026;1;2025-12-06;2025-12-08;2025-12-06;Road;Own Fleet;Light Truck / Van;40;313;2265.9;78.98;Electronic POD (handheld scan);Delivered - Short Shipped;No Delay
+DEL-0567;SO-0932;CUS-0006;WH-002;1;2025-12-07;2025-12-08;2025-12-08;Road;Own Fleet;Rigid Truck 10T;105;27;84.0;156.34;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0568;SO-0933;CUS-0278;WH-038;1;2025-12-07;2025-12-07;2025-12-07;Road;Meridian Freight;Light Truck / Van;30;28;333.2;63.07;Paper POD;Delivered - On Time;No Delay
+DEL-0569;SO-0935;CUS-0085;WH-012;1;2025-12-07;2025-12-08;2025-12-07;Road;Own Fleet;Light Truck / Van;22;68;157.8;39.46;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0570;SO-0936;CUS-0291;WH-040;1;2025-12-08;2025-12-11;2025-12-12;Road;Atlas Haulage;Rigid Truck 10T;320;67;421.4;278.61;Electronic POD (handheld scan);Delivered - Late;Vehicle breakdown
+DEL-0571;SO-0937;CUS-0047;WH-008;1;2025-12-08;2025-12-11;2025-12-08;Road;TransNova 3PL;Light Truck / Van;34;709;2387.3;70.5;Paper POD;Delivered - On Time;No Delay
+DEL-0572;SO-0926;CUS-0242;WH-034;1;2025-12-10;2025-12-10;2025-12-13;Road;BlueRoute Carriers;Rigid Truck 10T;283;332;3031.4;286.76;Electronic POD (handheld scan);Delivered - Late;Stock shortage at warehouse
+DEL-0573;SO-0941;CUS-0176;WH-023;1;2025-12-10;2025-12-16;2025-12-11;Road;NorthStar Distribution;Heavy Truck (Semi-trailer);771;2034;11103.3;642.12;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0574;SO-0939;CUS-0146;WH-019;1;2025-12-11;2025-12-12;2025-12-11;Road;Own Fleet;Heavy Truck (Semi-trailer);33;2336;15449.4;214.77;Paper POD;Delivered - On Time;No Delay
+DEL-0575;SO-0942;CUS-0267;WH-035;1;2025-12-11;2025-12-15;2025-12-14;Road;Atlas Haulage;Heavy Truck (Semi-trailer);735;1885;11767.8;686.17;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0576;SO-0944;CUS-0155;WH-022;1;2025-12-11;2025-12-13;2025-12-11;Road;Meridian Freight;Rigid Truck 10T;26;449;3633.0;83.53;Paper POD;Delivered - On Time;No Delay
+DEL-0577;SO-0943;CUS-0037;WH-006;1;2025-12-13;2025-12-14;2025-12-14;Road;Own Fleet;Rigid Truck 10T;75;69;803.3;101.13;Paper POD;Delivered - On Time;No Delay
+DEL-0578;SO-0945;CUS-0220;WH-030;1;2025-12-13;2025-12-13;2025-12-14;Road;Own Fleet;Rigid Truck 10T;138;42;291.9;114.16;Paper POD;Delivered - Late;Severe weather
+DEL-0579;SO-0947;CUS-0002;WH-002;1;2025-12-13;2025-12-18;2025-12-15;Road;BlueRoute Carriers;Rigid Truck 10T;348;191;476.3;427.56;Paper POD;Delivered - On Time;No Delay
+DEL-0580;SO-0946;CUS-0295;WH-040;1;2025-12-15;2025-12-14;2025-12-17;Road;Own Fleet;Rigid Truck 10T;573;38;85.2;470.06;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0581;SO-0950;CUS-0285;WH-038;1;2025-12-15;2025-12-17;2025-12-16;Road;Own Fleet;Rigid Truck 10T;542;324;808.4;663.37;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0582;SO-0953;CUS-0222;WH-030;1;2025-12-17;2025-12-21;2025-12-18;Road;Own Fleet;Heavy Truck (Semi-trailer);43;4329;19472.8;245.36;Paper POD;Delivered - On Time;No Delay
+DEL-0583;SO-0955;CUS-0142;WH-020;1;2025-12-17;2025-12-18;2025-12-18;Road;NorthStar Distribution;Rigid Truck 10T;117;47;462.6;137.9;Paper POD;Delivered - On Time;No Delay
+DEL-0584;SO-0958;CUS-0204;WH-028;1;2025-12-17;2025-12-20;2025-12-19;Road;Crescent Transport;Rigid Truck 10T;865;28;373.5;906.0;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0585;SO-0959;CUS-0262;WH-036;1;2025-12-19;2025-12-20;2025-12-21;Road;Own Fleet;Rigid Truck 10T;471;46;405.4;377.98;Paper POD;Delivered - Late;Severe weather
+DEL-0586;SO-0962;CUS-0169;WH-024;1;2025-12-19;2025-12-20;2025-12-19;Road;Meridian Freight;Rigid Truck 10T;32;574;5212.5;97.09;Paper POD;Delivered - On Time;No Delay
+DEL-0587;SO-0954;CUS-0098;WH-014;1;2025-12-21;2025-12-19;2025-12-24;Road;Own Fleet;Rigid Truck 10T;392;28;59.6;457.66;Electronic POD (handheld scan);Delivered - Late;Stock shortage at warehouse
+DEL-0588;SO-0956;CUS-0037;WH-006;1;2025-12-21;2025-12-19;2025-12-22;Road;BlueRoute Carriers;Rigid Truck 10T;96;37;78.8;111.44;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0589;SO-0964;CUS-0126;WH-018;1;2025-12-21;2025-12-21;2025-12-21;Road;Own Fleet;Light Truck / Van;19;61;514.4;51.92;Paper POD;Delivered - On Time;No Delay
+DEL-0590;SO-0957;CUS-0062;WH-010;1;2025-12-22;2025-12-21;2025-12-22;Road;Swiftline Logistics;Heavy Truck (Semi-trailer);34;1073;11982.8;177.72;Paper POD;Delivered - Late;Stock shortage at warehouse
+DEL-0591;SO-0965;CUS-0132;WH-018;1;2025-12-22;2025-12-25;2025-12-23;Road;BlueRoute Carriers;Heavy Truck (Semi-trailer);351;1970;18399.8;571.75;Paper POD;Delivered - On Time;No Delay
+DEL-0592;SO-0971;CUS-0186;WH-026;1;2025-12-22;2025-12-25;2025-12-23;Road;Own Fleet;Rigid Truck 10T;117;71;521.5;153.67;Paper POD;Delivered - On Time;No Delay
+DEL-0593;SO-0969;CUS-0041;WH-005;1;2025-12-23;2025-12-28;2025-12-27;Road;Own Fleet;Rigid Truck 10T;409;1271;2995.6;402.28;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0594;SO-0970;CUS-0076;WH-012;1;2025-12-23;2025-12-25;2025-12-24;Road;BlueRoute Carriers;Rigid Truck 10T;114;453;4425.8;162.02;Paper POD;Delivered - On Time;No Delay
+DEL-0595;SO-0972;CUS-0209;WH-028;1;2025-12-23;2025-12-25;2025-12-24;Road;Own Fleet;Rigid Truck 10T;72;239;2646.8;134.94;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0596;SO-0974;CUS-0242;WH-034;1;2025-12-24;2025-12-28;2025-12-25;Road;BlueRoute Carriers;Rigid Truck 10T;215;532;2676.6;228.61;Electronic POD (handheld scan);Delivered - On Time;No Delay
+DEL-0597;SO-0978;CUS-0286;WH-040;1;2025-12-25;2025-12-28;2025-12-28;Road;BlueRoute Carriers;Rigid Truck 10T;122;604;1439.3;136.33;Paper POD;Delivered - On Time;No Delay
+DEL-0598;SO-0979;CUS-0003;WH-002;1;2025-12-26;2025-12-29;2025-12-30;Road;Atlas Haulage;Rigid Truck 10T;627;285;723.1;736.93;Paper POD;Delivered - Late;Traffic / route congestion
+DEL-0599;SO-0988;CUS-0166;WH-024;1;2025-12-26;2025-12-28;2025-12-26;Road;Own Fleet;Light Truck / Van;36;415;1791.0;54.75;Paper POD;Delivered - On Time;No Delay
+DEL-0600;SO-0987;CUS-0133;WH-018;1;2025-12-27;2025-12-29;2025-12-31;Road;Meridian Freight;Rigid Truck 10T;878;158;1818.6;933.46;Electronic POD (handheld scan);Delivered - Late;Loading delay at warehouse

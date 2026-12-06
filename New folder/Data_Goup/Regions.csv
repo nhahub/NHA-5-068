@@ -1,0 +1,41 @@
+Region_ID;Country_ID;Region_Name;Region_Type;Region_Code;Sales_Zone;Has_PepsiCo_Factory;Has_Distribution_Center;Distribution_Priority;Region_Status
+REG-001;CNT-001;Texas;State;USA-T1;USA Zone A;Y;N;High;Active
+REG-002;CNT-001;Illinois;State;USA-I2;USA Zone B;N;Y;Medium;Active
+REG-003;CNT-002;Ontario;Province;CAN-O1;CAN Zone A;Y;N;Medium;Active
+REG-004;CNT-002;Quebec;Province;CAN-Q2;CAN Zone B;N;Y;Medium;Active
+REG-005;CNT-003;Estado de Mexico;State;MEX-EDM1;MEX Zone A;Y;N;Medium;Active
+REG-006;CNT-003;Jalisco;State;MEX-J2;MEX Zone B;N;Y;Medium;Active
+REG-007;CNT-004;Sao Paulo;State;BRA-SP1;BRA Zone A;Y;N;Medium;Active
+REG-008;CNT-004;Parana;State;BRA-P2;BRA Zone B;N;Y;Medium;Active
+REG-009;CNT-005;Buenos Aires Province;Province;ARG-BAP1;ARG Zone A;Y;N;Medium;Active
+REG-010;CNT-005;Cordoba;Province;ARG-C2;ARG Zone B;N;Y;Medium;Active
+REG-011;CNT-006;Valle del Cauca;Department;COL-VDC1;COL Zone A;Y;N;Medium;Active
+REG-012;CNT-006;Antioquia;Department;COL-A2;COL Zone B;N;Y;Medium;Active
+REG-013;CNT-007;England;Constituent Country;GBR-E1;GBR Zone A;Y;N;High;Active
+REG-014;CNT-007;Scotland;Constituent Country;GBR-S2;GBR Zone B;N;Y;High;Active
+REG-015;CNT-008;North Holland;Province;NLD-NH1;NLD Zone A;Y;N;Medium;Active
+REG-016;CNT-008;South Holland;Province;NLD-SH2;NLD Zone B;N;Y;High;Active
+REG-017;CNT-009;Andalusia;Autonomous Community;ESP-A1;ESP Zone A;Y;N;High;Active
+REG-018;CNT-009;Catalonia;Autonomous Community;ESP-C2;ESP Zone B;N;Y;Medium;Active
+REG-019;CNT-010;Greater Poland;Voivodeship;POL-GP1;POL Zone A;Y;N;Medium;Active
+REG-020;CNT-010;Masovian;Voivodeship;POL-M2;POL Zone B;N;Y;Medium;Active
+REG-021;CNT-011;Marmara;Geographic Region;TUR-M1;TUR Zone A;Y;N;High;Active
+REG-022;CNT-011;Aegean;Geographic Region;TUR-A2;TUR Zone B;N;Y;Medium;Active
+REG-023;CNT-012;Greater Cairo;Governorate Group;EGY-GC1;EGY Zone A;Y;N;High;Active
+REG-024;CNT-012;Alexandria;Governorate;EGY-A2;EGY Zone B;N;Y;Medium;Active
+REG-025;CNT-013;Riyadh Province;Province;SAU-RP1;SAU Zone A;Y;N;Medium;Active
+REG-026;CNT-013;Makkah Province;Province;SAU-MP2;SAU Zone B;N;Y;High;Active
+REG-027;CNT-014;Dubai;Emirate;ARE-D1;ARE Zone A;Y;N;Medium;Active
+REG-028;CNT-014;Abu Dhabi;Emirate;ARE-AD2;ARE Zone B;N;Y;Medium;Active
+REG-029;CNT-015;Punjab;State;IND-P1;IND Zone A;Y;N;Medium;Active
+REG-030;CNT-015;Maharashtra;State;IND-M2;IND Zone B;N;Y;High;Active
+REG-031;CNT-016;Punjab;Province;PAK-P1;PAK Zone A;Y;N;Medium;Active
+REG-032;CNT-016;Sindh;Province;PAK-S2;PAK Zone B;N;Y;Medium;Active
+REG-033;CNT-017;Guangdong;Province;CHN-G1;CHN Zone A;Y;N;High;Active
+REG-034;CNT-017;Jiangsu;Province;CHN-J2;CHN Zone B;N;Y;High;Active
+REG-035;CNT-018;Central Thailand;Region;THA-CT1;THA Zone A;Y;N;Medium;Active
+REG-036;CNT-018;Bangkok Metropolitan;Region;THA-BM2;THA Zone B;N;Y;Medium;Active
+REG-037;CNT-019;Victoria;State;AUS-V1;AUS Zone A;Y;N;Medium;Active
+REG-038;CNT-019;New South Wales;State;AUS-NSW2;AUS Zone B;N;Y;Medium;Active
+REG-039;CNT-020;Gauteng;Province;ZAF-G1;ZAF Zone A;Y;N;High;Active
+REG-040;CNT-020;Western Cape;Province;ZAF-WC2;ZAF Zone B;N;Y;Medium;Active

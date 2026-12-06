@@ -1,0 +1,251 @@
+Material_ID;Material_Code;Material_Name;Material_Category;Material_Type;Unit_of_Measure;Standard_Cost_USD;Primary_Supplier_ID;Shelf_Life_Days;Storage_Condition;Allergen_Declaration;Hazard_Classification;Material_Status
+MAT-0001;ARM-10007;Chipping Potatoes - Atlantic;Agricultural Raw Material;Raw Material;KG;0.3;SUP-0004;120.0;Controlled atmosphere store 8-10 C;Not Applicable;Non-hazardous;Active
+MAT-0002;ARM-10014;Chipping Potatoes - Hermes;Agricultural Raw Material;Raw Material;KG;0.3;SUP-0006;120.0;Controlled atmosphere store 8-10 C;Not Applicable;Non-hazardous;Active
+MAT-0003;ARM-10021;Chipping Potatoes - Innovator;Agricultural Raw Material;Raw Material;KG;0.3;SUP-0009;120.0;Controlled atmosphere store 8-10 C;Not Applicable;Non-hazardous;Active
+MAT-0004;ARM-10028;Chipping Potatoes - Lady Rosetta;Agricultural Raw Material;Raw Material;KG;0.3;SUP-0006;120.0;Controlled atmosphere store 8-10 C;Not Applicable;Non-hazardous;Active
+MAT-0005;ARM-10035;Chipping Potatoes - Saturna;Agricultural Raw Material;Raw Material;KG;0.3;SUP-0021;120.0;Controlled atmosphere store 8-10 C;Not Applicable;Non-hazardous;Active
+MAT-0006;ARM-10042;Corn Flour (Fine);Agricultural Raw Material;Raw Material;KG;0.5;SUP-0002;270.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0007;ARM-10049;Corn Pellets for Popped Chips;Agricultural Raw Material;Raw Material;KG;1.1;SUP-0016;270.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0008;ARM-10056;Degermed Corn Grits;Agricultural Raw Material;Raw Material;KG;0.42;SUP-0009;270.0;Ambient silo, ventilated;Not Applicable;Non-hazardous;Active
+MAT-0009;ARM-10063;Long Grain Parboiled Rice;Agricultural Raw Material;Raw Material;KG;0.85;SUP-0027;540.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0010;ARM-10070;Masa Harina (Nixtamalized Corn Flour);Agricultural Raw Material;Raw Material;KG;0.65;SUP-0003;270.0;Ambient, dry;Non-hazardous;Non-hazardous;Active
+MAT-0011;ARM-10077;Oat Flour;Agricultural Raw Material;Raw Material;KG;0.7;SUP-0008;270.0;Ambient, dry;Gluten (Oats);Non-hazardous;Active
+MAT-0012;ARM-10084;Popcorn Kernels (Mushroom Type);Agricultural Raw Material;Raw Material;KG;0.75;SUP-0020;365.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0013;ARM-10091;Rice Meal;Agricultural Raw Material;Raw Material;KG;0.55;SUP-0004;270.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0014;ARM-10098;Wheat Flour (Soft);Agricultural Raw Material;Raw Material;KG;0.45;SUP-0014;270.0;Ambient, dry;Gluten (Wheat);Non-hazardous;Active
+MAT-0015;ARM-10105;Whole Grain Blend (Wheat/Corn/Oat);Agricultural Raw Material;Raw Material;KG;0.62;SUP-0016;270.0;Ambient silo, ventilated;Gluten (Wheat, Oats);Non-hazardous;Active
+MAT-0016;ARM-10112;Whole Oat Groats;Agricultural Raw Material;Raw Material;KG;0.48;SUP-0020;365.0;Ambient silo, ventilated;Gluten (Oats);Non-hazardous;Active
+MAT-0017;ARM-10119;Whole White Corn (Food Grade);Agricultural Raw Material;Raw Material;KG;0.29;SUP-0002;365.0;Ambient silo, ventilated;Not Applicable;Non-hazardous;Active
+MAT-0018;ARM-10126;Whole Yellow Corn (Food Grade);Agricultural Raw Material;Raw Material;KG;0.29;SUP-0019;365.0;Ambient silo, ventilated;Not Applicable;Non-hazardous;Active
+MAT-0019;EO-10133;Coconut Oil (RBD);Edible Oil;Ingredient;KG;1.8;SUP-0044;365.0;Ambient, sealed bulk tank;Not Applicable;Non-hazardous;Active
+MAT-0020;EO-10140;Corn Oil (Refined);Edible Oil;Ingredient;KG;1.4;SUP-0032;365.0;Ambient, sealed bulk tank;Not Applicable;Non-hazardous;Active
+MAT-0021;EO-10147;Cottonseed Oil (Refined);Edible Oil;Ingredient;KG;1.25;SUP-0044;365.0;Ambient, sealed bulk tank;Non-hazardous;Non-hazardous;Active
+MAT-0022;EO-10154;Palm Olein (RBD);Edible Oil;Ingredient;KG;1.05;SUP-0037;365.0;Ambient, sealed bulk tank;Not Applicable;Non-hazardous;Active
+MAT-0023;EO-10161;Rice Bran Oil (Refined);Edible Oil;Ingredient;KG;1.35;SUP-0035;365.0;Ambient, sealed bulk tank;Non-hazardous;Non-hazardous;Active
+MAT-0024;EO-10168;Sunflower Oil (High Oleic);Edible Oil;Ingredient;KG;1.45;SUP-0035;365.0;Ambient, sealed bulk tank;Not Applicable;Non-hazardous;Active
+MAT-0025;SS-10175;Beet Sugar (Granulated);Sugar & Sweeteners;Ingredient;KG;0.62;SUP-0055;730.0;Ambient, dry;Non-hazardous;Non-hazardous;Active
+MAT-0026;SS-10182;Brown Sugar;Sugar & Sweeteners;Ingredient;KG;0.85;SUP-0054;540.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0027;SS-10189;Dextrose Monohydrate;Sugar & Sweeteners;Ingredient;KG;0.7;SUP-0057;730.0;Ambient, dry;Non-hazardous;Non-hazardous;Active
+MAT-0028;SS-10196;High Fructose Corn Syrup (HFCS-55);Sugar & Sweeteners;Ingredient;KG;0.5;SUP-0052;180.0;Heated stainless tank 27-32 C;Not Applicable;Non-hazardous;Active
+MAT-0029;SS-10203;Honey (Pasteurized);Sugar & Sweeteners;Ingredient;KG;3.5;SUP-0054;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0030;SS-10210;Refined Cane Sugar (ICUMSA 45);Sugar & Sweeteners;Ingredient;KG;0.56;SUP-0046;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0031;SS-10217;Stevia Extract (Reb M);Sugar & Sweeteners;Ingredient;KG;120.0;SUP-0048;730.0;Cool & dry < 25 C;Non-hazardous;Non-hazardous;Active
+MAT-0032;SS-10224;Sucralose;Sugar & Sweeteners;Ingredient;KG;85.0;SUP-0053;730.0;Cool & dry < 25 C;Non-hazardous;Non-hazardous;Active
+MAT-0033;SS-10231;Sweetener Blend (Aspartame / Ace-K);Sugar & Sweeteners;Ingredient;KG;32.0;SUP-0056;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0034;BC-10238;Beverage Base - Gatorade Cool Blue;Beverage Concentrate;Ingredient;L;18.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0035;BC-10245;Beverage Base - Gatorade Fruit Punch;Beverage Concentrate;Ingredient;L;18.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0036;BC-10252;Beverage Base - Gatorade Glacier Freeze;Beverage Concentrate;Ingredient;L;18.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0037;BC-10259;Beverage Base - Gatorade Lemon-Lime;Beverage Concentrate;Ingredient;L;18.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0038;BC-10266;Beverage Base - Gatorade Orange;Beverage Concentrate;Ingredient;L;18.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0039;BC-10273;Beverage Concentrate - 7UP Cherry;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0040;BC-10280;Beverage Concentrate - 7UP Free (Zero Sugar);Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0041;BC-10287;Beverage Concentrate - 7UP Lemon Lime;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0042;BC-10294;Beverage Concentrate - 7UP Mojito;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0043;BC-10301;Beverage Concentrate - Mirinda Apple;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0044;BC-10308;Beverage Concentrate - Mirinda Citrus;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0045;BC-10315;Beverage Concentrate - Mirinda Mango;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0046;BC-10322;Beverage Concentrate - Mirinda Orange;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0047;BC-10329;Beverage Concentrate - Mirinda Pineapple;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0048;BC-10336;Beverage Concentrate - Mirinda Strawberry;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0049;BC-10343;Beverage Concentrate - Mountain Dew Code Red;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0050;BC-10350;Beverage Concentrate - Mountain Dew Livewire;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0051;BC-10357;Beverage Concentrate - Mountain Dew Major Melon;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0052;BC-10364;Beverage Concentrate - Mountain Dew Original;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0053;BC-10371;Beverage Concentrate - Mountain Dew Voltage;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0054;BC-10378;Beverage Concentrate - Mountain Dew Zero Sugar;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0055;BC-10385;Beverage Concentrate - Pepsi Lime;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0056;BC-10392;Beverage Concentrate - Pepsi Mango;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0057;BC-10399;Beverage Concentrate - Pepsi Max Cherry;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0058;BC-10406;Beverage Concentrate - Pepsi Max Lime;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0059;BC-10413;Beverage Concentrate - Pepsi Max Mango;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0060;BC-10420;Beverage Concentrate - Pepsi Max Original;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0061;BC-10427;Beverage Concentrate - Pepsi Max Raspberry;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0062;BC-10434;Beverage Concentrate - Pepsi Original;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0063;BC-10441;Beverage Concentrate - Pepsi Wild Cherry;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0064;BC-10448;Beverage Concentrate - Rockstar Energy Original;Beverage Concentrate;Ingredient;L;35.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0065;BC-10455;Beverage Concentrate - Rockstar Energy Punched;Beverage Concentrate;Ingredient;L;35.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0066;BC-10462;Beverage Concentrate - Rockstar Energy Recovery Lemonade;Beverage Concentrate;Ingredient;L;35.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0067;BC-10469;Beverage Concentrate - Rockstar Energy Zero Sugar;Beverage Concentrate;Ingredient;L;35.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0068;BC-10476;Beverage Concentrate - Starry Lemon Lime;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0069;BC-10483;Beverage Concentrate - Starry Zero Sugar;Beverage Concentrate;Ingredient;L;24.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0070;BC-10490;Beverage Concentrate - Sting Berry Blast;Beverage Concentrate;Ingredient;L;35.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0071;BC-10497;Beverage Concentrate - Sting Gold Rush;Beverage Concentrate;Ingredient;L;35.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0072;BC-10504;Beverage Concentrate - Sting Original;Beverage Concentrate;Ingredient;L;35.0;SUP-0061;270.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0073;BC-10511;Natural Flavor Essence - bubly Grapefruit;Beverage Concentrate;Ingredient;L;40.0;SUP-0061;365.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0074;BC-10518;Natural Flavor Essence - bubly Lime;Beverage Concentrate;Ingredient;L;40.0;SUP-0061;365.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0075;BC-10525;Natural Flavor Essence - bubly Mango;Beverage Concentrate;Ingredient;L;40.0;SUP-0061;365.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0076;BC-10532;Natural Flavor Essence - bubly Strawberry;Beverage Concentrate;Ingredient;L;40.0;SUP-0061;365.0;Cool < 20 C, sealed;Not Applicable;Non-hazardous;Active
+MAT-0077;SF-10539;Flavor Blend - Crunch Berries;Seasoning & Flavor;Ingredient;KG;8.2;SUP-0083;365.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0078;SF-10546;Flavor Blend - Maple & Brown Sugar;Seasoning & Flavor;Ingredient;KG;7.5;SUP-0082;365.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0079;SF-10553;Flavor Blend - Peanut Butter Crunch;Seasoning & Flavor;Ingredient;KG;8.2;SUP-0073;365.0;Cool & dry < 25 C;Peanuts;Non-hazardous;Active
+MAT-0080;SF-10560;Seasoning Blend - Adobadas;Seasoning & Flavor;Ingredient;KG;8.96;SUP-0066;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0081;SF-10567;Seasoning Blend - Barbecue;Seasoning & Flavor;Ingredient;KG;7.3;SUP-0077;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0082;SF-10574;Seasoning Blend - Chakalaka;Seasoning & Flavor;Ingredient;KG;8.51;SUP-0069;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0083;SF-10581;Seasoning Blend - Cheddar & Sour Cream;Seasoning & Flavor;Ingredient;KG;5.61;SUP-0079;270.0;Cool & dry < 25 C;Milk;Non-hazardous;Active
+MAT-0084;SF-10588;Seasoning Blend - Cheddar Jalapeno;Seasoning & Flavor;Ingredient;KG;5.5;SUP-0076;270.0;Cool & dry < 25 C;Milk;Non-hazardous;Active
+MAT-0085;SF-10595;Seasoning Blend - Cheese;Seasoning & Flavor;Ingredient;KG;5.77;SUP-0075;270.0;Cool & dry < 25 C;Milk;Non-hazardous;Active
+MAT-0086;SF-10602;Seasoning Blend - Cheese & Onion;Seasoning & Flavor;Ingredient;KG;6.81;SUP-0076;270.0;Cool & dry < 25 C;Milk;Non-hazardous;Active
+MAT-0087;SF-10609;Seasoning Blend - Cheese (Cheetos Style);Seasoning & Flavor;Ingredient;KG;7.42;SUP-0082;270.0;Cool & dry < 25 C;Milk;Non-hazardous;Active
+MAT-0088;SF-10616;Seasoning Blend - Chicken;Seasoning & Flavor;Ingredient;KG;5.29;SUP-0069;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0089;SF-10623;Seasoning Blend - Chile Limon;Seasoning & Flavor;Ingredient;KG;5.46;SUP-0075;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0090;SF-10630;Seasoning Blend - Chili & Lemon;Seasoning & Flavor;Ingredient;KG;8.94;SUP-0081;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0091;SF-10637;Seasoning Blend - Chili Cheese;Seasoning & Flavor;Ingredient;KG;5.23;SUP-0068;270.0;Cool & dry < 25 C;Milk;Non-hazardous;Active
+MAT-0092;SF-10644;Seasoning Blend - Chilli Chatka;Seasoning & Flavor;Ingredient;KG;5.87;SUP-0077;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0093;SF-10651;Seasoning Blend - Cool Ranch;Seasoning & Flavor;Ingredient;KG;7.4;SUP-0068;270.0;Cool & dry < 25 C;Milk;Non-hazardous;Active
+MAT-0094;SF-10658;Seasoning Blend - Cucumber;Seasoning & Flavor;Ingredient;KG;6.03;SUP-0071;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0095;SF-10665;Seasoning Blend - Flamin' Hot;Seasoning & Flavor;Ingredient;KG;7.24;SUP-0080;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0096;SF-10672;Seasoning Blend - French Onion;Seasoning & Flavor;Ingredient;KG;7.32;SUP-0065;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0097;SF-10679;Seasoning Blend - Garden Salsa;Seasoning & Flavor;Ingredient;KG;8.59;SUP-0071;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0098;SF-10686;Seasoning Blend - Habanero;Seasoning & Flavor;Ingredient;KG;4.68;SUP-0076;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0099;SF-10693;Seasoning Blend - Harvest Cheddar;Seasoning & Flavor;Ingredient;KG;8.67;SUP-0065;270.0;Cool & dry < 25 C;Milk;Non-hazardous;Active
+MAT-0100;SF-10700;Seasoning Blend - Hint of Lime;Seasoning & Flavor;Ingredient;KG;6.27;SUP-0069;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0101;SF-10707;Seasoning Blend - Honey BBQ;Seasoning & Flavor;Ingredient;KG;7.78;SUP-0070;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0102;SF-10714;Seasoning Blend - Kebab;Seasoning & Flavor;Ingredient;KG;6.71;SUP-0083;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0103;SF-10721;Seasoning Blend - Ketchup;Seasoning & Flavor;Ingredient;KG;6.99;SUP-0073;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0104;SF-10728;Seasoning Blend - Kettle Cooked Jalapeno;Seasoning & Flavor;Ingredient;KG;7.81;SUP-0079;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0105;SF-10735;Seasoning Blend - Kettle Corn;Seasoning & Flavor;Ingredient;KG;6.41;SUP-0081;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0106;SF-10742;Seasoning Blend - Limon;Seasoning & Flavor;Ingredient;KG;5.34;SUP-0084;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0107;SF-10749;Seasoning Blend - Magic Masala;Seasoning & Flavor;Ingredient;KG;4.85;SUP-0083;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0108;SF-10756;Seasoning Blend - Masala Munch;Seasoning & Flavor;Ingredient;KG;5.0;SUP-0065;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0109;SF-10763;Seasoning Blend - Nacho Cheese;Seasoning & Flavor;Ingredient;KG;9.01;SUP-0079;270.0;Cool & dry < 25 C;Milk;Non-hazardous;Active
+MAT-0110;SF-10770;Seasoning Blend - Paprika;Seasoning & Flavor;Ingredient;KG;6.82;SUP-0077;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0111;SF-10777;Seasoning Blend - Pizza;Seasoning & Flavor;Ingredient;KG;6.39;SUP-0078;270.0;Cool & dry < 25 C;Milk;Non-hazardous;Active
+MAT-0112;SF-10784;Seasoning Blend - Prawn Cocktail;Seasoning & Flavor;Ingredient;KG;4.54;SUP-0073;270.0;Cool & dry < 25 C;Crustaceans;Non-hazardous;Active
+MAT-0113;SF-10791;Seasoning Blend - Queso;Seasoning & Flavor;Ingredient;KG;6.31;SUP-0078;270.0;Cool & dry < 25 C;Milk;Non-hazardous;Active
+MAT-0114;SF-10798;Seasoning Blend - Rice Side Beef;Seasoning & Flavor;Ingredient;KG;7.18;SUP-0073;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0115;SF-10805;Seasoning Blend - Rice Side Chicken;Seasoning & Flavor;Ingredient;KG;7.7;SUP-0075;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0116;SF-10812;Seasoning Blend - Rice Side Spanish Rice;Seasoning & Flavor;Ingredient;KG;7.66;SUP-0069;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0117;SF-10819;Seasoning Blend - Roast Chicken;Seasoning & Flavor;Ingredient;KG;9.07;SUP-0076;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0118;SF-10826;Seasoning Blend - Salsa;Seasoning & Flavor;Ingredient;KG;5.92;SUP-0083;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0119;SF-10833;Seasoning Blend - Salt & Vinegar;Seasoning & Flavor;Ingredient;KG;5.61;SUP-0069;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0120;SF-10840;Seasoning Blend - Shatta;Seasoning & Flavor;Ingredient;KG;9.37;SUP-0069;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0121;SF-10847;Seasoning Blend - Smoked Beef;Seasoning & Flavor;Ingredient;KG;7.21;SUP-0068;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0122;SF-10854;Seasoning Blend - Smoky Bacon;Seasoning & Flavor;Ingredient;KG;8.9;SUP-0075;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0123;SF-10861;Seasoning Blend - Solid Masti;Seasoning & Flavor;Ingredient;KG;6.78;SUP-0071;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0124;SF-10868;Seasoning Blend - Sour Cream & Chives;Seasoning & Flavor;Ingredient;KG;7.15;SUP-0069;270.0;Cool & dry < 25 C;Milk;Non-hazardous;Active
+MAT-0125;SF-10875;Seasoning Blend - Sour Cream & Onion;Seasoning & Flavor;Ingredient;KG;4.73;SUP-0070;270.0;Cool & dry < 25 C;Milk;Non-hazardous;Active
+MAT-0126;SF-10882;Seasoning Blend - Spicy;Seasoning & Flavor;Ingredient;KG;6.65;SUP-0084;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0127;SF-10889;Seasoning Blend - Spicy Sweet Chili;Seasoning & Flavor;Ingredient;KG;7.24;SUP-0074;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0128;SF-10896;Seasoning Blend - Sweet Chili;Seasoning & Flavor;Ingredient;KG;8.62;SUP-0068;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0129;SF-10903;Seasoning Blend - Tangy Cheese;Seasoning & Flavor;Ingredient;KG;5.31;SUP-0079;270.0;Cool & dry < 25 C;Milk;Non-hazardous;Active
+MAT-0130;SF-10910;Seasoning Blend - Tomato;Seasoning & Flavor;Ingredient;KG;7.85;SUP-0066;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0131;SF-10917;Seasoning Blend - Tomato Sauce;Seasoning & Flavor;Ingredient;KG;5.29;SUP-0080;270.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0132;SF-10924;Seasoning Blend - White Cheddar;Seasoning & Flavor;Ingredient;KG;4.92;SUP-0075;270.0;Cool & dry < 25 C;Milk;Non-hazardous;Active
+MAT-0133;FIA-10931;Almond Pieces;Food Ingredient & Additive;Ingredient;KG;7.8;SUP-0096;365.0;Cool & dry < 20 C;Tree Nuts;Non-hazardous;Active
+MAT-0134;FIA-10938;Ascorbic Acid (Vitamin C);Food Ingredient & Additive;Ingredient;KG;6.8;SUP-0097;730.0;Cool & dry < 25 C;Non-hazardous;Non-hazardous;Active
+MAT-0135;FIA-10945;Buttermilk Powder;Food Ingredient & Additive;Ingredient;KG;3.2;SUP-0094;365.0;Ambient, dry;Milk;Non-hazardous;Active
+MAT-0136;FIA-10952;Caffeine Anhydrous;Food Ingredient & Additive;Ingredient;KG;22.0;SUP-0099;1095.0;Cool & dry < 25 C;Non-hazardous;Non-hazardous;Active
+MAT-0137;FIA-10959;Calcium Hydroxide (Food Grade Lime);Food Ingredient & Additive;Ingredient;KG;0.35;SUP-0095;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0138;FIA-10966;Citric Acid Anhydrous;Food Ingredient & Additive;Ingredient;KG;1.6;SUP-0087;1095.0;Ambient, dry;Non-hazardous;Non-hazardous;Active
+MAT-0139;FIA-10973;Electrolyte Premix (Na/K);Food Ingredient & Additive;Ingredient;KG;6.5;SUP-0086;540.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0140;FIA-10980;Fine Flake Salt;Food Ingredient & Additive;Ingredient;KG;0.15;SUP-0097;1095.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0141;FIA-10987;Leavening Blend (SAPP / Bicarbonate);Food Ingredient & Additive;Ingredient;KG;2.4;SUP-0085;540.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0142;FIA-10994;Maltodextrin DE18;Food Ingredient & Additive;Ingredient;KG;0.95;SUP-0091;730.0;Ambient, dry;Non-hazardous;Non-hazardous;Active
+MAT-0143;FIA-11001;Mineral Blend for Water (Mg/K);Food Ingredient & Additive;Ingredient;KG;4.0;SUP-0088;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0144;FIA-11008;Phosphoric Acid 75% (Food Grade);Food Ingredient & Additive;Ingredient;KG;1.2;SUP-0090;1095.0;Chemical store, ventilated;Corrosive (UN1805);Non-hazardous;Active
+MAT-0145;FIA-11015;Potassium Sorbate;Food Ingredient & Additive;Ingredient;KG;5.4;SUP-0094;1095.0;Ambient, dry;Non-hazardous;Non-hazardous;Active
+MAT-0146;FIA-11022;Rosemary Extract (Antioxidant);Food Ingredient & Additive;Ingredient;KG;24.0;SUP-0089;540.0;Cool & dry < 25 C;Non-hazardous;Non-hazardous;Active
+MAT-0147;FIA-11029;Sodium Benzoate;Food Ingredient & Additive;Ingredient;KG;2.1;SUP-0093;1095.0;Ambient, dry;Non-hazardous;Non-hazardous;Active
+MAT-0148;FIA-11036;Vermicelli Pasta;Food Ingredient & Additive;Ingredient;KG;1.4;SUP-0095;540.0;Ambient, dry;Gluten (Wheat);Non-hazardous;Active
+MAT-0149;FIA-11043;Vitamin & Mineral Premix;Food Ingredient & Additive;Ingredient;KG;28.0;SUP-0099;365.0;Cool & dry < 25 C;Not Applicable;Non-hazardous;Active
+MAT-0150;FIA-11050;Yeast Extract;Food Ingredient & Additive;Ingredient;KG;6.0;SUP-0094;540.0;Cool & dry < 25 C;Non-hazardous;Non-hazardous;Active
+MAT-0151;UG-11057;Carbon Dioxide (Beverage Grade);Utility & Gas;Utility;KG;0.2;SUP-0102;;Pressurized bulk tank;Not Applicable;Compressed gas (UN2187);Active
+MAT-0152;UG-11064;Nitrogen (Food Grade);Utility & Gas;Utility;M3;0.35;SUP-0102;;Pressurized bulk tank;Compressed gas (UN1066);Non-hazardous;Active
+MAT-0153;UG-11071;Process Water (Treated);Utility & Gas;Utility;L;0.0015;SUP-0107;;Treated on site;Not Applicable;Non-hazardous;Active
+MAT-0154;RP-11078;Closure 28mm PCO1881;Rigid Packaging;Packaging;EA;0.014;SUP-0124;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0155;RP-11085;Closure 28mm Sport Cap;Rigid Packaging;Packaging;EA;0.02;SUP-0121;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0156;RP-11092;Closure 38mm Hot-Fill;Rigid Packaging;Packaging;EA;0.022;SUP-0112;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0157;RP-11099;Closure 48mm Jug Cap with Handle;Rigid Packaging;Packaging;EA;0.035;SUP-0115;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0158;RP-11106;Crown Cork 26mm;Rigid Packaging;Packaging;EA;0.008;SUP-0112;1095.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0159;RP-11113;Glass Bottle 250ml (Non-Returnable);Rigid Packaging;Packaging;EA;0.11;SUP-0112;1095.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0160;RP-11120;Hot-Fill PET Preform - 500ml;Rigid Packaging;Packaging;EA;0.0475;SUP-0112;365.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0161;RP-11127;Hot-Fill PET Preform - 591ml;Rigid Packaging;Packaging;EA;0.0525;SUP-0121;365.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0162;RP-11134;Hot-Fill PET Preform - 750ml;Rigid Packaging;Packaging;EA;0.06;SUP-0116;365.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0163;RP-11141;Hot-Fill PET Preform - 946ml;Rigid Packaging;Packaging;EA;0.0725;SUP-0108;365.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0164;RP-11148;PET Preform - 1000ml;Rigid Packaging;Packaging;EA;0.058;SUP-0123;365.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0165;RP-11155;PET Preform - 1500ml;Rigid Packaging;Packaging;EA;0.075;SUP-0126;365.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0166;RP-11162;PET Preform - 2000ml;Rigid Packaging;Packaging;EA;0.09;SUP-0109;365.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0167;RP-11169;PET Preform - 330ml;Rigid Packaging;Packaging;EA;0.032;SUP-0124;365.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0168;RP-11176;PET Preform - 5000ml;Rigid Packaging;Packaging;EA;0.22;SUP-0108;365.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0169;RP-11183;PET Preform - 500ml;Rigid Packaging;Packaging;EA;0.038;SUP-0124;365.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0170;RP-11190;PET Preform - 600ml;Rigid Packaging;Packaging;EA;0.042;SUP-0126;365.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0171;MP-11197;Aluminium Can Body 250ml;Metal Packaging;Packaging;EA;0.085;SUP-0132;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0172;MP-11204;Aluminium Can Body 330ml;Metal Packaging;Packaging;EA;0.092;SUP-0130;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0173;MP-11211;Aluminium Can Body 355ml;Metal Packaging;Packaging;EA;0.094;SUP-0128;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0174;MP-11218;Aluminium Can Body 473ml;Metal Packaging;Packaging;EA;0.115;SUP-0132;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0175;MP-11225;Aluminium Can End 200 (Slim);Metal Packaging;Packaging;EA;0.026;SUP-0129;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0176;MP-11232;Aluminium Can End 202 (Standard);Metal Packaging;Packaging;EA;0.028;SUP-0135;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0177;FP-11239;Cereal Liner Film (HDPE);Flexible Packaging;Packaging;M2;0.25;SUP-0148;540.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0178;FP-11246;Printed PE Bag Film - Quaker;Flexible Packaging;Packaging;M2;0.4;SUP-0157;540.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0179;FP-11253;Printed Snack Film - Cheetos Family;Flexible Packaging;Packaging;M2;0.62;SUP-0141;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0180;FP-11260;Printed Snack Film - Cheetos Sharing;Flexible Packaging;Packaging;M2;0.62;SUP-0138;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0181;FP-11267;Printed Snack Film - Cheetos Single-Serve;Flexible Packaging;Packaging;M2;0.62;SUP-0148;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0182;FP-11274;Printed Snack Film - Chipsy Family;Flexible Packaging;Packaging;M2;0.62;SUP-0148;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0183;FP-11281;Printed Snack Film - Chipsy Sharing;Flexible Packaging;Packaging;M2;0.62;SUP-0157;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0184;FP-11288;Printed Snack Film - Chipsy Single-Serve;Flexible Packaging;Packaging;M2;0.62;SUP-0155;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0185;FP-11295;Printed Snack Film - Doritos Family;Flexible Packaging;Packaging;M2;0.62;SUP-0150;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0186;FP-11302;Printed Snack Film - Doritos Sharing;Flexible Packaging;Packaging;M2;0.62;SUP-0149;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0187;FP-11309;Printed Snack Film - Doritos Single-Serve;Flexible Packaging;Packaging;M2;0.62;SUP-0147;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0188;FP-11316;Printed Snack Film - Fritos Family;Flexible Packaging;Packaging;M2;0.62;SUP-0155;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0189;FP-11323;Printed Snack Film - Fritos Sharing;Flexible Packaging;Packaging;M2;0.62;SUP-0156;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0190;FP-11330;Printed Snack Film - Fritos Single-Serve;Flexible Packaging;Packaging;M2;0.62;SUP-0140;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0191;FP-11337;Printed Snack Film - Kurkure Family;Flexible Packaging;Packaging;M2;0.62;SUP-0147;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0192;FP-11344;Printed Snack Film - Kurkure Sharing;Flexible Packaging;Packaging;M2;0.62;SUP-0143;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0193;FP-11351;Printed Snack Film - Kurkure Single-Serve;Flexible Packaging;Packaging;M2;0.62;SUP-0144;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0194;FP-11358;Printed Snack Film - Lay's Family;Flexible Packaging;Packaging;M2;0.62;SUP-0147;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0195;FP-11365;Printed Snack Film - Lay's Sharing;Flexible Packaging;Packaging;M2;0.62;SUP-0148;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0196;FP-11372;Printed Snack Film - Lay's Single-Serve;Flexible Packaging;Packaging;M2;0.62;SUP-0150;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0197;FP-11379;Printed Snack Film - PopCorners Family;Flexible Packaging;Packaging;M2;0.62;SUP-0149;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0198;FP-11386;Printed Snack Film - PopCorners Sharing;Flexible Packaging;Packaging;M2;0.62;SUP-0139;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0199;FP-11393;Printed Snack Film - PopCorners Single-Serve;Flexible Packaging;Packaging;M2;0.62;SUP-0143;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0200;FP-11400;Printed Snack Film - Ruffles Family;Flexible Packaging;Packaging;M2;0.62;SUP-0140;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0201;FP-11407;Printed Snack Film - Ruffles Sharing;Flexible Packaging;Packaging;M2;0.62;SUP-0143;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0202;FP-11414;Printed Snack Film - Ruffles Single-Serve;Flexible Packaging;Packaging;M2;0.62;SUP-0154;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0203;FP-11421;Printed Snack Film - Sabritas Family;Flexible Packaging;Packaging;M2;0.62;SUP-0143;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0204;FP-11428;Printed Snack Film - Sabritas Sharing;Flexible Packaging;Packaging;M2;0.62;SUP-0157;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0205;FP-11435;Printed Snack Film - Sabritas Single-Serve;Flexible Packaging;Packaging;M2;0.62;SUP-0139;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0206;FP-11442;Printed Snack Film - Simba Sharing;Flexible Packaging;Packaging;M2;0.62;SUP-0144;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0207;FP-11449;Printed Snack Film - Simba Single-Serve;Flexible Packaging;Packaging;M2;0.62;SUP-0138;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0208;FP-11456;Printed Snack Film - Smartfood Family;Flexible Packaging;Packaging;M2;0.62;SUP-0153;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0209;FP-11463;Printed Snack Film - Smartfood Sharing;Flexible Packaging;Packaging;M2;0.62;SUP-0153;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0210;FP-11470;Printed Snack Film - Smartfood Single-Serve;Flexible Packaging;Packaging;M2;0.62;SUP-0145;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0211;FP-11477;Printed Snack Film - Smith's Family;Flexible Packaging;Packaging;M2;0.62;SUP-0138;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0212;FP-11484;Printed Snack Film - Smith's Sharing;Flexible Packaging;Packaging;M2;0.62;SUP-0145;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0213;FP-11491;Printed Snack Film - Smith's Single-Serve;Flexible Packaging;Packaging;M2;0.62;SUP-0157;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0214;FP-11498;Printed Snack Film - SunChips Family;Flexible Packaging;Packaging;M2;0.62;SUP-0156;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0215;FP-11505;Printed Snack Film - SunChips Sharing;Flexible Packaging;Packaging;M2;0.62;SUP-0141;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0216;FP-11512;Printed Snack Film - SunChips Single-Serve;Flexible Packaging;Packaging;M2;0.62;SUP-0149;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0217;FP-11519;Printed Snack Film - Tostitos Family;Flexible Packaging;Packaging;M2;0.62;SUP-0141;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0218;FP-11526;Printed Snack Film - Tostitos Sharing;Flexible Packaging;Packaging;M2;0.62;SUP-0154;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0219;FP-11533;Printed Snack Film - Tostitos Single-Serve;Flexible Packaging;Packaging;M2;0.62;SUP-0149;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0220;FP-11540;Printed Snack Film - Walkers Family;Flexible Packaging;Packaging;M2;0.62;SUP-0140;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0221;FP-11547;Printed Snack Film - Walkers Sharing;Flexible Packaging;Packaging;M2;0.62;SUP-0147;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0222;FP-11554;Printed Snack Film - Walkers Single-Serve;Flexible Packaging;Packaging;M2;0.62;SUP-0149;540.0;Ambient, dry, away from light;Not Applicable;Non-hazardous;Active
+MAT-0223;FP-11561;Sachet Laminate - Quaker Instant;Flexible Packaging;Packaging;M2;0.85;SUP-0146;540.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0224;FP-11568;Shrink Film LDPE 50 micron;Flexible Packaging;Packaging;KG;2.2;SUP-0147;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0225;PC-11575;Corrugated Case - Dry Foods 10ct;Paper & Corrugated;Packaging;EA;0.58;SUP-0176;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0226;PC-11582;Corrugated Case - Dry Foods 12ct;Paper & Corrugated;Packaging;EA;0.58;SUP-0168;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0227;PC-11589;Corrugated Case - Dry Foods 14ct;Paper & Corrugated;Packaging;EA;0.58;SUP-0177;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0228;PC-11596;Corrugated Shipper - Snacks Family;Paper & Corrugated;Packaging;EA;0.7;SUP-0162;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0229;PC-11603;Corrugated Shipper - Snacks Sharing;Paper & Corrugated;Packaging;EA;0.62;SUP-0165;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0230;PC-11610;Corrugated Shipper - Snacks Single-Serve;Paper & Corrugated;Packaging;EA;0.55;SUP-0158;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0231;PC-11617;Corrugated Tray - Beverage 12ct;Paper & Corrugated;Packaging;EA;0.27;SUP-0177;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0232;PC-11624;Corrugated Tray - Beverage 24ct;Paper & Corrugated;Packaging;EA;0.32;SUP-0159;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0233;PC-11631;Corrugated Tray - Beverage 4ct;Paper & Corrugated;Packaging;EA;0.3;SUP-0172;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0234;PC-11638;Corrugated Tray - Beverage 6ct;Paper & Corrugated;Packaging;EA;0.26;SUP-0158;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0235;PC-11645;Folding Carton - Cap'n Crunch 350g;Paper & Corrugated;Packaging;EA;0.16;SUP-0162;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0236;PC-11652;Folding Carton - Cap'n Crunch 510g;Paper & Corrugated;Packaging;EA;0.19;SUP-0175;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0237;PC-11659;Folding Carton - Pearl Milling Company;Paper & Corrugated;Packaging;EA;0.18;SUP-0166;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0238;PC-11666;Folding Carton - Quaker Instant Oats;Paper & Corrugated;Packaging;EA;0.14;SUP-0177;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0239;PC-11673;Folding Carton - Rice-A-Roni;Paper & Corrugated;Packaging;EA;0.12;SUP-0170;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0240;PC-11680;Paperboard Canister - Quaker 1000g;Paper & Corrugated;Packaging;EA;0.34;SUP-0158;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0241;PC-11687;Paperboard Canister - Quaker 850g;Paper & Corrugated;Packaging;EA;0.3;SUP-0168;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0242;L-11694;Wrap Label (BOPP) - 7UP;Labels;Packaging;EA;0.009;SUP-0186;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0243;L-11701;Wrap Label (BOPP) - Aquafina;Labels;Packaging;EA;0.009;SUP-0180;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0244;L-11708;Wrap Label (BOPP) - Gatorade;Labels;Packaging;EA;0.009;SUP-0185;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0245;L-11715;Wrap Label (BOPP) - Mirinda;Labels;Packaging;EA;0.009;SUP-0187;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0246;L-11722;Wrap Label (BOPP) - Mountain Dew;Labels;Packaging;EA;0.009;SUP-0182;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0247;L-11729;Wrap Label (BOPP) - Pepsi;Labels;Packaging;EA;0.009;SUP-0185;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0248;L-11736;Wrap Label (BOPP) - Pepsi Max;Labels;Packaging;EA;0.009;SUP-0184;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0249;L-11743;Wrap Label (BOPP) - Starry;Labels;Packaging;EA;0.009;SUP-0184;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active
+MAT-0250;L-11750;Wrap Label (BOPP) - Sting;Labels;Packaging;EA;0.009;SUP-0185;730.0;Ambient, dry;Not Applicable;Non-hazardous;Active

@@ -1,0 +1,41 @@
+Warehouse_ID;Warehouse_Name;Warehouse_Type;Factory_ID;City_ID;Country_ID;Storage_Class;Capacity_Pallets;Area_sqm;Dock_Doors;Racking_Type;Operating_Model;Warehouse_Manager_Employee_ID;Opened_Year;Warehouse_Status
+WH-001;Dallas Plant Warehouse;Plant Warehouse (RM/PM & FG);FAC-001;CIT-001;CNT-001;Ambient;13241;17633;12;Selective Pallet Racking;Company Owned;EMP-0005;2007;Active
+WH-002;Chicago Distribution Center;Regional Distribution Center;FAC-001;CIT-004;CNT-001;Ambient;14947;18678;35;Drive-In Racking;Company Owned;EMP-0016;2012;Active
+WH-003;Peterborough Plant Warehouse;Plant Warehouse (RM/PM & FG);FAC-002;CIT-009;CNT-002;Ambient;6169;8671;8;Very Narrow Aisle (VNA);Company Owned;EMP-0021;2007;Active
+WH-004;Montreal Distribution Center;Regional Distribution Center;FAC-002;CIT-010;CNT-002;Ambient;15884;21300;35;Selective Pallet Racking;Company Owned;EMP-0032;2014;Active
+WH-005;Toluca Plant Warehouse;Plant Warehouse (RM/PM & FG);FAC-003;CIT-013;CNT-003;Ambient;5890;7733;12;Block Stacking + Selective;Company Owned;EMP-0037;2016;Active
+WH-006;Guadalajara Distribution Center;Regional Distribution Center;FAC-003;CIT-016;CNT-003;Ambient & Temperature-Controlled (15-25 C);12123;15223;22;Selective Pallet Racking;3PL Operated;EMP-0048;2011;Active
+WH-007;Sorocaba Plant Warehouse;Plant Warehouse (RM/PM & FG);FAC-004;CIT-021;CNT-004;Ambient & Temperature-Controlled (15-25 C);7884;10177;6;Block Stacking + Selective;Company Owned;EMP-0053;2005;Active
+WH-008;Curitiba Distribution Center;Regional Distribution Center;FAC-004;CIT-022;CNT-004;Ambient & Temperature-Controlled (15-25 C);19078;27414;31;Very Narrow Aisle (VNA);Company Owned;EMP-0064;2013;Active
+WH-009;Mar del Plata Plant Warehouse;Plant Warehouse (RM/PM & FG);FAC-005;CIT-026;CNT-005;Ambient;13650;19036;8;Block Stacking + Selective;Company Owned;EMP-0069;2021;Active
+WH-010;Cordoba Distribution Center;Regional Distribution Center;FAC-005;CIT-028;CNT-005;Ambient;15605;22104;31;Drive-In Racking;3PL Operated;EMP-0080;2009;Active
+WH-011;Cali Plant Warehouse;Plant Warehouse (RM/PM & FG);FAC-006;CIT-031;CNT-006;Ambient;6160;8456;8;Drive-In Racking;Company Owned;EMP-0085;2021;Active
+WH-012;Medellin Distribution Center;Regional Distribution Center;FAC-006;CIT-034;CNT-006;Ambient & Temperature-Controlled (15-25 C);12656;15444;36;Very Narrow Aisle (VNA);Company Owned;EMP-0096;2010;Active
+WH-013;Leicester Plant Warehouse;Plant Warehouse (RM/PM & FG);FAC-007;CIT-037;CNT-007;Ambient & Temperature-Controlled (15-25 C);13312;19119;8;Drive-In Racking;Company Owned;EMP-0101;2013;Active
+WH-014;Glasgow Distribution Center;Regional Distribution Center;FAC-007;CIT-040;CNT-007;Ambient;10743;14296;23;Selective Pallet Racking;Company Owned;EMP-0112;2015;Active
+WH-015;Alkmaar Plant Warehouse;Plant Warehouse (RM/PM & FG);FAC-008;CIT-043;CNT-008;Ambient;9044;12813;13;Selective Pallet Racking;Company Owned;EMP-0117;2006;Active
+WH-016;Rotterdam Distribution Center;Regional Distribution Center;FAC-008;CIT-046;CNT-008;Ambient;11896;15145;28;Block Stacking + Selective;Company Owned;EMP-0128;2021;Active
+WH-017;Seville Plant Warehouse;Plant Warehouse (RM/PM & FG);FAC-009;CIT-049;CNT-009;Ambient;12536;15446;13;Block Stacking + Selective;Company Owned;EMP-0133;2009;Active
+WH-018;Barcelona Distribution Center;Regional Distribution Center;FAC-009;CIT-052;CNT-009;Ambient;16691;21596;28;Selective Pallet Racking;3PL Operated;EMP-0144;2006;Active
+WH-019;Poznan Plant Warehouse;Plant Warehouse (RM/PM & FG);FAC-010;CIT-055;CNT-010;Ambient;12506;16844;14;Drive-In Racking;Company Owned;EMP-0149;2017;Active
+WH-020;Warsaw Distribution Center;Regional Distribution Center;FAC-010;CIT-058;CNT-010;Ambient;9246;11911;23;Very Narrow Aisle (VNA);Company Owned;EMP-0160;2004;Active
+WH-021;Kocaeli Plant Warehouse;Plant Warehouse (RM/PM & FG);FAC-011;CIT-061;CNT-011;Ambient;13765;19727;6;Very Narrow Aisle (VNA);Company Owned;EMP-0165;2019;Active
+WH-022;Izmir Distribution Center;Regional Distribution Center;FAC-011;CIT-064;CNT-011;Ambient;20857;24684;34;Selective Pallet Racking;Company Owned;EMP-0176;2009;Active
+WH-023;6th of October City Plant Warehouse;Plant Warehouse (RM/PM & FG);FAC-012;CIT-067;CNT-012;Ambient & Temperature-Controlled (15-25 C);8116;11263;13;Selective Pallet Racking;Company Owned;EMP-0181;2013;Active
+WH-024;Alexandria Distribution Center;Regional Distribution Center;FAC-012;CIT-070;CNT-012;Ambient;12616;17595;31;Selective Pallet Racking;Company Owned;EMP-0192;2021;Active
+WH-025;Riyadh Plant Warehouse;Plant Warehouse (RM/PM & FG);FAC-013;CIT-073;CNT-013;Ambient;9979;11511;10;Selective Pallet Racking;Company Owned;EMP-0197;2016;Active
+WH-026;Jeddah Distribution Center;Regional Distribution Center;FAC-013;CIT-076;CNT-013;Ambient;18607;24784;15;Block Stacking + Selective;Company Owned;EMP-0208;2021;Active
+WH-027;Dubai Plant Warehouse;Plant Warehouse (RM/PM & FG);FAC-014;CIT-079;CNT-014;Ambient;11680;13670;12;Very Narrow Aisle (VNA);Company Owned;EMP-0213;2004;Active
+WH-028;Abu Dhabi Distribution Center;Regional Distribution Center;FAC-014;CIT-082;CNT-014;Ambient;21744;26489;31;Block Stacking + Selective;3PL Operated;EMP-0224;2009;Active
+WH-029;Ludhiana Plant Warehouse;Plant Warehouse (RM/PM & FG);FAC-015;CIT-085;CNT-015;Ambient;12866;16030;12;Block Stacking + Selective;Company Owned;EMP-0229;2016;Active
+WH-030;Mumbai Distribution Center;Regional Distribution Center;FAC-015;CIT-088;CNT-015;Ambient;17435;21071;22;Block Stacking + Selective;3PL Operated;EMP-0240;2010;Active
+WH-031;Lahore Plant Warehouse;Plant Warehouse (RM/PM & FG);FAC-016;CIT-091;CNT-016;Ambient;7041;8164;13;Very Narrow Aisle (VNA);Company Owned;EMP-0245;2016;Active
+WH-032;Karachi Distribution Center;Regional Distribution Center;FAC-016;CIT-094;CNT-016;Ambient & Temperature-Controlled (15-25 C);10546;14474;25;Drive-In Racking;3PL Operated;EMP-0256;2017;Active
+WH-033;Foshan Plant Warehouse;Plant Warehouse (RM/PM & FG);FAC-017;CIT-097;CNT-017;Ambient;7063;8442;11;Very Narrow Aisle (VNA);Company Owned;EMP-0261;2017;Active
+WH-034;Nanjing Distribution Center;Regional Distribution Center;FAC-017;CIT-100;CNT-017;Ambient & Temperature-Controlled (15-25 C);21805;27472;17;Very Narrow Aisle (VNA);3PL Operated;EMP-0272;2021;Active
+WH-035;Ayutthaya Plant Warehouse;Plant Warehouse (RM/PM & FG);FAC-018;CIT-103;CNT-018;Ambient;8080;11533;10;Very Narrow Aisle (VNA);Company Owned;EMP-0277;2010;Active
+WH-036;Bangkok Distribution Center;Regional Distribution Center;FAC-018;CIT-106;CNT-018;Ambient;9457;11322;23;Very Narrow Aisle (VNA);3PL Operated;EMP-0288;2009;Active
+WH-037;Melbourne Plant Warehouse;Plant Warehouse (RM/PM & FG);FAC-019;CIT-109;CNT-019;Ambient;6491;7784;11;Drive-In Racking;Company Owned;EMP-0293;2010;Active
+WH-038;Sydney Distribution Center;Regional Distribution Center;FAC-019;CIT-112;CNT-019;Ambient;13169;15767;33;Block Stacking + Selective;3PL Operated;EMP-0304;2009;Active
+WH-039;Johannesburg Plant Warehouse;Plant Warehouse (RM/PM & FG);FAC-020;CIT-115;CNT-020;Ambient;7869;11034;7;Drive-In Racking;Company Owned;EMP-0309;2017;Active
+WH-040;Cape Town Distribution Center;Regional Distribution Center;FAC-020;CIT-118;CNT-020;Ambient;20935;28827;19;Block Stacking + Selective;Company Owned;EMP-0319;2012;Active

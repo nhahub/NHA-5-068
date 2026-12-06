@@ -1,0 +1,121 @@
+City_ID;City_Name;Region_ID;Country_ID;City_Tier;Urban_Classification;Is_Port_City;Is_National_Capital;Logistics_Zone;City_Status
+CIT-001;Dallas;REG-001;CNT-001;Tier 1;Metropolitan;N;N;LZ-USA-1;Active
+CIT-002;Houston;REG-001;CNT-001;Tier 1;Metropolitan;Y;N;LZ-USA-1;Active
+CIT-003;Plano;REG-001;CNT-001;Tier 2;Urban;N;N;LZ-USA-1;Active
+CIT-004;Chicago;REG-002;CNT-001;Tier 1;Metropolitan;N;N;LZ-USA-2;Active
+CIT-005;Rockford;REG-002;CNT-001;Tier 3;Semi-Urban;N;N;LZ-USA-2;Active
+CIT-006;Danville;REG-002;CNT-001;Tier 3;Semi-Urban;N;N;LZ-USA-2;Active
+CIT-007;Toronto;REG-003;CNT-002;Tier 1;Metropolitan;N;N;LZ-CAN-1;Active
+CIT-008;Mississauga;REG-003;CNT-002;Tier 2;Urban;N;N;LZ-CAN-1;Active
+CIT-009;Peterborough;REG-003;CNT-002;Tier 3;Semi-Urban;N;N;LZ-CAN-1;Active
+CIT-010;Montreal;REG-004;CNT-002;Tier 1;Metropolitan;Y;N;LZ-CAN-2;Active
+CIT-011;Quebec City;REG-004;CNT-002;Tier 2;Urban;Y;N;LZ-CAN-2;Active
+CIT-012;Laval;REG-004;CNT-002;Tier 2;Urban;N;N;LZ-CAN-2;Active
+CIT-013;Toluca;REG-005;CNT-003;Tier 2;Urban;N;N;LZ-MEX-1;Active
+CIT-014;Naucalpan;REG-005;CNT-003;Tier 2;Urban;N;N;LZ-MEX-1;Active
+CIT-015;Ecatepec;REG-005;CNT-003;Tier 2;Urban;N;N;LZ-MEX-1;Active
+CIT-016;Guadalajara;REG-006;CNT-003;Tier 1;Metropolitan;N;N;LZ-MEX-2;Active
+CIT-017;Zapopan;REG-006;CNT-003;Tier 2;Urban;N;N;LZ-MEX-2;Active
+CIT-018;Tlaquepaque;REG-006;CNT-003;Tier 3;Semi-Urban;N;N;LZ-MEX-2;Active
+CIT-019;Sao Paulo;REG-007;CNT-004;Tier 1;Metropolitan;N;N;LZ-BRA-1;Active
+CIT-020;Campinas;REG-007;CNT-004;Tier 2;Urban;N;N;LZ-BRA-1;Active
+CIT-021;Sorocaba;REG-007;CNT-004;Tier 2;Urban;N;N;LZ-BRA-1;Active
+CIT-022;Curitiba;REG-008;CNT-004;Tier 1;Metropolitan;N;N;LZ-BRA-2;Active
+CIT-023;Londrina;REG-008;CNT-004;Tier 2;Urban;N;N;LZ-BRA-2;Active
+CIT-024;Ponta Grossa;REG-008;CNT-004;Tier 3;Semi-Urban;N;N;LZ-BRA-2;Active
+CIT-025;La Plata;REG-009;CNT-005;Tier 2;Urban;N;N;LZ-ARG-1;Active
+CIT-026;Mar del Plata;REG-009;CNT-005;Tier 2;Urban;Y;N;LZ-ARG-1;Active
+CIT-027;Bahia Blanca;REG-009;CNT-005;Tier 3;Semi-Urban;Y;N;LZ-ARG-1;Active
+CIT-028;Cordoba;REG-010;CNT-005;Tier 1;Metropolitan;N;N;LZ-ARG-2;Active
+CIT-029;Villa Maria;REG-010;CNT-005;Tier 3;Semi-Urban;N;N;LZ-ARG-2;Active
+CIT-030;Rio Cuarto;REG-010;CNT-005;Tier 3;Semi-Urban;N;N;LZ-ARG-2;Active
+CIT-031;Cali;REG-011;CNT-006;Tier 1;Metropolitan;N;N;LZ-COL-1;Active
+CIT-032;Palmira;REG-011;CNT-006;Tier 3;Semi-Urban;N;N;LZ-COL-1;Active
+CIT-033;Buenaventura;REG-011;CNT-006;Tier 3;Semi-Urban;Y;N;LZ-COL-1;Active
+CIT-034;Medellin;REG-012;CNT-006;Tier 1;Metropolitan;N;N;LZ-COL-2;Active
+CIT-035;Envigado;REG-012;CNT-006;Tier 2;Urban;N;N;LZ-COL-2;Active
+CIT-036;Bello;REG-012;CNT-006;Tier 2;Urban;N;N;LZ-COL-2;Active
+CIT-037;Leicester;REG-013;CNT-007;Tier 2;Urban;N;N;LZ-GBR-1;Active
+CIT-038;London;REG-013;CNT-007;Tier 1;Metropolitan;Y;Y;LZ-GBR-1;Active
+CIT-039;Manchester;REG-013;CNT-007;Tier 1;Metropolitan;N;N;LZ-GBR-1;Active
+CIT-040;Glasgow;REG-014;CNT-007;Tier 1;Metropolitan;N;N;LZ-GBR-2;Active
+CIT-041;Edinburgh;REG-014;CNT-007;Tier 1;Metropolitan;N;N;LZ-GBR-2;Active
+CIT-042;Aberdeen;REG-014;CNT-007;Tier 2;Urban;Y;N;LZ-GBR-2;Active
+CIT-043;Alkmaar;REG-015;CNT-008;Tier 3;Semi-Urban;N;N;LZ-NLD-1;Active
+CIT-044;Amsterdam;REG-015;CNT-008;Tier 1;Metropolitan;Y;Y;LZ-NLD-1;Active
+CIT-045;Haarlem;REG-015;CNT-008;Tier 2;Urban;N;N;LZ-NLD-1;Active
+CIT-046;Rotterdam;REG-016;CNT-008;Tier 1;Metropolitan;Y;N;LZ-NLD-2;Active
+CIT-047;The Hague;REG-016;CNT-008;Tier 1;Metropolitan;N;N;LZ-NLD-2;Active
+CIT-048;Leiden;REG-016;CNT-008;Tier 2;Urban;N;N;LZ-NLD-2;Active
+CIT-049;Seville;REG-017;CNT-009;Tier 1;Metropolitan;Y;N;LZ-ESP-1;Active
+CIT-050;Malaga;REG-017;CNT-009;Tier 1;Metropolitan;Y;N;LZ-ESP-1;Active
+CIT-051;Granada;REG-017;CNT-009;Tier 2;Urban;N;N;LZ-ESP-1;Active
+CIT-052;Barcelona;REG-018;CNT-009;Tier 1;Metropolitan;Y;N;LZ-ESP-2;Active
+CIT-053;Tarragona;REG-018;CNT-009;Tier 2;Urban;Y;N;LZ-ESP-2;Active
+CIT-054;Girona;REG-018;CNT-009;Tier 3;Semi-Urban;N;N;LZ-ESP-2;Active
+CIT-055;Poznan;REG-019;CNT-010;Tier 1;Metropolitan;N;N;LZ-POL-1;Active
+CIT-056;Kalisz;REG-019;CNT-010;Tier 3;Semi-Urban;N;N;LZ-POL-1;Active
+CIT-057;Konin;REG-019;CNT-010;Tier 3;Semi-Urban;N;N;LZ-POL-1;Active
+CIT-058;Warsaw;REG-020;CNT-010;Tier 1;Metropolitan;N;Y;LZ-POL-2;Active
+CIT-059;Radom;REG-020;CNT-010;Tier 2;Urban;N;N;LZ-POL-2;Active
+CIT-060;Plock;REG-020;CNT-010;Tier 2;Urban;N;N;LZ-POL-2;Active
+CIT-061;Kocaeli;REG-021;CNT-011;Tier 2;Urban;Y;N;LZ-TUR-1;Active
+CIT-062;Istanbul;REG-021;CNT-011;Tier 1;Metropolitan;Y;N;LZ-TUR-1;Active
+CIT-063;Bursa;REG-021;CNT-011;Tier 1;Metropolitan;N;N;LZ-TUR-1;Active
+CIT-064;Izmir;REG-022;CNT-011;Tier 1;Metropolitan;Y;N;LZ-TUR-2;Active
+CIT-065;Manisa;REG-022;CNT-011;Tier 2;Urban;N;N;LZ-TUR-2;Active
+CIT-066;Denizli;REG-022;CNT-011;Tier 2;Urban;N;N;LZ-TUR-2;Active
+CIT-067;6th of October City;REG-023;CNT-012;Tier 2;Urban;N;N;LZ-EGY-1;Active
+CIT-068;Cairo;REG-023;CNT-012;Tier 1;Metropolitan;N;Y;LZ-EGY-1;Active
+CIT-069;Giza;REG-023;CNT-012;Tier 1;Metropolitan;N;N;LZ-EGY-1;Active
+CIT-070;Alexandria;REG-024;CNT-012;Tier 1;Metropolitan;Y;N;LZ-EGY-2;Active
+CIT-071;Borg El Arab;REG-024;CNT-012;Tier 3;Semi-Urban;N;N;LZ-EGY-2;Active
+CIT-072;Ameriya;REG-024;CNT-012;Tier 3;Semi-Urban;N;N;LZ-EGY-2;Active
+CIT-073;Riyadh;REG-025;CNT-013;Tier 1;Metropolitan;N;Y;LZ-SAU-1;Active
+CIT-074;Al Kharj;REG-025;CNT-013;Tier 2;Urban;N;N;LZ-SAU-1;Active
+CIT-075;Al Majmaah;REG-025;CNT-013;Tier 3;Semi-Urban;N;N;LZ-SAU-1;Active
+CIT-076;Jeddah;REG-026;CNT-013;Tier 1;Metropolitan;Y;N;LZ-SAU-2;Active
+CIT-077;Makkah;REG-026;CNT-013;Tier 1;Metropolitan;N;N;LZ-SAU-2;Active
+CIT-078;Taif;REG-026;CNT-013;Tier 2;Urban;N;N;LZ-SAU-2;Active
+CIT-079;Dubai;REG-027;CNT-014;Tier 1;Metropolitan;Y;N;LZ-ARE-1;Active
+CIT-080;Jebel Ali;REG-027;CNT-014;Tier 2;Urban;Y;N;LZ-ARE-1;Active
+CIT-081;Hatta;REG-027;CNT-014;Tier 3;Semi-Urban;N;N;LZ-ARE-1;Active
+CIT-082;Abu Dhabi;REG-028;CNT-014;Tier 1;Metropolitan;Y;Y;LZ-ARE-2;Active
+CIT-083;Al Ain;REG-028;CNT-014;Tier 2;Urban;N;N;LZ-ARE-2;Active
+CIT-084;Ruwais;REG-028;CNT-014;Tier 3;Semi-Urban;Y;N;LZ-ARE-2;Active
+CIT-085;Ludhiana;REG-029;CNT-015;Tier 2;Urban;N;N;LZ-IND-1;Active
+CIT-086;Amritsar;REG-029;CNT-015;Tier 2;Urban;N;N;LZ-IND-1;Active
+CIT-087;Jalandhar;REG-029;CNT-015;Tier 2;Urban;N;N;LZ-IND-1;Active
+CIT-088;Mumbai;REG-030;CNT-015;Tier 1;Metropolitan;Y;N;LZ-IND-2;Active
+CIT-089;Pune;REG-030;CNT-015;Tier 1;Metropolitan;N;N;LZ-IND-2;Active
+CIT-090;Nagpur;REG-030;CNT-015;Tier 2;Urban;N;N;LZ-IND-2;Active
+CIT-091;Lahore;REG-031;CNT-016;Tier 1;Metropolitan;N;N;LZ-PAK-1;Active
+CIT-092;Faisalabad;REG-031;CNT-016;Tier 2;Urban;N;N;LZ-PAK-1;Active
+CIT-093;Multan;REG-031;CNT-016;Tier 2;Urban;N;N;LZ-PAK-1;Active
+CIT-094;Karachi;REG-032;CNT-016;Tier 1;Metropolitan;Y;N;LZ-PAK-2;Active
+CIT-095;Hyderabad;REG-032;CNT-016;Tier 2;Urban;N;N;LZ-PAK-2;Active
+CIT-096;Sukkur;REG-032;CNT-016;Tier 3;Semi-Urban;N;N;LZ-PAK-2;Active
+CIT-097;Foshan;REG-033;CNT-017;Tier 2;Urban;N;N;LZ-CHN-1;Active
+CIT-098;Guangzhou;REG-033;CNT-017;Tier 1;Metropolitan;Y;N;LZ-CHN-1;Active
+CIT-099;Shenzhen;REG-033;CNT-017;Tier 1;Metropolitan;Y;N;LZ-CHN-1;Active
+CIT-100;Nanjing;REG-034;CNT-017;Tier 1;Metropolitan;N;N;LZ-CHN-2;Active
+CIT-101;Suzhou;REG-034;CNT-017;Tier 1;Metropolitan;N;N;LZ-CHN-2;Active
+CIT-102;Wuxi;REG-034;CNT-017;Tier 2;Urban;N;N;LZ-CHN-2;Active
+CIT-103;Ayutthaya;REG-035;CNT-018;Tier 2;Urban;N;N;LZ-THA-1;Active
+CIT-104;Saraburi;REG-035;CNT-018;Tier 3;Semi-Urban;N;N;LZ-THA-1;Active
+CIT-105;Lopburi;REG-035;CNT-018;Tier 3;Semi-Urban;N;N;LZ-THA-1;Active
+CIT-106;Bangkok;REG-036;CNT-018;Tier 1;Metropolitan;Y;Y;LZ-THA-2;Active
+CIT-107;Nonthaburi;REG-036;CNT-018;Tier 2;Urban;N;N;LZ-THA-2;Active
+CIT-108;Samut Prakan;REG-036;CNT-018;Tier 2;Urban;Y;N;LZ-THA-2;Active
+CIT-109;Melbourne;REG-037;CNT-019;Tier 1;Metropolitan;Y;N;LZ-AUS-1;Active
+CIT-110;Geelong;REG-037;CNT-019;Tier 2;Urban;Y;N;LZ-AUS-1;Active
+CIT-111;Ballarat;REG-037;CNT-019;Tier 3;Semi-Urban;N;N;LZ-AUS-1;Active
+CIT-112;Sydney;REG-038;CNT-019;Tier 1;Metropolitan;Y;N;LZ-AUS-2;Active
+CIT-113;Newcastle;REG-038;CNT-019;Tier 2;Urban;Y;N;LZ-AUS-2;Active
+CIT-114;Wollongong;REG-038;CNT-019;Tier 2;Urban;Y;N;LZ-AUS-2;Active
+CIT-115;Johannesburg;REG-039;CNT-020;Tier 1;Metropolitan;N;N;LZ-ZAF-1;Active
+CIT-116;Pretoria;REG-039;CNT-020;Tier 1;Metropolitan;N;Y;LZ-ZAF-1;Active
+CIT-117;Germiston;REG-039;CNT-020;Tier 2;Urban;N;N;LZ-ZAF-1;Active
+CIT-118;Cape Town;REG-040;CNT-020;Tier 1;Metropolitan;Y;N;LZ-ZAF-2;Active
+CIT-119;Stellenbosch;REG-040;CNT-020;Tier 3;Semi-Urban;N;N;LZ-ZAF-2;Active
+CIT-120;Paarl;REG-040;CNT-020;Tier 3;Semi-Urban;N;N;LZ-ZAF-2;Active

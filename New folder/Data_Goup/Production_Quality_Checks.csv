@@ -1,0 +1,801 @@
+QC_Check_ID;Production_Order_ID;Production_Record_ID;Check_DateTime;Check_Stage;Parameter;Unit;Target_Value;Lower_Spec_Limit;Upper_Spec_Limit;Measured_Value;Sample_Size;Defects_Found;Result;Disposition;Inspector_Employee_ID
+QC-0001;PRO-0039;PRR-00007;2025-01-06 11:45:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.708;50;0;Pass;Released;EMP-0068
+QC-0002;PRO-0016;PRR-00013;2025-01-06 12:26:00;Finished Product Release;Brix;Bx;6.0;5.8;6.3;5.781;32;8;Fail;Rejected - Scrapped;EMP-0143
+QC-0003;PRO-0024;PRR-00018;2025-01-06 10:27:00;Finished Product Release;Ozone Residual;ppm;0.2;0.1;0.4;0.106;20;0;Pass;Released;EMP-0207
+QC-0004;PRO-0027;PRR-00022;2025-01-06 07:06:00;Finished Product Release;Seasoning Coverage;%;14.0;11.0;17.0;14.15;5;0;Pass;Released;EMP-0239
+QC-0005;PRO-0028;PRR-00024;2025-01-06 09:14:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.797;20;0;Pass;Released;EMP-0239
+QC-0006;PRO-0036;PRR-00031;2025-01-06 07:32:00;In-Process;Breakage;%;4.0;0.0;8.0;4.43;50;0;Pass;Released;EMP-0303
+QC-0007;PRO-0006;PRR-00038;2025-01-06 15:17:00;In-Process;Pack Net Weight;g;850.0;841.5;892.5;843.8;20;0;Pass;Released;EMP-0063
+QC-0008;PRO-0039;PRR-00039;2025-01-06 16:22:00;In-Process;Fill Volume;ml;2000.0;1980.0;2030.0;1997.9;20;0;Pass;Released;EMP-0079
+QC-0009;PRO-0053;PRR-00046;2025-01-06 19:39:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.441;50;0;Pass;Released;EMP-0159
+QC-0010;PRO-0018;PRR-00047;2025-01-06 15:48:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.884;32;0;Pass;Released;EMP-0159
+QC-0011;PRO-0022;PRR-00048;2025-01-06 14:58:00;Finished Product Release;CO2 Volumes;vol;3.8;3.6;4.0;3.869;5;0;Pass;Released;EMP-0191
+QC-0012;PRO-0024;PRR-00050;2025-01-06 16:31:00;Finished Product Release;pH;pH;7.0;6.5;7.5;6.92;50;0;Pass;Released;EMP-0207
+QC-0013;PRO-0026;PRR-00053;2025-01-06 18:16:00;In-Process;Double Seam Thickness;mm;1.1;1.02;1.18;1.095;32;0;Pass;Released;EMP-0223
+QC-0014;PRO-0033;PRR-00059;2025-01-06 18:05:00;In-Process;Double Seam Thickness;mm;1.1;1.02;1.18;1.092;20;0;Pass;Released;EMP-0276
+QC-0015;PRO-0004;PRR-00065;2025-01-07 03:52:00;Finished Product Release;Pack Net Weight;g;150.0;148.5;157.5;151.51;10;0;Pass;Released;EMP-0063
+QC-0016;PRO-0053;PRR-00073;2025-01-07 02:24:00;In-Process;Moisture;%;1.6;1.0;2.2;1.43;5;0;Pass;Released;EMP-0159
+QC-0017;PRO-0043;PRR-00075;2025-01-07 04:57:00;In-Process;Brix;Bx;0.3;0.1;0.6;0.211;20;0;Pass;Released;EMP-0207
+QC-0018;PRO-0054;PRR-00079;2025-01-06 23:15:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.789;5;0;Pass;Released;EMP-0239
+QC-0019;PRO-0009;PRR-00094;2025-01-07 12:59:00;Finished Product Release;Moisture;%;1.4;0.8;2.0;1.46;10;0;Pass;Released;EMP-0095
+QC-0020;PRO-0034;PRR-00109;2025-01-07 06:55:00;In-Process;Pack Net Weight;g;50.0;49.5;52.5;50.39;20;0;Pass;Released;EMP-0287
+QC-0021;PRO-0011;PRR-00118;2025-01-07 17:54:00;Finished Product Release;Pack Net Weight;g;150.0;148.5;157.5;148.68;20;0;Pass;Released;EMP-0111
+QC-0022;PRO-0053;PRR-00132;2025-01-08 03:13:00;In-Process;Oil Content;%;34.0;31.0;37.0;32.35;50;0;Pass;Released;EMP-0159
+QC-0023;PRO-0054;PRR-00135;2025-01-08 04:33:00;Finished Product Release;Fill Volume;ml;1000.0;990.0;1015.0;999.3;50;0;Pass;Released;EMP-0239
+QC-0024;PRO-0037;PRR-00139;2025-01-08 08:48:00;Finished Product Release;Pack Net Weight;g;500.0;495.0;525.0;498.9;50;0;Pass;Released;EMP-0031
+QC-0025;PRO-0038;PRR-00140;2025-01-08 11:40:00;Finished Product Release;Moisture;%;10.0;8.0;12.0;9.75;20;0;Pass;Released;EMP-0063
+QC-0026;PRO-0023;PRR-00150;2025-01-08 09:23:00;Finished Product Release;Fill Volume;ml;330.0;326.7;334.9;329.48;50;0;Pass;Released;EMP-0207
+QC-0027;PRO-0072;PRR-00153;2025-01-08 07:52:00;Finished Product Release;Moisture;%;1.4;0.8;2.0;1.6;10;0;Pass;Released;EMP-0303
+QC-0028;PRO-0015;PRR-00160;2025-01-08 17:38:00;Finished Product Release;Brix;Bx;0.3;0.1;0.6;0.223;10;0;Pass;Released;EMP-0132
+QC-0029;PRO-0069;PRR-00161;2025-01-08 20:38:00;In-Process;Fill Volume;ml;330.0;326.7;334.9;331.0;20;0;Pass;Released;EMP-0132
+QC-0030;PRO-0020;PRR-00174;2025-01-09 01:18:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.555;20;0;Pass;Released;EMP-0191
+QC-0031;PRO-0042;PRR-00176;2025-01-09 04:10:00;Finished Product Release;CO2 Volumes;vol;3.8;3.6;4.0;3.517;10;7;Fail;On Hold;EMP-0207
+QC-0032;PRO-0060;PRR-00181;2025-01-09 07:41:00;In-Process;Pack Net Weight;g;40.0;39.6;42.0;40.34;50;0;Pass;Released;EMP-0031
+QC-0033;PRO-0064;PRR-00182;2025-01-09 11:51:00;In-Process;Oil Content;%;34.0;31.0;37.0;32.52;20;0;Pass;Released;EMP-0047
+QC-0034;PRO-0065;PRR-00183;2025-01-09 10:40:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;12.81;32;0;Pass;Released;EMP-0063
+QC-0035;PRO-0012;PRR-00187;2025-01-09 10:14:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;13.19;32;0;Pass;Released;EMP-0100
+QC-0036;PRO-0071;PRR-00193;2025-01-09 06:31:00;In-Process;Double Seam Thickness;mm;1.1;1.02;1.18;1.105;20;0;Pass;Released;EMP-0164
+QC-0037;PRO-0041;PRR-00195;2025-01-09 13:12:00;In-Process;Pack Net Weight;g;25.0;24.8;26.2;24.83;5;0;Pass;Released;EMP-0175
+QC-0038;PRO-0023;PRR-00199;2025-01-09 10:33:00;Finished Product Release;Double Seam Thickness;mm;1.1;1.02;1.18;1.103;5;0;Pass;Released;EMP-0207
+QC-0039;PRO-0064;PRR-00206;2025-01-09 17:06:00;Finished Product Release;Moisture;%;1.6;1.0;2.2;0.92;10;3;Fail;On Hold;EMP-0036
+QC-0040;PRO-0071;PRR-00217;2025-01-09 20:23:00;In-Process;Brix;Bx;0.3;0.1;0.6;0.717;10;3;Fail;Rework;EMP-0164
+QC-0041;PRO-0077;PRR-00226;2025-01-09 19:31:00;In-Process;Moisture;%;1.8;1.0;2.5;1.77;50;0;Pass;Released;EMP-0260
+QC-0042;PRO-0065;PRR-00229;2025-01-10 04:54:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;14.44;50;0;Pass;Released;EMP-0063
+QC-0043;PRO-0051;PRR-00234;2025-01-10 01:54:00;Finished Product Release;Pack Net Weight;g;225.0;222.8;236.2;223.67;5;0;Pass;Released;EMP-0127
+QC-0044;PRO-0077;PRR-00243;2025-01-10 02:54:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;96.8;20;0;Pass;Released;EMP-0271
+QC-0045;PRO-0075;PRR-00248;2025-01-10 11:40:00;Finished Product Release;Fill Temperature;C;85.0;82.0;88.0;84.91;20;0;Pass;Released;EMP-0079
+QC-0046;PRO-0069;PRR-00251;2025-01-10 09:11:00;Finished Product Release;Fill Volume;ml;330.0;326.7;334.9;331.46;50;0;Pass;Released;EMP-0143
+QC-0047;PRO-0068;PRR-00263;2025-01-10 18:50:00;In-Process;Breakage;%;4.0;0.0;8.0;8.48;5;5;Fail;Rejected - Scrapped;EMP-0095
+QC-0048;PRO-0019;PRR-00264;2025-01-10 19:42:00;In-Process;Cap Removal Torque;in-lb;17.0;13.0;21.0;16.13;32;0;Pass;Released;EMP-0175
+QC-0049;PRO-0045;PRR-00268;2025-01-10 18:58:00;In-Process;Oil Content;%;34.0;31.0;37.0;33.76;10;0;Pass;Released;EMP-0239
+QC-0050;PRO-0060;PRR-00280;2025-01-11 09:28:00;Finished Product Release;Oil Content;%;34.0;31.0;37.0;34.12;50;0;Pass;Released;EMP-0031
+QC-0051;PRO-0079;PRR-00281;2025-01-11 12:39:00;In-Process;Moisture;%;10.0;8.0;12.0;9.7;10;0;Pass;Released;EMP-0063
+QC-0052;PRO-0068;PRR-00282;2025-01-11 09:58:00;Finished Product Release;Breakage;%;4.0;0.0;8.0;2.66;5;0;Pass;Released;EMP-0095
+QC-0053;PRO-0041;PRR-00285;2025-01-11 12:23:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.074;50;7;Fail;Rejected - Scrapped;EMP-0164
+QC-0054;PRO-0058;PRR-00288;2025-01-11 18:09:00;Finished Product Release;Oil Content;%;34.0;31.0;37.0;32.53;5;0;Pass;Released;EMP-0004
+QC-0055;PRO-0067;PRR-00310;2025-01-13 01:46:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;17.64;10;5;Fail;Rejected - Scrapped;EMP-0063
+QC-0056;PRO-0082;PRR-00314;2025-01-13 19:18:00;In-Process;Seal Strength;N/15mm;9.0;6.0;14.0;8.85;20;0;Pass;Released;EMP-0015
+QC-0057;PRO-0073;PRR-00316;2025-01-14 03:27:00;In-Process;Oil Content;%;24.0;21.0;27.0;22.78;32;0;Pass;Released;EMP-0318
+QC-0058;PRO-0081;PRR-00322;2025-01-17 14:48:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;87.7;50;0;Pass;Released;EMP-0052
+QC-0059;PRO-0084;PRR-00326;2025-02-01 13:04:00;In-Process;Pack Net Weight;g;350.0;346.5;367.5;348.6;20;0;Pass;Released;EMP-0031
+QC-0060;PRO-0093;PRR-00327;2025-02-01 07:51:00;Finished Product Release;Seasoning Coverage;%;8.0;6.5;9.5;7.56;50;0;Pass;Released;EMP-0047
+QC-0061;PRO-0095;PRR-00329;2025-02-01 09:14:00;In-Process;Moisture;%;1.6;1.0;2.2;1.37;32;0;Pass;Released;EMP-0068
+QC-0062;PRO-0087;PRR-00331;2025-02-01 06:57:00;In-Process;Pack Net Weight;g;155.0;153.4;162.8;155.33;5;0;Pass;Released;EMP-0111
+QC-0063;PRO-0093;PRR-00343;2025-02-02 03:08:00;In-Process;Oil Content;%;24.0;21.0;27.0;24.24;5;0;Pass;Released;EMP-0047
+QC-0064;PRO-0100;PRR-00349;2025-02-02 09:29:00;Finished Product Release;Moisture;%;1.4;0.8;2.0;1.4;10;0;Pass;Released;EMP-0015
+QC-0065;PRO-0096;PRR-00352;2025-02-02 09:45:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;13.58;20;0;Pass;Released;EMP-0095
+QC-0066;PRO-0104;PRR-00354;2025-02-02 07:24:00;Finished Product Release;Fill Temperature;C;85.0;82.0;88.0;84.4;5;0;Pass;Released;EMP-0132
+QC-0067;PRO-0088;PRR-00355;2025-02-02 12:33:00;In-Process;Fill Volume;ml;500.0;495.0;507.5;497.61;10;0;Pass;Released;EMP-0175
+QC-0068;PRO-0093;PRR-00361;2025-02-02 16:41:00;In-Process;Pack Net Weight;g;280.0;277.2;294.0;279.04;32;0;Pass;Released;EMP-0047
+QC-0069;PRO-0099;PRR-00370;2025-02-02 19:11:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;14.16;5;0;Pass;Released;EMP-0318
+QC-0070;PRO-0096;PRR-00372;2025-02-03 05:02:00;In-Process;Pack Net Weight;g;90.0;89.1;94.5;90.51;32;0;Pass;Released;EMP-0084
+QC-0071;PRO-0116;PRR-00375;2025-02-02 23:05:00;In-Process;Fill Volume;ml;1000.0;990.0;1015.0;1016.2;32;3;Fail;Rejected - Scrapped;EMP-0255
+QC-0072;PRO-0086;PRR-00378;2025-02-03 07:00:00;In-Process;Pack Net Weight;g;350.0;346.5;367.5;349.3;20;0;Pass;Released;EMP-0031
+QC-0073;PRO-0102;PRR-00380;2025-02-03 08:34:00;Finished Product Release;Fill Temperature;C;85.0;82.0;88.0;81.71;32;4;Fail;Rejected - Scrapped;EMP-0068
+QC-0074;PRO-0110;PRR-00388;2025-02-03 21:16:00;In-Process;Moisture;%;1.4;0.8;2.0;1.32;32;0;Pass;Released;EMP-0004
+QC-0075;PRO-0102;PRR-00389;2025-02-03 18:03:00;Finished Product Release;Fill Volume;ml;946.0;936.5;960.2;947.2;32;0;Pass;Released;EMP-0079
+QC-0076;PRO-0097;PRR-00400;2025-02-04 12:53:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;101.3;32;0;Pass;Released;EMP-0127
+QC-0077;PRO-0111;PRR-00404;2025-02-04 18:46:00;In-Process;Flake Thickness;mm;0.8;0.6;1.0;0.752;32;0;Pass;Released;EMP-0031
+QC-0078;PRO-0137;PRR-00421;2025-02-05 10:45:00;In-Process;Moisture;%;1.6;1.0;2.2;1.31;20;0;Pass;Released;EMP-0255
+QC-0079;PRO-0137;PRR-00430;2025-02-05 16:47:00;Finished Product Release;Pack Net Weight;g;50.0;49.5;52.5;49.76;32;0;Pass;Released;EMP-0255
+QC-0080;PRO-0091;PRR-00432;2025-02-05 20:59:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.502;10;0;Pass;Released;EMP-0271
+QC-0081;PRO-0127;PRR-00435;2025-02-06 02:40:00;In-Process;Oil Content;%;24.0;21.0;27.0;24.42;50;0;Pass;Released;EMP-0095
+QC-0082;PRO-0120;PRR-00436;2025-02-06 03:51:00;In-Process;Oil Content;%;34.0;31.0;37.0;33.65;50;0;Pass;Released;EMP-0159
+QC-0083;PRO-0137;PRR-00439;2025-02-06 03:55:00;Finished Product Release;Salt Content;%;1.5;1.1;1.9;1.464;20;0;Pass;Released;EMP-0255
+QC-0084;PRO-0119;PRR-00446;2025-02-06 11:45:00;Finished Product Release;Double Seam Thickness;mm;1.1;1.02;1.18;1.079;20;0;Pass;Released;EMP-0143
+QC-0085;PRO-0112;PRR-00456;2025-02-06 18:06:00;In-Process;Breakage;%;4.0;0.0;8.0;2.67;10;0;Pass;Released;EMP-0111
+QC-0086;PRO-0120;PRR-00458;2025-02-06 20:09:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.539;10;0;Pass;Released;EMP-0159
+QC-0087;PRO-0114;PRR-00459;2025-02-06 17:18:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.47;32;0;Pass;Released;EMP-0175
+QC-0088;PRO-0137;PRR-00462;2025-02-06 19:09:00;Finished Product Release;Pack Net Weight;g;50.0;49.5;52.5;49.56;32;0;Pass;Released;EMP-0255
+QC-0089;PRO-0129;PRR-00468;2025-02-07 01:53:00;In-Process;TDS;ppm;45.0;30.0;60.0;24.8;10;8;Fail;Rejected - Scrapped;EMP-0207
+QC-0090;PRO-0129;PRR-00479;2025-02-07 08:58:00;In-Process;TDS;ppm;45.0;30.0;60.0;44.5;20;0;Pass;Released;EMP-0207
+QC-0091;PRO-0105;PRR-00480;2025-02-07 06:58:00;Finished Product Release;Ozone Residual;ppm;0.2;0.1;0.4;0.069;50;4;Fail;On Hold;EMP-0223
+QC-0092;PRO-0152;PRR-00482;2025-02-07 10:00:00;Finished Product Release;Brix;Bx;10.8;10.6;11.0;10.829;5;0;Pass;Released;EMP-0271
+QC-0093;PRO-0112;PRR-00484;2025-02-07 16:06:00;Finished Product Release;Breakage;%;4.0;0.0;8.0;5.35;5;0;Pass;Released;EMP-0111
+QC-0094;PRO-0147;PRR-00486;2025-02-07 20:54:00;Finished Product Release;Oil Content;%;24.0;21.0;27.0;23.67;10;0;Pass;Released;EMP-0127
+QC-0095;PRO-0118;PRR-00493;2025-02-08 03:15:00;In-Process;Breakage;%;4.0;0.0;8.0;5.21;20;0;Pass;Released;EMP-0127
+QC-0096;PRO-0128;PRR-00497;2025-02-08 03:57:00;In-Process;Pack Net Weight;g;90.0;89.1;94.5;91.7;32;0;Pass;Released;EMP-0191
+QC-0097;PRO-0118;PRR-00504;2025-02-08 13:29:00;In-Process;Moisture;%;1.4;0.8;2.0;1.34;20;0;Pass;Released;EMP-0127
+QC-0098;PRO-0150;PRR-00509;2025-02-08 10:49:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.787;50;0;Pass;Released;EMP-0223
+QC-0099;PRO-0146;PRR-00516;2025-02-08 15:26:00;Finished Product Release;Moisture;%;1.6;1.0;2.2;1.55;50;0;Pass;Released;EMP-0127
+QC-0100;PRO-0130;PRR-00528;2025-02-08 22:47:00;Finished Product Release;CO2 Volumes;vol;3.8;3.6;4.0;3.78;5;0;Pass;Released;EMP-0228
+QC-0101;PRO-0146;PRR-00535;2025-02-09 09:02:00;In-Process;Moisture;%;1.6;1.0;2.2;1.71;10;0;Pass;Released;EMP-0127
+QC-0102;PRO-0157;PRR-00549;2025-02-09 18:10:00;In-Process;Cap Removal Torque;in-lb;17.0;13.0;21.0;16.13;32;0;Pass;Released;EMP-0068
+QC-0103;PRO-0148;PRR-00550;2025-02-09 18:47:00;In-Process;Cap Removal Torque;in-lb;17.0;13.0;21.0;16.2;32;0;Pass;Released;EMP-0143
+QC-0104;PRO-0159;PRR-00557;2025-02-09 15:56:00;In-Process;Pack Net Weight;g;280.0;277.2;294.0;280.91;10;0;Pass;Released;EMP-0303
+QC-0105;PRO-0144;PRR-00559;2025-02-09 19:10:00;In-Process;Moisture;%;1.8;1.0;2.5;0.89;20;8;Fail;On Hold;EMP-0318
+QC-0106;PRO-0141;PRR-00576;2025-02-10 08:13:00;In-Process;Brix;Bx;0.3;0.1;0.6;0.416;20;0;Pass;Released;EMP-0196
+QC-0107;PRO-0161;PRR-00578;2025-02-10 07:58:00;Finished Product Release;Moisture;%;1.6;1.0;2.2;0.71;32;4;Fail;On Hold;EMP-0239
+QC-0108;PRO-0155;PRR-00579;2025-02-10 10:21:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;91.3;20;0;Pass;Released;EMP-0292
+QC-0109;PRO-0123;PRR-00586;2025-02-10 19:26:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.721;32;0;Pass;Released;EMP-0175
+QC-0110;PRO-0139;PRR-00595;2025-02-11 12:06:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;97.0;5;0;Pass;Released;EMP-0063
+QC-0111;PRO-0121;PRR-00597;2025-02-11 11:59:00;Finished Product Release;CO2 Volumes;vol;3.8;3.6;4.0;3.764;10;0;Pass;Released;EMP-0148
+QC-0112;PRO-0160;PRR-00609;2025-02-12 11:01:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.356;10;0;Pass;Released;EMP-0318
+QC-0113;PRO-0158;PRR-00610;2025-02-12 18:34:00;Finished Product Release;Pack Net Weight;g;50.0;49.5;52.5;50.64;10;0;Pass;Released;EMP-0095
+QC-0114;PRO-0158;PRR-00612;2025-02-13 03:38:00;Finished Product Release;Oil Content;%;34.0;31.0;37.0;38.3;10;8;Fail;Rejected - Scrapped;EMP-0084
+QC-0115;PRO-0164;PRR-00614;2025-02-13 10:20:00;Finished Product Release;Pack Net Weight;g;90.0;89.1;94.5;89.21;10;0;Pass;Released;EMP-0318
+QC-0116;PRO-0164;PRR-00621;2025-02-14 18:27:00;Finished Product Release;Pack Net Weight;g;90.0;89.1;94.5;90.74;5;0;Pass;Released;EMP-0318
+QC-0117;PRO-0171;PRR-00623;2025-03-01 11:55:00;In-Process;Seasoning Coverage;%;8.0;6.5;9.5;8.23;32;0;Pass;Released;EMP-0111
+QC-0118;PRO-0167;PRR-00633;2025-03-01 23:29:00;Finished Product Release;Salt Content;%;1.5;1.1;1.9;1.438;50;0;Pass;Released;EMP-0127
+QC-0119;PRO-0166;PRR-00637;2025-03-02 06:57:00;In-Process;Oil Content;%;34.0;31.0;37.0;35.78;5;0;Pass;Released;EMP-0079
+QC-0120;PRO-0170;PRR-00638;2025-03-02 12:38:00;In-Process;Pack Net Weight;g;150.0;148.5;157.5;148.68;32;0;Pass;Released;EMP-0111
+QC-0121;PRO-0179;PRR-00641;2025-03-02 10:36:00;In-Process;Brix;Bx;0.3;0.1;0.6;0.384;32;0;Pass;Released;EMP-0212
+QC-0122;PRO-0193;PRR-00646;2025-03-02 08:45:00;In-Process;Pack Net Weight;g;400.0;396.0;420.0;404.6;32;0;Pass;Released;EMP-0318
+QC-0123;PRO-0166;PRR-00648;2025-03-02 17:46:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.534;20;0;Pass;Released;EMP-0079
+QC-0124;PRO-0167;PRR-00651;2025-03-02 20:04:00;In-Process;Pack Net Weight;g;40.0;39.6;42.0;39.98;20;0;Pass;Released;EMP-0127
+QC-0125;PRO-0168;PRR-00653;2025-03-02 16:50:00;Finished Product Release;Pack Net Weight;g;50.0;49.5;52.5;50.25;32;0;Pass;Released;EMP-0255
+QC-0126;PRO-0180;PRR-00654;2025-03-02 14:50:00;In-Process;Fill Volume;ml;500.0;495.0;507.5;500.38;20;0;Pass;Released;EMP-0287
+QC-0127;PRO-0193;PRR-00657;2025-03-02 15:38:00;In-Process;Seasoning Coverage;%;8.0;6.5;9.5;5.87;32;1;Fail;Rework;EMP-0308
+QC-0128;PRO-0179;PRR-00663;2025-03-02 22:46:00;In-Process;Double Seam Thickness;mm;1.1;1.02;1.18;1.12;10;0;Pass;Released;EMP-0212
+QC-0129;PRO-0182;PRR-00666;2025-03-03 05:22:00;Finished Product Release;Moisture;%;1.4;0.8;2.0;0.59;10;5;Fail;Rejected - Scrapped;EMP-0303
+QC-0130;PRO-0188;PRR-00671;2025-03-03 06:51:00;Finished Product Release;Double Seam Thickness;mm;1.1;1.02;1.18;1.092;50;0;Pass;Released;EMP-0132
+QC-0131;PRO-0168;PRR-00673;2025-03-03 08:36:00;In-Process;Pack Net Weight;g;50.0;49.5;52.5;49.58;10;0;Pass;Released;EMP-0255
+QC-0132;PRO-0174;PRR-00675;2025-03-03 11:04:00;Finished Product Release;Seasoning Coverage;%;14.0;11.0;17.0;14.57;10;0;Pass;Released;EMP-0271
+QC-0133;PRO-0173;PRR-00692;2025-03-04 12:35:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;96.2;10;0;Pass;Released;EMP-0159
+QC-0134;PRO-0211;PRR-00695;2025-03-04 13:12:00;In-Process;Pack Net Weight;g;190.0;188.1;199.5;191.3;5;0;Pass;Released;EMP-0271
+QC-0135;PRO-0192;PRR-00697;2025-03-04 11:33:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.715;5;0;Pass;Released;EMP-0287
+QC-0136;PRO-0174;PRR-00703;2025-03-04 16:33:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;13.57;5;0;Pass;Released;EMP-0271
+QC-0137;PRO-0185;PRR-00708;2025-03-05 02:06:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;77.6;5;5;Fail;On Hold;EMP-0063
+QC-0138;PRO-0172;PRR-00709;2025-03-04 23:12:00;In-Process;pH;pH;3.1;2.9;3.3;2.985;32;0;Pass;Released;EMP-0143
+QC-0139;PRO-0173;PRR-00710;2025-03-05 03:37:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;18.1;10;5;Fail;Rejected - Scrapped;EMP-0159
+QC-0140;PRO-0211;PRR-00721;2025-03-05 07:03:00;Finished Product Release;Moisture;%;1.8;1.0;2.5;1.71;5;0;Pass;Released;EMP-0271
+QC-0141;PRO-0213;PRR-00723;2025-03-05 13:03:00;In-Process;Breakage;%;4.0;0.0;8.0;1.39;50;0;Pass;Released;EMP-0318
+QC-0142;PRO-0183;PRR-00725;2025-03-05 16:43:00;In-Process;Flake Thickness;mm;0.8;0.6;1.0;0.753;20;0;Pass;Released;EMP-0020
+QC-0143;PRO-0213;PRR-00729;2025-03-05 17:07:00;In-Process;Oil Content;%;24.0;21.0;27.0;24.58;50;0;Pass;Released;EMP-0318
+QC-0144;PRO-0213;PRR-00732;2025-03-06 03:56:00;Finished Product Release;Pack Net Weight;g;400.0;396.0;420.0;403.0;5;0;Pass;Released;EMP-0308
+QC-0145;PRO-0183;PRR-00735;2025-03-06 11:32:00;In-Process;Pack Net Weight;g;500.0;495.0;525.0;505.4;32;0;Pass;Released;EMP-0020
+QC-0146;PRO-0210;PRR-00741;2025-03-06 11:04:00;In-Process;Moisture;%;1.6;1.0;2.2;0.95;20;5;Fail;Rework;EMP-0271
+QC-0147;PRO-0223;PRR-00745;2025-03-06 21:19:00;In-Process;Pack Net Weight;g;190.0;188.1;199.5;189.65;10;0;Pass;Released;EMP-0047
+QC-0148;PRO-0219;PRR-00749;2025-03-06 20:29:00;In-Process;Moisture;%;1.6;1.0;2.2;1.46;10;0;Pass;Released;EMP-0239
+QC-0149;PRO-0210;PRR-00757;2025-03-07 00:43:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.578;5;0;Pass;Released;EMP-0271
+QC-0150;PRO-0202;PRR-00758;2025-03-07 13:02:00;In-Process;Moisture;%;1.6;1.0;2.2;1.35;10;0;Pass;Released;EMP-0004
+QC-0151;PRO-0195;PRR-00766;2025-03-07 07:12:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;98.5;5;0;Pass;Released;EMP-0127
+QC-0152;PRO-0199;PRR-00773;2025-03-07 08:23:00;Finished Product Release;Ozone Residual;ppm;0.2;0.1;0.4;0.207;32;0;Pass;Released;EMP-0207
+QC-0153;PRO-0210;PRR-00776;2025-03-07 10:39:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.582;10;0;Pass;Released;EMP-0271
+QC-0154;PRO-0181;PRR-00779;2025-03-07 09:50:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;116.7;10;5;Fail;Rejected - Scrapped;EMP-0303
+QC-0155;PRO-0228;PRR-00782;2025-03-07 20:26:00;Finished Product Release;Moisture;%;1.6;1.0;2.2;1.65;10;0;Pass;Released;EMP-0063
+QC-0156;PRO-0227;PRR-00791;2025-03-07 18:18:00;Finished Product Release;Seasoning Coverage;%;14.0;11.0;17.0;14.52;20;0;Pass;Released;EMP-0191
+QC-0157;PRO-0228;PRR-00798;2025-03-07 23:49:00;Finished Product Release;Moisture;%;1.6;1.0;2.2;1.43;5;0;Pass;Released;EMP-0063
+QC-0158;PRO-0195;PRR-00800;2025-03-08 04:52:00;Finished Product Release;Moisture;%;1.8;1.0;2.5;2.14;50;0;Pass;Released;EMP-0127
+QC-0159;PRO-0198;PRR-00803;2025-03-08 01:49:00;Finished Product Release;Fill Volume;ml;355.0;351.4;360.3;362.23;32;2;Fail;Rejected - Scrapped;EMP-0175
+QC-0160;PRO-0209;PRR-00806;2025-03-08 02:04:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;13.41;20;0;Pass;Released;EMP-0255
+QC-0161;PRO-0195;PRR-00817;2025-03-08 12:30:00;Finished Product Release;Pack Net Weight;g;190.0;188.1;199.5;190.09;32;0;Pass;Released;EMP-0127
+QC-0162;PRO-0205;PRR-00834;2025-03-08 15:11:00;Finished Product Release;Moisture;%;2.5;1.5;3.5;2.22;10;0;Pass;Released;EMP-0031
+QC-0163;PRO-0215;PRR-00839;2025-03-08 14:30:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;13.4;32;0;Pass;Released;EMP-0095
+QC-0164;PRO-0216;PRR-00844;2025-03-08 16:35:00;Finished Product Release;CO2 Volumes;vol;3.8;3.6;4.0;3.86;20;0;Pass;Released;EMP-0191
+QC-0165;PRO-0218;PRR-00847;2025-03-08 17:58:00;Finished Product Release;Fill Volume;ml;1000.0;990.0;1015.0;1000.8;10;0;Pass;Released;EMP-0223
+QC-0166;PRO-0233;PRR-00848;2025-03-08 15:05:00;In-Process;TDS;ppm;45.0;30.0;60.0;43.1;5;0;Pass;Released;EMP-0223
+QC-0167;PRO-0190;PRR-00852;2025-03-08 18:02:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.769;5;0;Pass;Released;EMP-0271
+QC-0168;PRO-0214;PRR-00855;2025-03-09 02:20:00;Finished Product Release;Seasoning Coverage;%;8.0;6.5;9.5;7.69;20;0;Pass;Released;EMP-0047
+QC-0169;PRO-0224;PRR-00856;2025-03-09 03:54:00;In-Process;Pack Net Weight;g;190.0;188.1;199.5;190.07;50;0;Pass;Released;EMP-0047
+QC-0170;PRO-0231;PRR-00859;2025-03-08 23:32:00;In-Process;Oil Content;%;34.0;31.0;37.0;33.13;20;0;Pass;Released;EMP-0159
+QC-0171;PRO-0198;PRR-00860;2025-03-09 01:18:00;In-Process;Brix;Bx;0.3;0.1;0.6;0.41;10;0;Pass;Released;EMP-0175
+QC-0172;PRO-0217;PRR-00862;2025-03-08 22:34:00;In-Process;Cap Removal Torque;in-lb;17.0;13.0;21.0;11.51;5;5;Fail;On Hold;EMP-0207
+QC-0173;PRO-0233;PRR-00865;2025-03-09 03:48:00;Finished Product Release;Ozone Residual;ppm;0.2;0.1;0.4;0.459;50;4;Fail;On Hold;EMP-0212
+QC-0174;PRO-0221;PRR-00867;2025-03-09 01:46:00;Finished Product Release;Brix;Bx;10.8;10.6;11.0;10.769;32;0;Pass;Released;EMP-0228
+QC-0175;PRO-0235;PRR-00871;2025-03-09 04:13:00;In-Process;Seal Strength;N/15mm;9.0;6.0;14.0;7.14;5;0;Pass;Released;EMP-0318
+QC-0176;PRO-0204;PRR-00872;2025-03-09 08:15:00;In-Process;pH;pH;3.1;2.9;3.3;2.833;50;6;Fail;Rejected - Scrapped;EMP-0004
+QC-0177;PRO-0216;PRR-00879;2025-03-09 12:20:00;In-Process;Fill Volume;ml;1500.0;1485.0;1522.5;1510.5;10;0;Pass;Released;EMP-0191
+QC-0178;PRO-0236;PRR-00880;2025-03-09 07:32:00;In-Process;Fill Volume;ml;2000.0;1980.0;2030.0;2007.6;20;0;Pass;Released;EMP-0180
+QC-0179;PRO-0242;PRR-00885;2025-03-09 13:03:00;In-Process;Pack Net Weight;g;55.0;54.5;57.8;54.8;20;0;Pass;Released;EMP-0239
+QC-0180;PRO-0224;PRR-00892;2025-03-09 18:06:00;In-Process;Moisture;%;1.8;1.0;2.5;1.89;32;0;Pass;Released;EMP-0036
+QC-0181;PRO-0220;PRR-00900;2025-03-09 18:24:00;Finished Product Release;Salt Content;%;1.5;1.1;1.9;1.407;5;0;Pass;Released;EMP-0239
+QC-0182;PRO-0190;PRR-00903;2025-03-09 17:23:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.792;20;0;Pass;Released;EMP-0260
+QC-0183;PRO-0222;PRR-00904;2025-03-09 18:04:00;Finished Product Release;Seal Strength;N/15mm;9.0;6.0;14.0;8.07;20;0;Pass;Released;EMP-0292
+QC-0184;PRO-0220;PRR-00914;2025-03-10 04:06:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.955;32;2;Fail;Rework;EMP-0239
+QC-0185;PRO-0222;PRR-00916;2025-03-10 01:22:00;In-Process;Moisture;%;1.6;1.0;2.2;1.52;10;0;Pass;Released;EMP-0303
+QC-0186;PRO-0238;PRR-00929;2025-03-10 20:18:00;In-Process;Moisture;%;1.6;1.0;2.2;1.53;10;0;Pass;Released;EMP-0271
+QC-0187;PRO-0234;PRR-00933;2025-03-10 23:37:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;14.2;5;0;Pass;Released;EMP-0239
+QC-0188;PRO-0229;PRR-00936;2025-03-11 11:04:00;In-Process;Oil Content;%;34.0;31.0;37.0;35.53;32;0;Pass;Released;EMP-0095
+QC-0189;PRO-0246;PRR-00937;2025-03-11 06:48:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.517;5;0;Pass;Released;EMP-0159
+QC-0190;PRO-0243;PRR-00947;2025-03-11 14:42:00;Finished Product Release;pH;pH;7.0;6.5;7.5;7.03;10;0;Pass;Released;EMP-0223
+QC-0191;PRO-0243;PRR-00953;2025-03-12 05:22:00;In-Process;pH;pH;7.0;6.5;7.5;7.67;10;6;Fail;On Hold;EMP-0223
+QC-0192;PRO-0244;PRR-00956;2025-03-12 13:04:00;Finished Product Release;Salt Content;%;1.5;1.1;1.9;1.488;32;0;Pass;Released;EMP-0303
+QC-0193;PRO-0239;PRR-00957;2025-03-12 19:53:00;Finished Product Release;Oil Content;%;34.0;31.0;37.0;34.51;32;0;Pass;Released;EMP-0020
+QC-0194;PRO-0251;PRR-00972;2025-04-01 09:11:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;13.0;50;0;Pass;Released;EMP-0127
+QC-0195;PRO-0263;PRR-00977;2025-04-01 17:27:00;Finished Product Release;Fill Volume;ml;750.0;742.5;761.2;751.39;32;0;Pass;Released;EMP-0068
+QC-0196;PRO-0256;PRR-00985;2025-04-02 00:33:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.882;32;0;Pass;Released;EMP-0191
+QC-0197;PRO-0249;PRR-00987;2025-04-02 10:31:00;In-Process;Moisture;%;10.0;8.0;12.0;10.14;32;0;Pass;Released;EMP-0052
+QC-0198;PRO-0256;PRR-00992;2025-04-02 09:35:00;In-Process;Fill Volume;ml;1500.0;1485.0;1522.5;1494.2;20;0;Pass;Released;EMP-0191
+QC-0199;PRO-0263;PRR-00999;2025-04-02 17:56:00;In-Process;Fill Temperature;C;85.0;82.0;88.0;85.87;5;0;Pass;Released;EMP-0079
+QC-0200;PRO-0277;PRR-01006;2025-04-03 03:00:00;In-Process;Cap Removal Torque;in-lb;17.0;13.0;21.0;16.85;50;0;Pass;Released;EMP-0068
+QC-0201;PRO-0250;PRR-01008;2025-04-03 00:28:00;In-Process;Moisture;%;1.8;1.0;2.5;2.36;32;0;Pass;Released;EMP-0095
+QC-0202;PRO-0260;PRR-01011;2025-04-03 04:14:00;In-Process;Pack Net Weight;g;90.0;89.1;94.5;94.88;32;5;Fail;Rejected - Scrapped;EMP-0271
+QC-0203;PRO-0257;PRR-01019;2025-04-03 10:16:00;Finished Product Release;Brix;Bx;10.8;10.6;11.0;10.835;20;0;Pass;Released;EMP-0207
+QC-0204;PRO-0274;PRR-01025;2025-04-03 10:50:00;In-Process;Pack Net Weight;g;150.0;148.5;157.5;148.78;32;0;Pass;Released;EMP-0303
+QC-0205;PRO-0255;PRR-01031;2025-04-03 16:03:00;In-Process;Fill Volume;ml;1000.0;990.0;1015.0;995.1;50;0;Pass;Released;EMP-0159
+QC-0206;PRO-0260;PRR-01036;2025-04-03 17:32:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;96.3;50;0;Pass;Released;EMP-0271
+QC-0207;PRO-0261;PRR-01037;2025-04-03 20:25:00;In-Process;Seal Strength;N/15mm;9.0;6.0;14.0;8.43;20;0;Pass;Released;EMP-0292
+QC-0208;PRO-0275;PRR-01041;2025-04-04 05:28:00;In-Process;Seal Strength;N/15mm;9.0;6.0;14.0;9.51;32;0;Pass;Released;EMP-0031
+QC-0209;PRO-0269;PRR-01042;2025-04-04 03:12:00;In-Process;Seal Strength;N/15mm;9.0;6.0;14.0;7.38;20;0;Pass;Released;EMP-0127
+QC-0210;PRO-0261;PRR-01047;2025-04-04 00:31:00;In-Process;Seal Strength;N/15mm;9.0;6.0;14.0;14.3;50;1;Fail;Rejected - Scrapped;EMP-0292
+QC-0211;PRO-0262;PRR-01049;2025-04-04 11:52:00;In-Process;Salt Content;%;1.5;1.1;1.9;2.046;50;6;Fail;On Hold;EMP-0015
+QC-0212;PRO-0264;PRR-01054;2025-04-04 07:19:00;Finished Product Release;pH;pH;3.1;2.9;3.3;3.201;5;0;Pass;Released;EMP-0068
+QC-0213;PRO-0268;PRR-01055;2025-04-04 07:46:00;Finished Product Release;Pack Net Weight;g;280.0;277.2;294.0;280.4;50;0;Pass;Released;EMP-0111
+QC-0214;PRO-0280;PRR-01061;2025-04-04 09:28:00;In-Process;Ozone Residual;ppm;0.2;0.1;0.4;0.171;32;0;Pass;Released;EMP-0196
+QC-0215;PRO-0294;PRR-01062;2025-04-04 10:02:00;In-Process;Cap Removal Torque;in-lb;17.0;13.0;21.0;19.27;32;0;Pass;Released;EMP-0223
+QC-0216;PRO-0273;PRR-01064;2025-04-04 07:42:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.929;5;2;Fail;Rejected - Scrapped;EMP-0287
+QC-0217;PRO-0299;PRR-01069;2025-04-04 19:10:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;79.0;5;5;Fail;Rework;EMP-0047
+QC-0218;PRO-0300;PRR-01070;2025-04-04 20:04:00;Finished Product Release;Flake Thickness;mm;0.8;0.6;1.0;0.847;50;0;Pass;Released;EMP-0063
+QC-0219;PRO-0268;PRR-01072;2025-04-04 14:52:00;In-Process;Oil Content;%;24.0;21.0;27.0;24.31;50;0;Pass;Released;EMP-0100
+QC-0220;PRO-0280;PRR-01075;2025-04-04 21:03:00;Finished Product Release;TDS;ppm;45.0;30.0;60.0;42.1;10;0;Pass;Released;EMP-0196
+QC-0221;PRO-0261;PRR-01078;2025-04-04 17:44:00;Finished Product Release;Oil Content;%;34.0;31.0;37.0;34.94;50;0;Pass;Released;EMP-0303
+QC-0222;PRO-0274;PRR-01085;2025-04-04 22:56:00;In-Process;Seal Strength;N/15mm;9.0;6.0;14.0;9.07;20;0;Pass;Released;EMP-0292
+QC-0223;PRO-0298;PRR-01087;2025-04-05 10:10:00;In-Process;Pack Net Weight;g;350.0;346.5;367.5;350.6;10;0;Pass;Released;EMP-0031
+QC-0224;PRO-0270;PRR-01091;2025-04-05 08:05:00;Finished Product Release;Breakage;%;4.0;0.0;8.0;8.28;5;5;Fail;Rework;EMP-0127
+QC-0225;PRO-0297;PRR-01099;2025-04-05 11:59:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.769;50;0;Pass;Released;EMP-0255
+QC-0226;PRO-0265;PRR-01103;2025-04-05 14:50:00;In-Process;Fill Volume;ml;1000.0;990.0;1015.0;999.0;10;0;Pass;Released;EMP-0143
+QC-0227;PRO-0290;PRR-01104;2025-04-05 17:44:00;In-Process;Fill Volume;ml;591.0;585.1;599.9;602.19;5;1;Fail;Rejected - Scrapped;EMP-0143
+QC-0228;PRO-0280;PRR-01107;2025-04-05 16:17:00;In-Process;TDS;ppm;45.0;30.0;60.0;48.9;32;0;Pass;Released;EMP-0207
+QC-0229;PRO-0265;PRR-01113;2025-04-05 23:10:00;Finished Product Release;Brix;Bx;0.3;0.1;0.6;0.247;10;0;Pass;Released;EMP-0143
+QC-0230;PRO-0283;PRR-01119;2025-04-06 03:19:00;Finished Product Release;Seasoning Coverage;%;14.0;11.0;17.0;13.54;32;0;Pass;Released;EMP-0255
+QC-0231;PRO-0306;PRR-01121;2025-04-06 10:03:00;In-Process;Seal Strength;N/15mm;9.0;6.0;14.0;10.62;32;0;Pass;Released;EMP-0052
+QC-0232;PRO-0307;PRR-01130;2025-04-06 09:26:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.821;5;0;Pass;Released;EMP-0239
+QC-0233;PRO-0293;PRR-01137;2025-04-06 19:58:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;95.7;10;0;Pass;Released;EMP-0191
+QC-0234;PRO-0306;PRR-01143;2025-04-06 22:59:00;Finished Product Release;Seal Strength;N/15mm;9.0;6.0;14.0;7.61;32;0;Pass;Released;EMP-0063
+QC-0235;PRO-0292;PRR-01145;2025-04-07 03:25:00;In-Process;Brix;Bx;0.3;0.1;0.6;0.357;32;0;Pass;Released;EMP-0175
+QC-0236;PRO-0291;PRR-01152;2025-04-07 06:43:00;Finished Product Release;Cap Removal Torque;in-lb;17.0;13.0;21.0;16.31;50;0;Pass;Released;EMP-0175
+QC-0237;PRO-0303;PRR-01157;2025-04-07 08:50:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.875;50;0;Pass;Released;EMP-0287
+QC-0238;PRO-0303;PRR-01170;2025-04-08 04:03:00;Finished Product Release;Cap Removal Torque;in-lb;17.0;13.0;21.0;16.6;5;0;Pass;Released;EMP-0287
+QC-0239;PRO-0287;PRR-01173;2025-04-08 10:16:00;In-Process;Seal Strength;N/15mm;9.0;6.0;14.0;7.99;50;0;Pass;Released;EMP-0079
+QC-0240;PRO-0289;PRR-01176;2025-04-08 06:44:00;In-Process;Moisture;%;1.4;0.8;2.0;1.38;32;0;Pass;Released;EMP-0111
+QC-0241;PRO-0319;PRR-01179;2025-04-08 11:15:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;96.3;50;0;Pass;Released;EMP-0239
+QC-0242;PRO-0287;PRR-01183;2025-04-08 19:06:00;Finished Product Release;Moisture;%;1.6;1.0;2.2;1.75;32;0;Pass;Released;EMP-0079
+QC-0243;PRO-0259;PRR-01187;2025-04-08 20:47:00;Finished Product Release;Fill Volume;ml;355.0;351.4;360.3;354.59;5;0;Pass;Released;EMP-0212
+QC-0244;PRO-0303;PRR-01189;2025-04-08 17:47:00;Finished Product Release;Fill Volume;ml;1000.0;990.0;1015.0;997.0;5;0;Pass;Released;EMP-0287
+QC-0245;PRO-0317;PRR-01200;2025-04-09 10:19:00;In-Process;Oil Content;%;24.0;21.0;27.0;28.49;10;4;Fail;Rejected - Scrapped;EMP-0047
+QC-0246;PRO-0318;PRR-01202;2025-04-09 07:45:00;Finished Product Release;Seasoning Coverage;%;14.0;11.0;17.0;14.65;32;0;Pass;Released;EMP-0063
+QC-0247;PRO-0286;PRR-01213;2025-04-09 17:53:00;In-Process;Flake Thickness;mm;0.8;0.6;1.0;0.726;50;0;Pass;Released;EMP-0020
+QC-0248;PRO-0317;PRR-01214;2025-04-09 21:23:00;In-Process;Pack Net Weight;g;280.0;277.2;294.0;278.93;20;0;Pass;Released;EMP-0047
+QC-0249;PRO-0322;PRR-01219;2025-04-09 21:30:00;In-Process;Moisture;%;1.4;0.8;2.0;1.46;10;0;Pass;Released;EMP-0095
+QC-0250;PRO-0317;PRR-01224;2025-04-09 22:32:00;In-Process;Moisture;%;1.4;0.8;2.0;1.59;5;0;Pass;Released;EMP-0036
+QC-0251;PRO-0311;PRR-01227;2025-04-09 23:37:00;In-Process;pH;pH;3.1;2.9;3.3;3.124;20;0;Pass;Released;EMP-0079
+QC-0252;PRO-0315;PRR-01231;2025-04-10 00:05:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;89.3;20;0;Pass;Released;EMP-0303
+QC-0253;PRO-0285;PRR-01233;2025-04-09 22:45:00;Finished Product Release;Seasoning Coverage;%;8.0;6.5;9.5;7.66;5;0;Pass;Released;EMP-0308
+QC-0254;PRO-0286;PRR-01234;2025-04-10 10:25:00;In-Process;Flake Thickness;mm;0.8;0.6;1.0;0.769;50;0;Pass;Released;EMP-0020
+QC-0255;PRO-0305;PRR-01236;2025-04-10 12:41:00;Finished Product Release;Pack Net Weight;g;90.0;89.1;94.5;89.3;32;0;Pass;Released;EMP-0036
+QC-0256;PRO-0288;PRR-01244;2025-04-10 15:31:00;In-Process;Salt Content;%;1.5;1.1;1.9;2.082;5;4;Fail;Rejected - Scrapped;EMP-0095
+QC-0257;PRO-0313;PRR-01245;2025-04-10 21:26:00;In-Process;Moisture;%;1.8;1.0;2.5;1.96;5;0;Pass;Released;EMP-0159
+QC-0258;PRO-0315;PRR-01246;2025-04-10 14:55:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;99.3;20;0;Pass;Released;EMP-0303
+QC-0259;PRO-0313;PRR-01248;2025-04-11 03:58:00;Finished Product Release;Seasoning Coverage;%;14.0;11.0;17.0;10.23;50;8;Fail;On Hold;EMP-0159
+QC-0260;PRO-0317;PRR-01250;2025-04-11 11:40:00;In-Process;Pack Net Weight;g;280.0;277.2;294.0;277.54;20;0;Pass;Released;EMP-0047
+QC-0261;PRO-0323;PRR-01251;2025-04-11 12:49:00;In-Process;Fill Volume;ml;355.0;351.4;360.3;355.02;10;0;Pass;Released;EMP-0132
+QC-0262;PRO-0313;PRR-01252;2025-04-11 09:42:00;In-Process;Moisture;%;1.8;1.0;2.5;1.5;10;0;Pass;Released;EMP-0159
+QC-0263;PRO-0317;PRR-01254;2025-04-11 18:14:00;In-Process;Moisture;%;1.4;0.8;2.0;1.53;10;0;Pass;Released;EMP-0036
+QC-0264;PRO-0317;PRR-01256;2025-04-12 03:31:00;In-Process;Seasoning Coverage;%;8.0;6.5;9.5;7.97;20;0;Pass;Released;EMP-0047
+QC-0265;PRO-0325;PRR-01267;2025-04-12 23:08:00;Finished Product Release;Brix;Bx;0.3;0.1;0.6;0.296;20;0;Pass;Released;EMP-0287
+QC-0266;PRO-0324;PRR-01271;2025-04-13 11:40:00;In-Process;Pack Net Weight;g;90.0;89.1;94.5;89.83;5;0;Pass;Released;EMP-0303
+QC-0267;PRO-0320;PRR-01280;2025-04-15 07:46:00;Finished Product Release;Oil Content;%;24.0;21.0;27.0;23.35;10;0;Pass;Released;EMP-0292
+QC-0268;PRO-0320;PRR-01282;2025-04-15 23:14:00;Finished Product Release;Oil Content;%;24.0;21.0;27.0;22.75;50;0;Pass;Released;EMP-0303
+QC-0269;PRO-0326;PRR-01283;2025-04-16 09:05:00;In-Process;Pack Net Weight;g;90.0;89.1;94.5;89.21;5;0;Pass;Released;EMP-0292
+QC-0270;PRO-0326;PRR-01284;2025-04-16 17:54:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;100.2;10;0;Pass;Released;EMP-0303
+QC-0271;PRO-0326;PRR-01285;2025-04-17 04:11:00;Finished Product Release;Moisture;%;1.8;1.0;2.5;1.51;50;0;Pass;Released;EMP-0292
+QC-0272;PRO-0326;PRR-01288;2025-04-18 03:23:00;Finished Product Release;Pack Net Weight;g;90.0;89.1;94.5;88.36;32;5;Fail;Rejected - Scrapped;EMP-0303
+QC-0273;PRO-0327;PRR-01289;2025-04-18 10:17:00;Finished Product Release;Double Seam Thickness;mm;1.1;1.02;1.18;1.113;32;0;Pass;Released;EMP-0287
+QC-0274;PRO-0327;PRR-01293;2025-04-19 02:24:00;In-Process;Double Seam Thickness;mm;1.1;1.02;1.18;0.993;5;5;Fail;Rework;EMP-0276
+QC-0275;PRO-0329;PRR-01295;2025-05-01 09:42:00;In-Process;Moisture;%;1.6;1.0;2.2;1.58;10;0;Pass;Released;EMP-0095
+QC-0276;PRO-0335;PRR-01301;2025-05-01 08:48:00;Finished Product Release;Seasoning Coverage;%;14.0;11.0;17.0;13.43;32;0;Pass;Released;EMP-0308
+QC-0277;PRO-0341;PRR-01307;2025-05-01 20:18:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.482;5;0;Pass;Released;EMP-0318
+QC-0278;PRO-0343;PRR-01310;2025-05-02 05:04:00;Finished Product Release;Salt Content;%;1.5;1.1;1.9;0.928;20;1;Fail;On Hold;EMP-0127
+QC-0279;PRO-0344;PRR-01312;2025-05-02 02:43:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.808;20;0;Pass;Released;EMP-0223
+QC-0280;PRO-0328;PRR-01318;2025-05-02 09:12:00;In-Process;Fill Volume;ml;1000.0;990.0;1015.0;1002.9;10;0;Pass;Released;EMP-0175
+QC-0281;PRO-0334;PRR-01333;2025-05-03 04:34:00;In-Process;Oil Content;%;34.0;31.0;37.0;37.32;5;5;Fail;Rejected - Scrapped;EMP-0244
+QC-0282;PRO-0332;PRR-01338;2025-05-03 11:19:00;In-Process;Fill Volume;ml;1500.0;1485.0;1522.5;1503.9;5;0;Pass;Released;EMP-0079
+QC-0283;PRO-0339;PRR-01342;2025-05-03 08:17:00;Finished Product Release;Brix;Bx;10.8;10.6;11.0;10.813;32;0;Pass;Released;EMP-0207
+QC-0284;PRO-0344;PRR-01350;2025-05-03 16:18:00;Finished Product Release;Brix;Bx;10.8;10.6;11.0;10.853;32;0;Pass;Released;EMP-0223
+QC-0285;PRO-0339;PRR-01354;2025-05-04 05:02:00;In-Process;Fill Volume;ml;500.0;495.0;507.5;500.73;20;0;Pass;Released;EMP-0207
+QC-0286;PRO-0346;PRR-01363;2025-05-04 08:23:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.79;5;0;Pass;Released;EMP-0239
+QC-0287;PRO-0351;PRR-01367;2025-05-04 16:17:00;Finished Product Release;Moisture;%;1.8;1.0;2.5;1.84;10;0;Pass;Released;EMP-0100
+QC-0288;PRO-0346;PRR-01373;2025-05-04 17:03:00;Finished Product Release;CO2 Volumes;vol;3.8;3.6;4.0;3.846;32;0;Pass;Released;EMP-0239
+QC-0289;PRO-0351;PRR-01377;2025-05-04 22:46:00;Finished Product Release;Pack Net Weight;g;155.0;153.4;162.8;154.05;10;0;Pass;Released;EMP-0111
+QC-0290;PRO-0374;PRR-01379;2025-05-05 00:13:00;In-Process;Pack Net Weight;g;150.0;148.5;157.5;150.68;32;0;Pass;Released;EMP-0159
+QC-0291;PRO-0370;PRR-01396;2025-05-05 07:24:00;Finished Product Release;Moisture;%;1.4;0.8;2.0;1.6;20;0;Pass;Released;EMP-0308
+QC-0292;PRO-0371;PRR-01397;2025-05-05 17:09:00;In-Process;Moisture;%;1.6;1.0;2.2;2.26;5;2;Fail;Rejected - Scrapped;EMP-0047
+QC-0293;PRO-0358;PRR-01398;2025-05-05 21:07:00;Finished Product Release;Seasoning Coverage;%;14.0;11.0;17.0;13.98;50;0;Pass;Released;EMP-0095
+QC-0294;PRO-0347;PRR-01405;2025-05-05 18:10:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.377;10;0;Pass;Released;EMP-0292
+QC-0295;PRO-0358;PRR-01408;2025-05-06 04:38:00;In-Process;Pack Net Weight;g;90.0;89.1;94.5;87.96;20;2;Fail;Rejected - Scrapped;EMP-0084
+QC-0296;PRO-0374;PRR-01409;2025-05-06 04:23:00;In-Process;Oil Content;%;34.0;31.0;37.0;33.39;32;0;Pass;Released;EMP-0159
+QC-0297;PRO-0362;PRR-01423;2025-05-06 10:35:00;Finished Product Release;Seasoning Coverage;%;14.0;11.0;17.0;14.76;10;0;Pass;Released;EMP-0148
+QC-0298;PRO-0330;PRR-01426;2025-05-06 10:02:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;15.29;32;0;Pass;Released;EMP-0191
+QC-0299;PRO-0336;PRR-01431;2025-05-06 19:52:00;In-Process;Breakage;%;4.0;0.0;8.0;4.89;10;0;Pass;Released;EMP-0047
+QC-0300;PRO-0383;PRR-01433;2025-05-06 15:43:00;In-Process;Brix;Bx;6.0;5.8;6.3;6.316;32;6;Fail;Rejected - Scrapped;EMP-0079
+QC-0301;PRO-0330;PRR-01438;2025-05-06 17:42:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;98.8;32;0;Pass;Released;EMP-0191
+QC-0302;PRO-0330;PRR-01448;2025-05-07 01:45:00;In-Process;Moisture;%;1.8;1.0;2.5;1.78;10;0;Pass;Released;EMP-0191
+QC-0303;PRO-0390;PRR-01455;2025-05-07 11:31:00;In-Process;Moisture;%;1.8;1.0;2.5;1.84;5;0;Pass;Released;EMP-0036
+QC-0304;PRO-0382;PRR-01456;2025-05-07 08:31:00;In-Process;Oil Content;%;34.0;31.0;37.0;32.94;20;0;Pass;Released;EMP-0079
+QC-0305;PRO-0373;PRR-01458;2025-05-07 08:01:00;Finished Product Release;Pack Net Weight;g;280.0;277.2;294.0;282.64;50;0;Pass;Released;EMP-0127
+QC-0306;PRO-0386;PRR-01463;2025-05-07 12:04:00;In-Process;Fill Volume;ml;1500.0;1485.0;1522.5;1499.8;5;0;Pass;Released;EMP-0223
+QC-0307;PRO-0356;PRR-01465;2025-05-07 12:03:00;In-Process;Brix;Bx;0.3;0.1;0.6;0.353;20;0;Pass;Released;EMP-0287
+QC-0308;PRO-0387;PRR-01466;2025-05-07 12:53:00;Finished Product Release;Bulk Density;g/L;95.0;80.0;110.0;96.3;50;0;Pass;Released;EMP-0303
+QC-0309;PRO-0390;PRR-01469;2025-05-07 17:37:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;94.0;10;0;Pass;Released;EMP-0047
+QC-0310;PRO-0383;PRR-01471;2025-05-07 15:21:00;In-Process;Brix;Bx;6.0;5.8;6.3;6.038;10;0;Pass;Released;EMP-0079
+QC-0311;PRO-0330;PRR-01473;2025-05-07 16:54:00;Finished Product Release;Bulk Density;g/L;95.0;80.0;110.0;97.9;32;0;Pass;Released;EMP-0191
+QC-0312;PRO-0360;PRR-01480;2025-05-08 04:21:00;In-Process;Fill Volume;ml;500.0;495.0;507.5;498.8;32;0;Pass;Released;EMP-0132
+QC-0313;PRO-0386;PRR-01493;2025-05-08 06:58:00;In-Process;Cap Removal Torque;in-lb;17.0;13.0;21.0;11.64;20;3;Fail;Rejected - Scrapped;EMP-0223
+QC-0314;PRO-0360;PRR-01501;2025-05-08 15:36:00;In-Process;Fill Volume;ml;500.0;495.0;507.5;500.94;32;0;Pass;Released;EMP-0132
+QC-0315;PRO-0400;PRR-01534;2025-05-09 14:36:00;In-Process;Fill Volume;ml;750.0;742.5;761.2;747.03;20;0;Pass;Released;EMP-0015
+QC-0316;PRO-0384;PRR-01537;2025-05-09 20:26:00;In-Process;Oil Content;%;24.0;21.0;27.0;23.03;32;0;Pass;Released;EMP-0100
+QC-0317;PRO-0388;PRR-01543;2025-05-10 04:02:00;In-Process;Pack Net Weight;g;150.0;148.5;157.5;151.64;20;0;Pass;Released;EMP-0004
+QC-0318;PRO-0352;PRR-01546;2025-05-10 02:00:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.77;32;0;Pass;Released;EMP-0143
+QC-0319;PRO-0385;PRR-01547;2025-05-10 03:30:00;In-Process;TDS;ppm;45.0;30.0;60.0;64.6;10;5;Fail;On Hold;EMP-0207
+QC-0320;PRO-0381;PRR-01552;2025-05-10 11:58:00;Finished Product Release;Moisture;%;1.8;1.0;2.5;1.73;10;0;Pass;Released;EMP-0063
+QC-0321;PRO-0372;PRR-01554;2025-05-10 08:54:00;Finished Product Release;Oil Content;%;24.0;21.0;27.0;24.78;32;0;Pass;Released;EMP-0111
+QC-0322;PRO-0404;PRR-01556;2025-05-10 12:35:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.804;20;0;Pass;Released;EMP-0255
+QC-0323;PRO-0372;PRR-01560;2025-05-10 20:26:00;In-Process;Breakage;%;4.0;0.0;8.0;4.16;5;0;Pass;Released;EMP-0111
+QC-0324;PRO-0385;PRR-01565;2025-05-11 00:43:00;In-Process;Ozone Residual;ppm;0.2;0.1;0.4;0.204;10;0;Pass;Released;EMP-0196
+QC-0325;PRO-0393;PRR-01577;2025-05-11 19:47:00;In-Process;Seal Strength;N/15mm;9.0;6.0;14.0;9.09;50;0;Pass;Released;EMP-0191
+QC-0326;PRO-0399;PRR-01579;2025-05-11 18:25:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;13.77;5;0;Pass;Released;EMP-0308
+QC-0327;PRO-0399;PRR-01590;2025-05-12 07:23:00;Finished Product Release;Bulk Density;g/L;95.0;80.0;110.0;97.2;20;0;Pass;Released;EMP-0318
+QC-0328;PRO-0359;PRR-01600;2025-05-13 10:37:00;Finished Product Release;Moisture;%;1.6;1.0;2.2;1.6;10;0;Pass;Released;EMP-0100
+QC-0329;PRO-0405;PRR-01602;2025-05-13 19:55:00;In-Process;Fill Temperature;C;85.0;82.0;88.0;84.5;5;0;Pass;Released;EMP-0015
+QC-0330;PRO-0395;PRR-01606;2025-05-13 15:35:00;Finished Product Release;Fill Volume;ml;1500.0;1485.0;1522.5;1476.6;32;2;Fail;Rejected - Scrapped;EMP-0159
+QC-0331;PRO-0405;PRR-01610;2025-05-14 09:08:00;In-Process;pH;pH;3.1;2.9;3.3;3.072;32;0;Pass;Released;EMP-0015
+QC-0332;PRO-0406;PRR-01616;2025-05-14 16:58:00;Finished Product Release;Moisture;%;1.6;1.0;2.2;1.74;20;0;Pass;Released;EMP-0079
+QC-0333;PRO-0408;PRR-01621;2025-05-15 20:58:00;In-Process;Seal Strength;N/15mm;9.0;6.0;14.0;10.24;50;0;Pass;Released;EMP-0164
+QC-0334;PRO-0398;PRR-01626;2025-05-17 03:56:00;In-Process;Fill Volume;ml;1500.0;1485.0;1522.5;1477.6;32;1;Fail;Rejected - Scrapped;EMP-0271
+QC-0335;PRO-0411;PRR-01635;2025-06-02 03:40:00;In-Process;Moisture;%;1.6;1.0;2.2;1.6;10;0;Pass;Released;EMP-0159
+QC-0336;PRO-0429;PRR-01638;2025-06-02 11:58:00;Finished Product Release;Moisture;%;10.0;8.0;12.0;10.31;5;0;Pass;Released;EMP-0031
+QC-0337;PRO-0423;PRR-01648;2025-06-02 11:54:00;In-Process;Double Seam Thickness;mm;1.1;1.02;1.18;1.082;20;0;Pass;Released;EMP-0276
+QC-0338;PRO-0427;PRR-01656;2025-06-02 16:46:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;14.78;10;0;Pass;Released;EMP-0239
+QC-0339;PRO-0425;PRR-01668;2025-06-03 07:34:00;Finished Product Release;Brix;Bx;10.8;10.6;11.0;10.747;5;0;Pass;Released;EMP-0159
+QC-0340;PRO-0427;PRR-01672;2025-06-03 12:26:00;In-Process;Moisture;%;1.8;1.0;2.5;1.76;50;0;Pass;Released;EMP-0228
+QC-0341;PRO-0415;PRR-01675;2025-06-03 14:56:00;In-Process;Breakage;%;4.0;0.0;8.0;3.32;10;0;Pass;Released;EMP-0111
+QC-0342;PRO-0421;PRR-01679;2025-06-03 20:25:00;In-Process;Moisture;%;1.6;1.0;2.2;1.32;20;0;Pass;Released;EMP-0239
+QC-0343;PRO-0417;PRR-01690;2025-06-04 12:12:00;In-Process;Fill Volume;ml;330.0;326.7;334.9;336.52;20;2;Fail;Rejected - Scrapped;EMP-0143
+QC-0344;PRO-0425;PRR-01693;2025-06-04 12:57:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.788;32;0;Pass;Released;EMP-0148
+QC-0345;PRO-0419;PRR-01694;2025-06-04 12:52:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;14.16;5;0;Pass;Released;EMP-0191
+QC-0346;PRO-0417;PRR-01702;2025-06-04 17:50:00;Finished Product Release;Brix;Bx;0.3;0.1;0.6;0.642;50;2;Fail;Rework;EMP-0143
+QC-0347;PRO-0422;PRR-01709;2025-06-04 17:13:00;Finished Product Release;Brix;Bx;10.8;10.6;11.0;10.798;10;0;Pass;Released;EMP-0255
+QC-0348;PRO-0440;PRR-01722;2025-06-05 07:23:00;Finished Product Release;Fill Temperature;C;85.0;82.0;88.0;85.47;32;0;Pass;Released;EMP-0132
+QC-0349;PRO-0425;PRR-01725;2025-06-05 06:35:00;Finished Product Release;Brix;Bx;10.8;10.6;11.0;10.784;32;0;Pass;Released;EMP-0159
+QC-0350;PRO-0422;PRR-01735;2025-06-05 06:41:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.823;10;0;Pass;Released;EMP-0255
+QC-0351;PRO-0443;PRR-01737;2025-06-05 09:42:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.742;10;0;Pass;Released;EMP-0287
+QC-0352;PRO-0447;PRR-01747;2025-06-05 20:01:00;Finished Product Release;Moisture;%;1.8;1.0;2.5;1.93;5;0;Pass;Released;EMP-0180
+QC-0353;PRO-0448;PRR-01750;2025-06-05 17:33:00;Finished Product Release;Fill Volume;ml;2000.0;1980.0;2030.0;2007.3;50;0;Pass;Released;EMP-0228
+QC-0354;PRO-0414;PRR-01758;2025-06-06 05:16:00;Finished Product Release;Pack Net Weight;g;150.0;148.5;157.5;150.43;32;0;Pass;Released;EMP-0015
+QC-0355;PRO-0449;PRR-01766;2025-06-06 05:07:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.785;10;0;Pass;Released;EMP-0239
+QC-0356;PRO-0443;PRR-01769;2025-06-05 23:51:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.836;20;0;Pass;Released;EMP-0287
+QC-0357;PRO-0451;PRR-01770;2025-06-06 00:13:00;In-Process;Oil Content;%;34.0;31.0;37.0;33.41;32;0;Pass;Released;EMP-0276
+QC-0358;PRO-0444;PRR-01774;2025-06-06 07:15:00;In-Process;Moisture;%;1.4;0.8;2.0;1.49;32;0;Pass;Released;EMP-0047
+QC-0359;PRO-0456;PRR-01782;2025-06-06 13:16:00;Finished Product Release;Seal Strength;N/15mm;9.0;6.0;14.0;8.36;5;0;Pass;Released;EMP-0191
+QC-0360;PRO-0441;PRR-01785;2025-06-06 11:31:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.568;20;2;Fail;Rework;EMP-0212
+QC-0361;PRO-0450;PRR-01786;2025-06-06 09:12:00;In-Process;Fill Volume;ml;500.0;495.0;507.5;500.83;50;0;Pass;Released;EMP-0271
+QC-0362;PRO-0447;PRR-01798;2025-06-06 17:06:00;In-Process;Moisture;%;1.8;1.0;2.5;2.11;50;0;Pass;Released;EMP-0191
+QC-0363;PRO-0444;PRR-01803;2025-06-07 03:11:00;Finished Product Release;Breakage;%;4.0;0.0;8.0;8.71;5;4;Fail;Rejected - Scrapped;EMP-0047
+QC-0364;PRO-0461;PRR-01804;2025-06-07 05:19:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;97.5;10;0;Pass;Released;EMP-0047
+QC-0365;PRO-0454;PRR-01807;2025-06-07 01:57:00;Finished Product Release;Cap Removal Torque;in-lb;17.0;13.0;21.0;16.39;10;0;Pass;Released;EMP-0175
+QC-0366;PRO-0409;PRR-01808;2025-06-07 01:26:00;Finished Product Release;Seal Strength;N/15mm;9.0;6.0;14.0;9.25;20;0;Pass;Released;EMP-0175
+QC-0367;PRO-0454;PRR-01821;2025-06-07 11:19:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.778;32;0;Pass;Released;EMP-0175
+QC-0368;PRO-0465;PRR-01823;2025-06-07 09:22:00;Finished Product Release;TDS;ppm;45.0;30.0;60.0;35.4;10;0;Pass;Released;EMP-0207
+QC-0369;PRO-0463;PRR-01843;2025-06-08 00:44:00;In-Process;Moisture;%;1.8;1.0;2.5;1.97;50;0;Pass;Released;EMP-0127
+QC-0370;PRO-0465;PRR-01845;2025-06-08 00:05:00;In-Process;Ozone Residual;ppm;0.2;0.1;0.4;0.147;32;0;Pass;Released;EMP-0196
+QC-0371;PRO-0476;PRR-01848;2025-06-08 03:49:00;Finished Product Release;Bulk Density;g/L;95.0;80.0;110.0;91.5;20;0;Pass;Released;EMP-0303
+QC-0372;PRO-0479;PRR-01849;2025-06-08 11:07:00;In-Process;Oil Content;%;24.0;21.0;27.0;24.83;10;0;Pass;Released;EMP-0036
+QC-0373;PRO-0462;PRR-01853;2025-06-08 09:45:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;14.11;32;0;Pass;Released;EMP-0095
+QC-0374;PRO-0463;PRR-01855;2025-06-08 08:03:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;89.3;50;0;Pass;Released;EMP-0127
+QC-0375;PRO-0460;PRR-01865;2025-06-08 08:28:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;18.04;20;4;Fail;Rejected - Scrapped;EMP-0318
+QC-0376;PRO-0463;PRR-01870;2025-06-08 14:33:00;In-Process;Moisture;%;1.8;1.0;2.5;1.77;5;0;Pass;Released;EMP-0127
+QC-0377;PRO-0474;PRR-01880;2025-06-08 23:54:00;In-Process;Cap Removal Torque;in-lb;17.0;13.0;21.0;18.01;50;0;Pass;Released;EMP-0143
+QC-0378;PRO-0482;PRR-01881;2025-06-08 23:48:00;Finished Product Release;Brix;Bx;10.8;10.6;11.0;10.817;20;0;Pass;Released;EMP-0175
+QC-0379;PRO-0441;PRR-01882;2025-06-08 22:32:00;In-Process;Fill Volume;ml;355.0;351.4;360.3;354.54;5;0;Pass;Released;EMP-0223
+QC-0380;PRO-0477;PRR-01885;2025-06-09 07:32:00;In-Process;Pack Net Weight;g;40.0;39.6;42.0;40.25;32;0;Pass;Released;EMP-0004
+QC-0381;PRO-0469;PRR-01888;2025-06-09 08:56:00;In-Process;Pack Net Weight;g;25.0;24.8;26.2;24.91;32;0;Pass;Released;EMP-0063
+QC-0382;PRO-0453;PRR-01892;2025-06-09 11:05:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.549;20;0;Pass;Released;EMP-0095
+QC-0383;PRO-0452;PRR-01906;2025-06-09 21:01:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.766;20;0;Pass;Released;EMP-0079
+QC-0384;PRO-0453;PRR-01908;2025-06-09 18:16:00;In-Process;Seal Strength;N/15mm;9.0;6.0;14.0;8.09;32;0;Pass;Released;EMP-0095
+QC-0385;PRO-0473;PRR-01922;2025-06-09 23:18:00;In-Process;Seal Strength;N/15mm;9.0;6.0;14.0;10.35;5;0;Pass;Released;EMP-0116
+QC-0386;PRO-0466;PRR-01924;2025-06-10 03:44:00;In-Process;Ozone Residual;ppm;0.2;0.1;0.4;0.234;5;0;Pass;Released;EMP-0223
+QC-0387;PRO-0484;PRR-01932;2025-06-10 12:44:00;Finished Product Release;Seasoning Coverage;%;14.0;11.0;17.0;17.52;10;7;Fail;Rejected - Scrapped;EMP-0095
+QC-0388;PRO-0445;PRR-01933;2025-06-10 07:30:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.486;32;0;Pass;Released;EMP-0111
+QC-0389;PRO-0445;PRR-01948;2025-06-10 22:54:00;Finished Product Release;Pack Net Weight;g;150.0;148.5;157.5;149.84;5;0;Pass;Released;EMP-0111
+QC-0390;PRO-0478;PRR-01957;2025-06-11 15:46:00;Finished Product Release;Seal Strength;N/15mm;9.0;6.0;14.0;8.4;32;0;Pass;Released;EMP-0031
+QC-0391;PRO-0489;PRR-01973;2025-06-13 05:10:00;In-Process;TDS;ppm;45.0;30.0;60.0;44.0;5;0;Pass;Released;EMP-0207
+QC-0392;PRO-0485;PRR-01974;2025-06-13 02:53:00;In-Process;Pack Net Weight;g;90.0;89.1;94.5;91.19;32;0;Pass;Released;EMP-0255
+QC-0393;PRO-0490;PRR-01976;2025-06-13 11:45:00;In-Process;Cap Removal Torque;in-lb;17.0;13.0;21.0;17.73;32;0;Pass;Released;EMP-0068
+QC-0394;PRO-0490;PRR-01980;2025-06-13 22:37:00;Finished Product Release;CO2 Volumes;vol;3.8;3.6;4.0;4.042;20;7;Fail;On Hold;EMP-0079
+QC-0395;PRO-0495;PRR-01986;2025-07-01 11:56:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;111.3;50;7;Fail;Rework;EMP-0303
+QC-0396;PRO-0497;PRR-01987;2025-07-01 18:22:00;Finished Product Release;Pack Net Weight;g;190.0;188.1;199.5;191.0;50;0;Pass;Released;EMP-0063
+QC-0397;PRO-0497;PRR-01990;2025-07-02 01:23:00;Finished Product Release;Seasoning Coverage;%;14.0;11.0;17.0;13.34;5;0;Pass;Released;EMP-0063
+QC-0398;PRO-0516;PRR-01995;2025-07-02 12:25:00;Finished Product Release;Fill Temperature;C;85.0;82.0;88.0;81.4;32;3;Fail;Rejected - Scrapped;EMP-0068
+QC-0399;PRO-0492;PRR-01997;2025-07-02 12:34:00;Finished Product Release;Brix;Bx;10.8;10.6;11.0;10.776;5;0;Pass;Released;EMP-0143
+QC-0400;PRO-0517;PRR-01999;2025-07-02 10:35:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.723;10;0;Pass;Released;EMP-0191
+QC-0401;PRO-0492;PRR-02006;2025-07-02 19:46:00;Finished Product Release;Fill Volume;ml;2000.0;1980.0;2030.0;2004.3;50;0;Pass;Released;EMP-0143
+QC-0402;PRO-0496;PRR-02010;2025-07-03 03:43:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;13.87;10;0;Pass;Released;EMP-0047
+QC-0403;PRO-0513;PRR-02026;2025-07-03 07:52:00;In-Process;Oil Content;%;34.0;31.0;37.0;34.56;50;0;Pass;Released;EMP-0287
+QC-0404;PRO-0496;PRR-02028;2025-07-03 15:12:00;In-Process;Pack Net Weight;g;55.0;54.5;57.8;54.57;32;0;Pass;Released;EMP-0047
+QC-0405;PRO-0525;PRR-02029;2025-07-03 18:53:00;In-Process;Fill Volume;ml;500.0;495.0;507.5;508.11;32;1;Fail;On Hold;EMP-0079
+QC-0406;PRO-0491;PRR-02032;2025-07-03 18:01:00;In-Process;Moisture;%;1.6;1.0;2.2;1.46;5;0;Pass;Released;EMP-0127
+QC-0407;PRO-0507;PRR-02041;2025-07-04 00:17:00;Finished Product Release;Pack Net Weight;g;400.0;396.0;420.0;399.0;5;0;Pass;Released;EMP-0095
+QC-0408;PRO-0530;PRR-02042;2025-07-03 23:45:00;In-Process;Cap Removal Torque;in-lb;17.0;13.0;21.0;17.51;32;0;Pass;Released;EMP-0175
+QC-0409;PRO-0541;PRR-02050;2025-07-04 08:08:00;In-Process;Pack Net Weight;g;90.0;89.1;94.5;90.43;10;0;Pass;Released;EMP-0116
+QC-0410;PRO-0530;PRR-02052;2025-07-04 09:20:00;Finished Product Release;CO2 Volumes;vol;3.8;3.6;4.0;3.883;10;0;Pass;Released;EMP-0175
+QC-0411;PRO-0502;PRR-02054;2025-07-04 09:55:00;Finished Product Release;Fill Volume;ml;330.0;326.7;334.9;330.75;32;0;Pass;Released;EMP-0207
+QC-0412;PRO-0504;PRR-02057;2025-07-04 12:09:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;97.3;32;0;Pass;Released;EMP-0318
+QC-0413;PRO-0500;PRR-02058;2025-07-04 18:38:00;Finished Product Release;Pack Net Weight;g;50.0;49.5;52.5;49.99;50;0;Pass;Released;EMP-0004
+QC-0414;PRO-0507;PRR-02060;2025-07-04 20:45:00;In-Process;Oil Content;%;24.0;21.0;27.0;23.28;32;0;Pass;Released;EMP-0095
+QC-0415;PRO-0541;PRR-02062;2025-07-04 17:35:00;Finished Product Release;Pack Net Weight;g;90.0;89.1;94.5;89.3;20;0;Pass;Released;EMP-0116
+QC-0416;PRO-0529;PRR-02063;2025-07-04 20:06:00;In-Process;Pack Net Weight;g;30.0;29.7;31.5;30.12;50;0;Pass;Released;EMP-0159
+QC-0417;PRO-0500;PRR-02069;2025-07-05 00:25:00;Finished Product Release;Pack Net Weight;g;50.0;49.5;52.5;49.59;10;0;Pass;Released;EMP-0015
+QC-0418;PRO-0507;PRR-02078;2025-07-05 12:56:00;In-Process;Moisture;%;1.4;0.8;2.0;1.28;50;0;Pass;Released;EMP-0095
+QC-0419;PRO-0533;PRR-02085;2025-07-05 13:23:00;In-Process;Moisture;%;1.6;1.0;2.2;1.48;20;0;Pass;Released;EMP-0255
+QC-0420;PRO-0543;PRR-02093;2025-07-05 20:09:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.784;20;0;Pass;Released;EMP-0175
+QC-0421;PRO-0506;PRR-02101;2025-07-06 08:09:00;Finished Product Release;Fill Temperature;C;85.0;82.0;88.0;84.3;5;0;Pass;Released;EMP-0015
+QC-0422;PRO-0561;PRR-02108;2025-07-06 12:23:00;In-Process;Pack Net Weight;g;25.0;24.8;26.2;25.22;5;0;Pass;Released;EMP-0271
+QC-0423;PRO-0534;PRR-02109;2025-07-06 09:49:00;Finished Product Release;Salt Content;%;1.5;1.1;1.9;1.5;20;0;Pass;Released;EMP-0303
+QC-0424;PRO-0522;PRR-02120;2025-07-06 15:18:00;Finished Product Release;Bulk Density;g/L;95.0;80.0;110.0;97.2;20;0;Pass;Released;EMP-0318
+QC-0425;PRO-0518;PRR-02124;2025-07-07 01:03:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.856;20;0;Pass;Released;EMP-0223
+QC-0426;PRO-0552;PRR-02126;2025-07-07 01:53:00;In-Process;Moisture;%;1.8;1.0;2.5;0.78;20;6;Fail;Rework;EMP-0255
+QC-0427;PRO-0519;PRR-02127;2025-07-07 02:23:00;In-Process;Cap Removal Torque;in-lb;17.0;13.0;21.0;17.46;5;0;Pass;Released;EMP-0244
+QC-0428;PRO-0515;PRR-02131;2025-07-07 12:12:00;In-Process;Bulk Density;g/L;280.0;250.0;310.0;246.9;10;4;Fail;Rejected - Scrapped;EMP-0031
+QC-0429;PRO-0570;PRR-02146;2025-07-07 10:35:00;In-Process;Moisture;%;1.4;0.8;2.0;1.48;20;0;Pass;Released;EMP-0318
+QC-0430;PRO-0560;PRR-02154;2025-07-07 20:09:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.438;32;0;Pass;Released;EMP-0239
+QC-0431;PRO-0555;PRR-02165;2025-07-08 00:14:00;In-Process;Oil Content;%;34.0;31.0;37.0;33.23;20;0;Pass;Released;EMP-0159
+QC-0432;PRO-0532;PRR-02167;2025-07-08 00:53:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;88.1;5;0;Pass;Released;EMP-0239
+QC-0433;PRO-0515;PRR-02172;2025-07-08 10:41:00;In-Process;Moisture;%;2.5;1.5;3.5;2.96;20;0;Pass;Released;EMP-0031
+QC-0434;PRO-0542;PRR-02179;2025-07-08 09:34:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.91;32;0;Pass;Released;EMP-0143
+QC-0435;PRO-0510;PRR-02182;2025-07-08 12:55:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.919;50;0;Pass;Released;EMP-0159
+QC-0436;PRO-0568;PRR-02183;2025-07-08 06:58:00;In-Process;Fill Volume;ml;355.0;351.4;360.3;355.55;32;0;Pass;Released;EMP-0164
+QC-0437;PRO-0575;PRR-02190;2025-07-08 10:12:00;Finished Product Release;Oil Content;%;34.0;31.0;37.0;34.27;10;0;Pass;Released;EMP-0318
+QC-0438;PRO-0540;PRR-02196;2025-07-08 18:00:00;In-Process;Moisture;%;1.8;1.0;2.5;2.09;10;0;Pass;Released;EMP-0111
+QC-0439;PRO-0566;PRR-02198;2025-07-08 19:05:00;In-Process;pH;pH;3.1;2.9;3.3;3.088;32;0;Pass;Released;EMP-0143
+QC-0440;PRO-0531;PRR-02201;2025-07-08 18:52:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.831;10;0;Pass;Released;EMP-0207
+QC-0441;PRO-0537;PRR-02205;2025-07-08 22:46:00;In-Process;Moisture;%;1.6;1.0;2.2;1.43;20;0;Pass;Released;EMP-0047
+QC-0442;PRO-0531;PRR-02211;2025-07-09 04:18:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.738;5;0;Pass;Released;EMP-0196
+QC-0443;PRO-0563;PRR-02215;2025-07-09 10:05:00;In-Process;Pack Net Weight;g;170.0;168.3;178.5;168.5;32;0;Pass;Released;EMP-0015
+QC-0444;PRO-0546;PRR-02217;2025-07-09 06:31:00;In-Process;Pack Net Weight;g;40.0;39.6;42.0;42.09;20;4;Fail;Rejected - Scrapped;EMP-0047
+QC-0445;PRO-0526;PRR-02221;2025-07-09 06:48:00;In-Process;Moisture;%;1.8;1.0;2.5;1.91;10;0;Pass;Released;EMP-0111
+QC-0446;PRO-0542;PRR-02222;2025-07-09 10:14:00;Finished Product Release;Double Seam Thickness;mm;1.1;1.02;1.18;1.089;5;0;Pass;Released;EMP-0143
+QC-0447;PRO-0568;PRR-02224;2025-07-09 11:39:00;Finished Product Release;Brix;Bx;10.8;10.6;11.0;10.781;5;0;Pass;Released;EMP-0175
+QC-0448;PRO-0576;PRR-02226;2025-07-09 11:52:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;13.51;5;0;Pass;Released;EMP-0191
+QC-0449;PRO-0531;PRR-02228;2025-07-09 10:04:00;In-Process;Cap Removal Torque;in-lb;17.0;13.0;21.0;17.49;32;0;Pass;Released;EMP-0196
+QC-0450;PRO-0551;PRR-02230;2025-07-09 13:03:00;In-Process;Oil Content;%;34.0;31.0;37.0;32.8;32;0;Pass;Released;EMP-0239
+QC-0451;PRO-0579;PRR-02232;2025-07-09 09:54:00;In-Process;Pack Net Weight;g;150.0;148.5;157.5;146.54;20;2;Fail;On Hold;EMP-0303
+QC-0452;PRO-0505;PRR-02234;2025-07-09 14:32:00;In-Process;Seasoning Coverage;%;8.0;6.5;9.5;8.32;5;0;Pass;Released;EMP-0004
+QC-0453;PRO-0526;PRR-02241;2025-07-09 18:19:00;In-Process;Moisture;%;1.8;1.0;2.5;0.73;32;1;Fail;Rejected - Scrapped;EMP-0111
+QC-0454;PRO-0551;PRR-02248;2025-07-09 20:24:00;Finished Product Release;Oil Content;%;34.0;31.0;37.0;35.0;10;0;Pass;Released;EMP-0239
+QC-0455;PRO-0575;PRR-02250;2025-07-09 21:19:00;In-Process;Pack Net Weight;g;50.0;49.5;52.5;49.71;50;0;Pass;Released;EMP-0318
+QC-0456;PRO-0564;PRR-02255;2025-07-10 03:13:00;Finished Product Release;Seal Strength;N/15mm;9.0;6.0;14.0;7.58;50;0;Pass;Released;EMP-0068
+QC-0457;PRO-0556;PRR-02258;2025-07-10 00:36:00;In-Process;Fill Volume;ml;2000.0;1980.0;2030.0;1997.3;5;0;Pass;Released;EMP-0175
+QC-0458;PRO-0576;PRR-02260;2025-07-10 02:39:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;96.5;20;0;Pass;Released;EMP-0191
+QC-0459;PRO-0579;PRR-02264;2025-07-09 22:57:00;In-Process;Moisture;%;1.6;1.0;2.2;1.81;20;0;Pass;Released;EMP-0303
+QC-0460;PRO-0505;PRR-02266;2025-07-10 08:30:00;Finished Product Release;Moisture;%;1.4;0.8;2.0;1.28;10;0;Pass;Released;EMP-0015
+QC-0461;PRO-0564;PRR-02271;2025-07-10 11:58:00;Finished Product Release;Moisture;%;1.6;1.0;2.2;1.62;5;0;Pass;Released;EMP-0079
+QC-0462;PRO-0554;PRR-02272;2025-07-10 07:52:00;In-Process;Brix;Bx;6.0;5.8;6.3;6.045;20;0;Pass;Released;EMP-0079
+QC-0463;PRO-0557;PRR-02280;2025-07-10 10:45:00;Finished Product Release;Moisture;%;1.6;1.0;2.2;1.45;5;0;Pass;Released;EMP-0191
+QC-0464;PRO-0535;PRR-02297;2025-07-11 01:48:00;In-Process;Fill Volume;ml;946.0;936.5;960.2;945.9;10;0;Pass;Released;EMP-0015
+QC-0465;PRO-0539;PRR-02301;2025-07-10 22:41:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.538;50;0;Pass;Released;EMP-0111
+QC-0466;PRO-0573;PRR-02302;2025-07-11 02:44:00;In-Process;Fill Volume;ml;1000.0;990.0;1015.0;1001.8;20;0;Pass;Released;EMP-0175
+QC-0467;PRO-0576;PRR-02304;2025-07-11 02:43:00;Finished Product Release;Pack Net Weight;g;190.0;188.1;199.5;188.73;20;0;Pass;Released;EMP-0191
+QC-0468;PRO-0559;PRR-02305;2025-07-11 02:51:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.793;50;0;Pass;Released;EMP-0223
+QC-0469;PRO-0564;PRR-02307;2025-07-11 11:28:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.371;50;0;Pass;Released;EMP-0079
+QC-0470;PRO-0559;PRR-02314;2025-07-11 09:42:00;Finished Product Release;CO2 Volumes;vol;3.8;3.6;4.0;3.788;50;0;Pass;Released;EMP-0223
+QC-0471;PRO-0565;PRR-02319;2025-07-12 03:36:00;In-Process;Pack Net Weight;g;150.0;148.5;157.5;149.58;5;0;Pass;Released;EMP-0111
+QC-0472;PRO-0565;PRR-02324;2025-07-12 16:54:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.608;20;0;Pass;Released;EMP-0111
+QC-0473;PRO-0582;PRR-02325;2025-07-12 15:35:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;13.39;20;0;Pass;Released;EMP-0239
+QC-0474;PRO-0578;PRR-02326;2025-07-12 16:22:00;In-Process;Pack Net Weight;g;90.0;89.1;94.5;89.62;5;0;Pass;Released;EMP-0239
+QC-0475;PRO-0578;PRR-02328;2025-07-13 01:02:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;13.52;50;0;Pass;Released;EMP-0239
+QC-0476;PRO-0577;PRR-02330;2025-07-13 11:31:00;Finished Product Release;Seasoning Coverage;%;14.0;11.0;17.0;13.26;5;0;Pass;Released;EMP-0191
+QC-0477;PRO-0581;PRR-02334;2025-07-14 01:50:00;In-Process;Fill Volume;ml;355.0;351.4;360.3;354.44;5;0;Pass;Released;EMP-0175
+QC-0478;PRO-0580;PRR-02340;2025-07-17 03:37:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.526;32;0;Pass;Released;EMP-0079
+QC-0479;PRO-0580;PRR-02342;2025-07-17 16:42:00;In-Process;Seal Strength;N/15mm;9.0;6.0;14.0;9.7;32;0;Pass;Released;EMP-0079
+QC-0480;PRO-0594;PRR-02351;2025-08-01 17:19:00;Finished Product Release;Seal Strength;N/15mm;9.0;6.0;14.0;8.07;20;0;Pass;Released;EMP-0116
+QC-0481;PRO-0592;PRR-02361;2025-08-02 08:43:00;In-Process;Fill Volume;ml;750.0;742.5;761.2;751.78;32;0;Pass;Released;EMP-0015
+QC-0482;PRO-0591;PRR-02373;2025-08-02 20:46:00;In-Process;Pack Net Weight;g;190.0;188.1;199.5;188.33;5;0;Pass;Released;EMP-0271
+QC-0483;PRO-0608;PRR-02375;2025-08-03 00:45:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.501;50;0;Pass;Released;EMP-0079
+QC-0484;PRO-0593;PRR-02381;2025-08-03 10:48:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;100.0;10;0;Pass;Released;EMP-0095
+QC-0485;PRO-0602;PRR-02392;2025-08-03 18:00:00;In-Process;Seal Strength;N/15mm;9.0;6.0;14.0;8.36;5;0;Pass;Released;EMP-0047
+QC-0486;PRO-0585;PRR-02394;2025-08-03 15:50:00;In-Process;Pack Net Weight;g;40.0;39.6;42.0;40.19;10;0;Pass;Released;EMP-0095
+QC-0487;PRO-0604;PRR-02415;2025-08-04 02:56:00;Finished Product Release;CO2 Volumes;vol;3.8;3.6;4.0;4.035;10;6;Fail;Rejected - Scrapped;EMP-0223
+QC-0488;PRO-0600;PRR-02417;2025-08-04 03:00:00;Finished Product Release;Cap Removal Torque;in-lb;17.0;13.0;21.0;15.24;20;0;Pass;Released;EMP-0255
+QC-0489;PRO-0596;PRR-02425;2025-08-04 12:28:00;In-Process;Brix;Bx;6.0;5.8;6.3;6.067;32;0;Pass;Released;EMP-0143
+QC-0490;PRO-0619;PRR-02426;2025-08-04 08:34:00;In-Process;Fill Volume;ml;1500.0;1485.0;1522.5;1501.9;50;0;Pass;Released;EMP-0159
+QC-0491;PRO-0597;PRR-02428;2025-08-04 10:41:00;In-Process;Cap Removal Torque;in-lb;17.0;13.0;21.0;16.2;50;0;Pass;Released;EMP-0207
+QC-0492;PRO-0588;PRR-02440;2025-08-04 14:58:00;Finished Product Release;Salt Content;%;1.5;1.1;1.9;1.589;10;0;Pass;Released;EMP-0191
+QC-0493;PRO-0614;PRR-02445;2025-08-04 21:19:00;In-Process;Moisture;%;1.6;1.0;2.2;1.69;5;0;Pass;Released;EMP-0318
+QC-0494;PRO-0629;PRR-02447;2025-08-04 23:46:00;In-Process;Pack Net Weight;g;155.0;153.4;162.8;154.73;20;0;Pass;Released;EMP-0111
+QC-0495;PRO-0614;PRR-02454;2025-08-05 01:51:00;Finished Product Release;Salt Content;%;1.5;1.1;1.9;1.511;20;0;Pass;Released;EMP-0308
+QC-0496;PRO-0607;PRR-02456;2025-08-05 12:29:00;Finished Product Release;Moisture;%;1.8;1.0;2.5;1.73;32;0;Pass;Released;EMP-0047
+QC-0497;PRO-0587;PRR-02457;2025-08-05 09:10:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;87.2;50;0;Pass;Released;EMP-0063
+QC-0498;PRO-0620;PRR-02461;2025-08-05 06:31:00;Finished Product Release;Fill Volume;ml;355.0;351.4;360.3;355.01;32;0;Pass;Released;EMP-0175
+QC-0499;PRO-0621;PRR-02463;2025-08-05 12:59:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.844;50;0;Pass;Released;EMP-0191
+QC-0500;PRO-0597;PRR-02464;2025-08-05 11:10:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.798;32;0;Pass;Released;EMP-0207
+QC-0501;PRO-0598;PRR-02465;2025-08-05 08:26:00;In-Process;Moisture;%;1.6;1.0;2.2;1.73;5;0;Pass;Released;EMP-0239
+QC-0502;PRO-0623;PRR-02468;2025-08-05 09:14:00;Finished Product Release;Salt Content;%;1.5;1.1;1.9;1.407;10;0;Pass;Released;EMP-0271
+QC-0503;PRO-0614;PRR-02471;2025-08-05 09:52:00;In-Process;Oil Content;%;34.0;31.0;37.0;33.98;32;0;Pass;Released;EMP-0318
+QC-0504;PRO-0610;PRR-02474;2025-08-05 21:19:00;In-Process;Moisture;%;1.4;0.8;2.0;1.34;50;0;Pass;Released;EMP-0111
+QC-0505;PRO-0613;PRR-02484;2025-08-05 17:54:00;In-Process;Oil Content;%;34.0;31.0;37.0;35.24;5;0;Pass;Released;EMP-0303
+QC-0506;PRO-0595;PRR-02489;2025-08-06 05:14:00;In-Process;Fill Temperature;C;85.0;82.0;88.0;84.9;50;0;Pass;Released;EMP-0143
+QC-0507;PRO-0621;PRR-02491;2025-08-06 01:02:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.76;20;0;Pass;Released;EMP-0191
+QC-0508;PRO-0645;PRR-02494;2025-08-06 07:11:00;In-Process;Moisture;%;1.6;1.0;2.2;2.38;50;6;Fail;Rework;EMP-0031
+QC-0509;PRO-0628;PRR-02498;2025-08-06 08:01:00;In-Process;Moisture;%;1.4;0.8;2.0;1.38;20;0;Pass;Released;EMP-0095
+QC-0510;PRO-0638;PRR-02501;2025-08-06 08:00:00;Finished Product Release;Brix;Bx;10.8;10.6;11.0;10.782;50;0;Pass;Released;EMP-0159
+QC-0511;PRO-0640;PRR-02503;2025-08-06 12:38:00;Finished Product Release;Fill Volume;ml;1500.0;1485.0;1522.5;1508.2;5;0;Pass;Released;EMP-0223
+QC-0512;PRO-0615;PRR-02508;2025-08-06 10:21:00;Finished Product Release;Pack Net Weight;g;30.0;29.7;31.5;30.24;20;0;Pass;Released;EMP-0318
+QC-0513;PRO-0639;PRR-02515;2025-08-06 18:28:00;Finished Product Release;Moisture;%;1.6;1.0;2.2;1.77;10;0;Pass;Released;EMP-0175
+QC-0514;PRO-0630;PRR-02517;2025-08-06 19:31:00;In-Process;Cap Removal Torque;in-lb;17.0;13.0;21.0;22.7;5;5;Fail;Rework;EMP-0271
+QC-0515;PRO-0651;PRR-02518;2025-08-06 18:58:00;Finished Product Release;Fill Volume;ml;1000.0;990.0;1015.0;1001.5;10;0;Pass;Released;EMP-0287
+QC-0516;PRO-0610;PRR-02523;2025-08-06 22:48:00;Finished Product Release;Seasoning Coverage;%;8.0;6.5;9.5;8.98;5;0;Pass;Released;EMP-0100
+QC-0517;PRO-0636;PRR-02534;2025-08-07 13:14:00;Finished Product Release;Oil Content;%;24.0;21.0;27.0;24.25;20;0;Pass;Released;EMP-0127
+QC-0518;PRO-0639;PRR-02536;2025-08-07 11:12:00;In-Process;Seal Strength;N/15mm;9.0;6.0;14.0;8.17;5;0;Pass;Released;EMP-0164
+QC-0519;PRO-0636;PRR-02544;2025-08-07 18:23:00;In-Process;Seasoning Coverage;%;8.0;6.5;9.5;6.1;50;3;Fail;On Hold;EMP-0127
+QC-0520;PRO-0639;PRR-02554;2025-08-08 04:33:00;In-Process;Pack Net Weight;g;50.0;49.5;52.5;50.24;5;0;Pass;Released;EMP-0175
+QC-0521;PRO-0636;PRR-02560;2025-08-08 13:04:00;Finished Product Release;Moisture;%;1.4;0.8;2.0;1.08;10;0;Pass;Released;EMP-0127
+QC-0522;PRO-0616;PRR-02568;2025-08-08 12:10:00;Finished Product Release;Pack Net Weight;g;40.0;39.6;42.0;39.65;32;0;Pass;Released;EMP-0318
+QC-0523;PRO-0649;PRR-02572;2025-08-08 16:10:00;In-Process;Fill Volume;ml;1500.0;1485.0;1522.5;1509.9;5;0;Pass;Released;EMP-0207
+QC-0524;PRO-0616;PRR-02577;2025-08-08 17:18:00;In-Process;Seasoning Coverage;%;8.0;6.5;9.5;6.01;50;5;Fail;On Hold;EMP-0318
+QC-0525;PRO-0644;PRR-02581;2025-08-09 01:32:00;In-Process;Double Seam Thickness;mm;1.1;1.02;1.18;1.102;20;0;Pass;Released;EMP-0276
+QC-0526;PRO-0657;PRR-02587;2025-08-09 09:22:00;In-Process;Bulk Density;g/L;280.0;250.0;310.0;275.1;32;0;Pass;Released;EMP-0020
+QC-0527;PRO-0662;PRR-02606;2025-08-09 19:51:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;14.94;50;0;Pass;Released;EMP-0303
+QC-0528;PRO-0625;PRR-02609;2025-08-10 02:18:00;Finished Product Release;Fill Temperature;C;85.0;82.0;88.0;84.43;32;0;Pass;Released;EMP-0015
+QC-0529;PRO-0660;PRR-02610;2025-08-09 23:13:00;In-Process;Pack Net Weight;g;150.0;148.5;157.5;148.68;10;0;Pass;Released;EMP-0159
+QC-0530;PRO-0644;PRR-02613;2025-08-10 02:37:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.837;50;0;Pass;Released;EMP-0287
+QC-0531;PRO-0660;PRR-02619;2025-08-10 10:00:00;In-Process;Pack Net Weight;g;150.0;148.5;157.5;152.11;5;0;Pass;Released;EMP-0159
+QC-0532;PRO-0644;PRR-02622;2025-08-10 13:19:00;In-Process;Fill Volume;ml;355.0;351.4;360.3;354.66;20;0;Pass;Released;EMP-0287
+QC-0533;PRO-0659;PRR-02628;2025-08-10 20:18:00;Finished Product Release;Brix;Bx;10.8;10.6;11.0;10.821;50;0;Pass;Released;EMP-0271
+QC-0534;PRO-0663;PRR-02635;2025-08-11 12:23:00;In-Process;Ozone Residual;ppm;0.2;0.1;0.4;0.193;20;0;Pass;Released;EMP-0196
+QC-0535;PRO-0637;PRR-02654;2025-08-12 16:52:00;In-Process;Fill Volume;ml;355.0;351.4;360.3;359.05;32;0;Pass;Released;EMP-0143
+QC-0536;PRO-0658;PRR-02663;2025-08-13 07:46:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.826;10;0;Pass;Released;EMP-0143
+QC-0537;PRO-0648;PRR-02673;2025-08-14 13:11:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;89.7;50;0;Pass;Released;EMP-0159
+QC-0538;PRO-0658;PRR-02675;2025-08-15 01:28:00;In-Process;Fill Volume;ml;355.0;351.4;360.3;356.15;32;0;Pass;Released;EMP-0143
+QC-0539;PRO-0668;PRR-02682;2025-09-01 19:46:00;In-Process;Fill Volume;ml;500.0;495.0;507.5;509.84;5;4;Fail;Rework;EMP-0159
+QC-0540;PRO-0671;PRR-02683;2025-09-01 19:33:00;In-Process;Oil Content;%;34.0;31.0;37.0;33.91;5;0;Pass;Released;EMP-0191
+QC-0541;PRO-0665;PRR-02685;2025-09-02 01:40:00;In-Process;Seal Strength;N/15mm;9.0;6.0;14.0;8.83;32;0;Pass;Released;EMP-0159
+QC-0542;PRO-0677;PRR-02696;2025-09-03 13:26:00;Finished Product Release;Fill Temperature;C;85.0;82.0;88.0;84.7;20;0;Pass;Released;EMP-0015
+QC-0543;PRO-0669;PRR-02697;2025-09-03 12:42:00;In-Process;Pack Net Weight;g;150.0;148.5;157.5;146.76;32;1;Fail;On Hold;EMP-0095
+QC-0544;PRO-0673;PRR-02699;2025-09-03 11:36:00;In-Process;Fill Volume;ml;946.0;936.5;960.2;945.6;20;0;Pass;Released;EMP-0143
+QC-0545;PRO-0673;PRR-02713;2025-09-04 04:35:00;Finished Product Release;Fill Temperature;C;85.0;82.0;88.0;85.33;32;0;Pass;Released;EMP-0143
+QC-0546;PRO-0676;PRR-02715;2025-09-03 22:48:00;Finished Product Release;Fill Volume;ml;1000.0;990.0;1015.0;1006.4;10;0;Pass;Released;EMP-0271
+QC-0547;PRO-0708;PRR-02718;2025-09-04 08:04:00;In-Process;Seasoning Coverage;%;8.0;6.5;9.5;7.44;10;0;Pass;Released;EMP-0015
+QC-0548;PRO-0697;PRR-02724;2025-09-04 06:45:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.37;32;0;Pass;Released;EMP-0111
+QC-0549;PRO-0701;PRR-02727;2025-09-04 10:03:00;Finished Product Release;Fill Volume;ml;1000.0;990.0;1015.0;1000.2;20;0;Pass;Released;EMP-0207
+QC-0550;PRO-0702;PRR-02728;2025-09-04 11:20:00;In-Process;TDS;ppm;45.0;30.0;60.0;43.4;32;0;Pass;Released;EMP-0207
+QC-0551;PRO-0704;PRR-02729;2025-09-04 07:10:00;In-Process;Pack Net Weight;g;70.0;69.3;73.5;70.7;50;0;Pass;Released;EMP-0239
+QC-0552;PRO-0694;PRR-02734;2025-09-04 11:11:00;In-Process;Moisture;%;1.4;0.8;2.0;1.48;32;0;Pass;Released;EMP-0318
+QC-0553;PRO-0669;PRR-02737;2025-09-04 19:53:00;Finished Product Release;Seal Strength;N/15mm;9.0;6.0;14.0;15.42;32;1;Fail;Rejected - Scrapped;EMP-0095
+QC-0554;PRO-0697;PRR-02739;2025-09-04 18:30:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.277;10;0;Pass;Released;EMP-0111
+QC-0555;PRO-0714;PRR-02747;2025-09-04 17:44:00;Finished Product Release;CO2 Volumes;vol;3.8;3.6;4.0;3.848;10;0;Pass;Released;EMP-0276
+QC-0556;PRO-0669;PRR-02751;2025-09-04 22:58:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.503;5;0;Pass;Released;EMP-0095
+QC-0557;PRO-0675;PRR-02760;2025-09-05 03:14:00;Finished Product Release;Moisture;%;1.8;1.0;2.5;1.53;20;0;Pass;Released;EMP-0271
+QC-0558;PRO-0680;PRR-02771;2025-09-05 08:07:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.764;20;0;Pass;Released;EMP-0143
+QC-0559;PRO-0681;PRR-02772;2025-09-05 11:00:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.879;32;0;Pass;Released;EMP-0132
+QC-0560;PRO-0690;PRR-02773;2025-09-05 10:13:00;Finished Product Release;Moisture;%;1.8;1.0;2.5;1.96;50;0;Pass;Released;EMP-0159
+QC-0561;PRO-0725;PRR-02780;2025-09-05 08:05:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.85;5;0;Pass;Released;EMP-0223
+QC-0562;PRO-0674;PRR-02782;2025-09-05 09:25:00;In-Process;Pack Net Weight;g;70.0;69.3;73.5;70.36;32;0;Pass;Released;EMP-0271
+QC-0563;PRO-0679;PRR-02786;2025-09-05 17:25:00;Finished Product Release;Flake Thickness;mm;0.8;0.6;1.0;0.846;50;0;Pass;Released;EMP-0063
+QC-0564;PRO-0697;PRR-02790;2025-09-05 20:23:00;Finished Product Release;Seal Strength;N/15mm;9.0;6.0;14.0;10.84;32;0;Pass;Released;EMP-0111
+QC-0565;PRO-0667;PRR-02793;2025-09-05 15:43:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;90.1;20;0;Pass;Released;EMP-0127
+QC-0566;PRO-0690;PRR-02795;2025-09-05 21:11:00;Finished Product Release;Pack Net Weight;g;90.0;89.1;94.5;91.67;10;0;Pass;Released;EMP-0159
+QC-0567;PRO-0699;PRR-02797;2025-09-05 16:50:00;In-Process;Oil Content;%;34.0;31.0;37.0;33.63;50;0;Pass;Released;EMP-0164
+QC-0568;PRO-0702;PRR-02801;2025-09-05 20:05:00;In-Process;Fill Volume;ml;600.0;594.0;609.0;602.63;5;0;Pass;Released;EMP-0207
+QC-0569;PRO-0674;PRR-02804;2025-09-05 14:37:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.42;50;0;Pass;Released;EMP-0271
+QC-0570;PRO-0690;PRR-02813;2025-09-05 23:53:00;In-Process;Moisture;%;1.8;1.0;2.5;2.0;5;0;Pass;Released;EMP-0159
+QC-0571;PRO-0714;PRR-02820;2025-09-06 01:22:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.779;5;0;Pass;Released;EMP-0287
+QC-0572;PRO-0710;PRR-02829;2025-09-06 10:09:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;14.7;32;0;Pass;Released;EMP-0100
+QC-0573;PRO-0723;PRR-02835;2025-09-06 07:12:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.762;10;0;Pass;Released;EMP-0207
+QC-0574;PRO-0693;PRR-02841;2025-09-06 08:30:00;In-Process;Pack Net Weight;g;30.0;29.7;31.5;29.82;5;0;Pass;Released;EMP-0318
+QC-0575;PRO-0685;PRR-02856;2025-09-07 04:34:00;Finished Product Release;Salt Content;%;1.5;1.1;1.9;2.098;5;2;Fail;On Hold;EMP-0031
+QC-0576;PRO-0687;PRR-02858;2025-09-07 00:51:00;Finished Product Release;Brix;Bx;6.0;5.8;6.3;5.707;10;2;Fail;On Hold;EMP-0068
+QC-0577;PRO-0713;PRR-02862;2025-09-07 02:40:00;In-Process;Moisture;%;1.8;1.0;2.5;2.76;32;7;Fail;On Hold;EMP-0271
+QC-0578;PRO-0728;PRR-02865;2025-09-07 09:16:00;Finished Product Release;Moisture;%;1.6;1.0;2.2;1.71;5;0;Pass;Released;EMP-0015
+QC-0579;PRO-0685;PRR-02866;2025-09-07 08:17:00;In-Process;Pack Net Weight;g;150.0;148.5;157.5;150.57;32;0;Pass;Released;EMP-0031
+QC-0580;PRO-0687;PRR-02869;2025-09-07 10:44:00;Finished Product Release;Fill Volume;ml;946.0;936.5;960.2;946.3;32;0;Pass;Released;EMP-0079
+QC-0581;PRO-0707;PRR-02873;2025-09-07 10:57:00;Finished Product Release;Seasoning Coverage;%;14.0;11.0;17.0;18.43;50;3;Fail;On Hold;EMP-0303
+QC-0582;PRO-0679;PRR-02876;2025-09-07 16:55:00;In-Process;Moisture;%;10.0;8.0;12.0;9.59;5;0;Pass;Released;EMP-0063
+QC-0583;PRO-0735;PRR-02890;2025-09-08 07:31:00;Finished Product Release;Pack Net Weight;g;30.0;29.7;31.5;29.74;20;0;Pass;Released;EMP-0063
+QC-0584;PRO-0711;PRR-02898;2025-09-08 06:44:00;Finished Product Release;Fill Volume;ml;1500.0;1485.0;1522.5;1504.4;50;0;Pass;Released;EMP-0207
+QC-0585;PRO-0712;PRR-02899;2025-09-08 06:54:00;Finished Product Release;Fill Volume;ml;500.0;495.0;507.5;497.94;50;0;Pass;Released;EMP-0223
+QC-0586;PRO-0727;PRR-02902;2025-09-08 09:17:00;In-Process;Pack Net Weight;g;190.0;188.1;199.5;188.96;32;0;Pass;Released;EMP-0244
+QC-0587;PRO-0686;PRR-02906;2025-09-08 21:09:00;In-Process;Oil Content;%;34.0;31.0;37.0;37.71;10;7;Fail;Rework;EMP-0079
+QC-0588;PRO-0711;PRR-02911;2025-09-08 17:23:00;In-Process;Ozone Residual;ppm;0.2;0.1;0.4;0.174;20;0;Pass;Released;EMP-0196
+QC-0589;PRO-0741;PRR-02914;2025-09-08 15:08:00;Finished Product Release;Moisture;%;1.8;1.0;2.5;2.2;10;0;Pass;Released;EMP-0239
+QC-0590;PRO-0744;PRR-02916;2025-09-08 19:42:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.759;10;0;Pass;Released;EMP-0287
+QC-0591;PRO-0716;PRR-02917;2025-09-08 20:55:00;In-Process;Moisture;%;1.4;0.8;2.0;1.3;10;0;Pass;Released;EMP-0303
+QC-0592;PRO-0730;PRR-02920;2025-09-09 02:15:00;In-Process;Cap Removal Torque;in-lb;17.0;13.0;21.0;17.76;20;0;Pass;Released;EMP-0175
+QC-0593;PRO-0711;PRR-02922;2025-09-09 02:56:00;In-Process;Ozone Residual;ppm;0.2;0.1;0.4;0.463;50;3;Fail;Rejected - Scrapped;EMP-0207
+QC-0594;PRO-0744;PRR-02927;2025-09-09 04:39:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.812;32;0;Pass;Released;EMP-0287
+QC-0595;PRO-0733;PRR-02930;2025-09-09 10:09:00;In-Process;Bulk Density;g/L;280.0;250.0;310.0;322.8;20;7;Fail;Rejected - Scrapped;EMP-0031
+QC-0596;PRO-0688;PRR-02932;2025-09-09 12:24:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.542;20;0;Pass;Released;EMP-0095
+QC-0597;PRO-0737;PRR-02937;2025-09-09 11:46:00;In-Process;Pack Net Weight;g;55.0;54.5;57.8;55.29;50;0;Pass;Released;EMP-0180
+QC-0598;PRO-0746;PRR-02949;2025-09-09 15:58:00;Finished Product Release;Moisture;%;10.0;8.0;12.0;10.16;5;0;Pass;Released;EMP-0031
+QC-0599;PRO-0705;PRR-02959;2025-09-09 18:09:00;Finished Product Release;Cap Removal Torque;in-lb;17.0;13.0;21.0;22.55;50;5;Fail;On Hold;EMP-0239
+QC-0600;PRO-0729;PRR-02981;2025-09-10 08:30:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;13.06;32;0;Pass;Released;EMP-0095
+QC-0601;PRO-0720;PRR-02982;2025-09-10 06:31:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;13.53;10;0;Pass;Released;EMP-0100
+QC-0602;PRO-0721;PRR-02983;2025-09-10 12:32:00;Finished Product Release;Pack Net Weight;g;70.0;69.3;73.5;69.38;5;0;Pass;Released;EMP-0127
+QC-0603;PRO-0712;PRR-02990;2025-09-10 07:02:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.822;20;0;Pass;Released;EMP-0212
+QC-0604;PRO-0696;PRR-02999;2025-09-10 16:45:00;In-Process;Seal Strength;N/15mm;9.0;6.0;14.0;15.36;50;3;Fail;Rework;EMP-0079
+QC-0605;PRO-0739;PRR-03004;2025-09-10 16:10:00;In-Process;TDS;ppm;45.0;30.0;60.0;41.8;5;0;Pass;Released;EMP-0207
+QC-0606;PRO-0731;PRR-03010;2025-09-11 03:49:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.774;32;0;Pass;Released;EMP-0175
+QC-0607;PRO-0745;PRR-03022;2025-09-11 13:07:00;Finished Product Release;Pack Net Weight;g;150.0;148.5;157.5;148.73;10;0;Pass;Released;EMP-0287
+QC-0608;PRO-0726;PRR-03023;2025-09-11 18:30:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.61;10;0;Pass;Released;EMP-0255
+QC-0609;PRO-0751;PRR-03031;2025-09-14 07:45:00;In-Process;Cap Removal Torque;in-lb;17.0;13.0;21.0;17.53;10;0;Pass;Released;EMP-0223
+QC-0610;PRO-0751;PRR-03036;2025-09-15 09:01:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.893;10;0;Pass;Released;EMP-0223
+QC-0611;PRO-0757;PRR-03040;2025-10-01 12:20:00;In-Process;Seal Strength;N/15mm;9.0;6.0;14.0;9.58;50;0;Pass;Released;EMP-0127
+QC-0612;PRO-0754;PRR-03044;2025-10-01 12:49:00;Finished Product Release;Oil Content;%;24.0;21.0;27.0;23.47;50;0;Pass;Released;EMP-0303
+QC-0613;PRO-0756;PRR-03047;2025-10-01 16:50:00;Finished Product Release;Seasoning Coverage;%;8.0;6.5;9.5;6.09;32;1;Fail;Rework;EMP-0095
+QC-0614;PRO-0759;PRR-03059;2025-10-02 02:10:00;Finished Product Release;Brix;Bx;10.8;10.6;11.0;10.83;50;0;Pass;Released;EMP-0260
+QC-0615;PRO-0780;PRR-03063;2025-10-02 13:22:00;In-Process;Moisture;%;1.6;1.0;2.2;2.27;32;7;Fail;Rework;EMP-0047
+QC-0616;PRO-0757;PRR-03066;2025-10-02 08:51:00;In-Process;Pack Net Weight;g;150.0;148.5;157.5;150.96;20;0;Pass;Released;EMP-0116
+QC-0617;PRO-0774;PRR-03070;2025-10-02 10:20:00;In-Process;Moisture;%;1.6;1.0;2.2;1.86;10;0;Pass;Released;EMP-0180
+QC-0618;PRO-0783;PRR-03072;2025-10-02 11:45:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.866;20;0;Pass;Released;EMP-0239
+QC-0619;PRO-0761;PRR-03088;2025-10-02 15:26:00;Finished Product Release;Moisture;%;1.8;1.0;2.5;1.73;20;0;Pass;Released;EMP-0318
+QC-0620;PRO-0780;PRR-03089;2025-10-03 00:46:00;Finished Product Release;Pack Net Weight;g;150.0;148.5;157.5;150.95;50;0;Pass;Released;EMP-0047
+QC-0621;PRO-0783;PRR-03097;2025-10-03 00:58:00;In-Process;Fill Volume;ml;1500.0;1485.0;1522.5;1501.6;20;0;Pass;Released;EMP-0239
+QC-0622;PRO-0766;PRR-03107;2025-10-03 09:10:00;In-Process;Oil Content;%;34.0;31.0;37.0;32.12;5;0;Pass;Released;EMP-0175
+QC-0623;PRO-0776;PRR-03114;2025-10-03 09:33:00;In-Process;Pack Net Weight;g;55.0;54.5;57.8;54.77;20;0;Pass;Released;EMP-0318
+QC-0624;PRO-0781;PRR-03116;2025-10-03 14:41:00;Finished Product Release;Moisture;%;1.6;1.0;2.2;2.48;20;4;Fail;Rework;EMP-0063
+QC-0625;PRO-0756;PRR-03119;2025-10-03 16:03:00;In-Process;Moisture;%;1.4;0.8;2.0;1.74;32;0;Pass;Released;EMP-0095
+QC-0626;PRO-0765;PRR-03122;2025-10-03 18:37:00;Finished Product Release;CO2 Volumes;vol;3.8;3.6;4.0;3.753;20;0;Pass;Released;EMP-0159
+QC-0627;PRO-0771;PRR-03132;2025-10-04 01:46:00;In-Process;Moisture;%;1.8;1.0;2.5;1.71;32;0;Pass;Released;EMP-0063
+QC-0628;PRO-0774;PRR-03135;2025-10-03 23:11:00;In-Process;Oil Content;%;34.0;31.0;37.0;34.47;10;0;Pass;Released;EMP-0191
+QC-0629;PRO-0790;PRR-03145;2025-10-04 09:33:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;78.4;20;4;Fail;On Hold;EMP-0116
+QC-0630;PRO-0793;PRR-03149;2025-10-04 12:59:00;Finished Product Release;Brix;Bx;10.8;10.6;11.0;11.051;5;1;Fail;Rework;EMP-0207
+QC-0631;PRO-0770;PRR-03153;2025-10-04 12:25:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.835;20;0;Pass;Released;EMP-0255
+QC-0632;PRO-0805;PRR-03161;2025-10-04 18:22:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.875;32;0;Pass;Released;EMP-0223
+QC-0633;PRO-0770;PRR-03163;2025-10-04 17:19:00;Finished Product Release;Fill Volume;ml;500.0;495.0;507.5;500.14;32;0;Pass;Released;EMP-0255
+QC-0634;PRO-0769;PRR-03169;2025-10-05 00:11:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;14.15;20;0;Pass;Released;EMP-0228
+QC-0635;PRO-0785;PRR-03172;2025-10-05 10:26:00;In-Process;Seasoning Coverage;%;8.0;6.5;9.5;7.43;10;0;Pass;Released;EMP-0047
+QC-0636;PRO-0782;PRR-03174;2025-10-05 13:27:00;In-Process;Fill Volume;ml;750.0;742.5;761.2;749.11;32;0;Pass;Released;EMP-0079
+QC-0637;PRO-0791;PRR-03175;2025-10-05 11:53:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;78.8;50;3;Fail;On Hold;EMP-0159
+QC-0638;PRO-0777;PRR-03184;2025-10-05 06:52:00;Finished Product Release;Seasoning Coverage;%;14.0;11.0;17.0;13.46;50;0;Pass;Released;EMP-0318
+QC-0639;PRO-0818;PRR-03185;2025-10-05 08:50:00;In-Process;Breakage;%;4.0;0.0;8.0;4.07;20;0;Pass;Released;EMP-0318
+QC-0640;PRO-0785;PRR-03186;2025-10-05 15:24:00;Finished Product Release;Seasoning Coverage;%;8.0;6.5;9.5;8.38;32;0;Pass;Released;EMP-0047
+QC-0641;PRO-0807;PRR-03197;2025-10-05 16:10:00;In-Process;Moisture;%;1.6;1.0;2.2;0.85;20;2;Fail;Rework;EMP-0318
+QC-0642;PRO-0808;PRR-03201;2025-10-06 01:44:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;97.9;10;0;Pass;Released;EMP-0047
+QC-0643;PRO-0791;PRR-03203;2025-10-06 01:18:00;Finished Product Release;Pack Net Weight;g;190.0;188.1;199.5;188.33;32;0;Pass;Released;EMP-0159
+QC-0644;PRO-0807;PRR-03210;2025-10-05 23:08:00;Finished Product Release;Pack Net Weight;g;50.0;49.5;52.5;49.76;32;0;Pass;Released;EMP-0318
+QC-0645;PRO-0777;PRR-03211;2025-10-06 03:58:00;Finished Product Release;Moisture;%;1.8;1.0;2.5;1.87;20;0;Pass;Released;EMP-0308
+QC-0646;PRO-0797;PRR-03213;2025-10-06 08:17:00;In-Process;Pack Net Weight;g;850.0;841.5;892.5;859.7;20;0;Pass;Released;EMP-0031
+QC-0647;PRO-0782;PRR-03217;2025-10-06 13:28:00;In-Process;pH;pH;3.1;2.9;3.3;3.101;50;0;Pass;Released;EMP-0079
+QC-0648;PRO-0803;PRR-03220;2025-10-06 10:47:00;In-Process;Cap Removal Torque;in-lb;17.0;13.0;21.0;17.32;20;0;Pass;Released;EMP-0175
+QC-0649;PRO-0804;PRR-03221;2025-10-06 09:29:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.862;20;0;Pass;Released;EMP-0223
+QC-0650;PRO-0794;PRR-03222;2025-10-06 09:50:00;Finished Product Release;Salt Content;%;1.5;1.1;1.9;1.525;20;0;Pass;Released;EMP-0239
+QC-0651;PRO-0808;PRR-03230;2025-10-06 17:04:00;Finished Product Release;Bulk Density;g/L;95.0;80.0;110.0;96.0;10;0;Pass;Released;EMP-0036
+QC-0652;PRO-0801;PRR-03231;2025-10-06 19:29:00;Finished Product Release;Seasoning Coverage;%;14.0;11.0;17.0;17.24;10;5;Fail;Rejected - Scrapped;EMP-0063
+QC-0653;PRO-0806;PRR-03236;2025-10-06 16:03:00;Finished Product Release;Moisture;%;1.6;1.0;2.2;1.59;20;0;Pass;Released;EMP-0255
+QC-0654;PRO-0801;PRR-03241;2025-10-06 22:32:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;99.7;10;0;Pass;Released;EMP-0063
+QC-0655;PRO-0817;PRR-03246;2025-10-06 23:42:00;Finished Product Release;Bulk Density;g/L;95.0;80.0;110.0;98.2;32;0;Pass;Released;EMP-0303
+QC-0656;PRO-0798;PRR-03249;2025-10-07 08:38:00;In-Process;Moisture;%;2.5;1.5;3.5;2.86;50;0;Pass;Released;EMP-0031
+QC-0657;PRO-0822;PRR-03252;2025-10-07 06:32:00;In-Process;Breakage;%;4.0;0.0;8.0;4.21;10;0;Pass;Released;EMP-0100
+QC-0658;PRO-0813;PRR-03256;2025-10-07 09:03:00;Finished Product Release;Oil Content;%;34.0;31.0;37.0;35.08;50;0;Pass;Released;EMP-0159
+QC-0659;PRO-0795;PRR-03262;2025-10-07 11:06:00;In-Process;Seal Strength;N/15mm;9.0;6.0;14.0;10.13;5;0;Pass;Released;EMP-0303
+QC-0660;PRO-0797;PRR-03264;2025-10-07 18:35:00;In-Process;Flake Thickness;mm;0.8;0.6;1.0;0.835;5;0;Pass;Released;EMP-0031
+QC-0661;PRO-0819;PRR-03266;2025-10-07 14:56:00;Finished Product Release;Seasoning Coverage;%;14.0;11.0;17.0;14.06;50;0;Pass;Released;EMP-0047
+QC-0662;PRO-0794;PRR-03275;2025-10-07 14:36:00;Finished Product Release;Pack Net Weight;g;50.0;49.5;52.5;50.31;5;0;Pass;Released;EMP-0239
+QC-0663;PRO-0826;PRR-03290;2025-10-08 12:53:00;In-Process;Moisture;%;1.6;1.0;2.2;1.64;32;0;Pass;Released;EMP-0015
+QC-0664;PRO-0797;PRR-03291;2025-10-08 09:17:00;In-Process;Pack Net Weight;g;850.0;841.5;892.5;856.1;32;0;Pass;Released;EMP-0031
+QC-0665;PRO-0819;PRR-03292;2025-10-08 08:02:00;In-Process;Pack Net Weight;g;90.0;89.1;94.5;91.24;32;0;Pass;Released;EMP-0036
+QC-0666;PRO-0801;PRR-03312;2025-10-08 18:12:00;Finished Product Release;Moisture;%;1.8;1.0;2.5;1.75;50;0;Pass;Released;EMP-0063
+QC-0667;PRO-0788;PRR-03314;2025-10-08 15:47:00;Finished Product Release;Pack Net Weight;g;190.0;188.1;199.5;189.19;10;0;Pass;Released;EMP-0095
+QC-0668;PRO-0824;PRR-03321;2025-10-08 16:21:00;Finished Product Release;CO2 Volumes;vol;3.8;3.6;4.0;3.851;20;0;Pass;Released;EMP-0255
+QC-0669;PRO-0832;PRR-03323;2025-10-08 16:06:00;Finished Product Release;Seal Strength;N/15mm;9.0;6.0;14.0;7.23;20;0;Pass;Released;EMP-0287
+QC-0670;PRO-0788;PRR-03342;2025-10-09 11:14:00;In-Process;Pack Net Weight;g;190.0;188.1;199.5;188.53;50;0;Pass;Released;EMP-0095
+QC-0671;PRO-0812;PRR-03345;2025-10-09 09:18:00;Finished Product Release;Oil Content;%;34.0;31.0;37.0;32.76;32;0;Pass;Released;EMP-0148
+QC-0672;PRO-0836;PRR-03346;2025-10-09 12:07:00;In-Process;Double Seam Thickness;mm;1.1;1.02;1.18;1.136;20;0;Pass;Released;EMP-0175
+QC-0673;PRO-0809;PRR-03354;2025-10-09 17:46:00;Finished Product Release;Moisture;%;10.0;8.0;12.0;10.42;20;0;Pass;Released;EMP-0063
+QC-0674;PRO-0787;PRR-03355;2025-10-09 16:28:00;Finished Product Release;Brix;Bx;6.0;5.8;6.3;5.878;5;0;Pass;Released;EMP-0079
+QC-0675;PRO-0836;PRR-03360;2025-10-09 17:34:00;Finished Product Release;Brix;Bx;0.3;0.1;0.6;0.359;50;0;Pass;Released;EMP-0175
+QC-0676;PRO-0833;PRR-03363;2025-10-09 20:26:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;14.76;50;0;Pass;Released;EMP-0303
+QC-0677;PRO-0809;PRR-03369;2025-10-10 12:28:00;In-Process;Moisture;%;10.0;8.0;12.0;9.59;5;0;Pass;Released;EMP-0052
+QC-0678;PRO-0820;PRR-03382;2025-10-11 08:37:00;Finished Product Release;Seal Strength;N/15mm;9.0;6.0;14.0;8.42;20;0;Pass;Released;EMP-0079
+QC-0679;PRO-0792;PRR-03385;2025-10-11 08:47:00;In-Process;Bulk Density;g/L;95.0;80.0;110.0;95.0;50;0;Pass;Released;EMP-0191
+QC-0680;PRO-0835;PRR-03391;2025-10-11 17:27:00;Finished Product Release;Brix;Bx;6.0;5.8;6.3;5.821;5;0;Pass;Released;EMP-0143
+QC-0681;PRO-0796;PRR-03395;2025-10-11 20:35:00;Finished Product Release;Seasoning Coverage;%;8.0;6.5;9.5;8.25;10;0;Pass;Released;EMP-0303
+QC-0682;PRO-0835;PRR-03397;2025-10-11 22:57:00;In-Process;Brix;Bx;6.0;5.8;6.3;5.901;5;0;Pass;Released;EMP-0143
+QC-0683;PRO-0815;PRR-03398;2025-10-12 03:19:00;Finished Product Release;Fill Volume;ml;355.0;351.4;360.3;356.12;5;0;Pass;Released;EMP-0207
+QC-0684;PRO-0799;PRR-03401;2025-10-12 07:56:00;Finished Product Release;Pack Net Weight;g;350.0;346.5;367.5;346.9;10;0;Pass;Released;EMP-0020
+QC-0685;PRO-0799;PRR-03406;2025-10-12 18:23:00;Finished Product Release;Bulk Density;g/L;280.0;250.0;310.0;324.0;32;3;Fail;Rejected - Scrapped;EMP-0020
+QC-0686;PRO-0796;PRR-03408;2025-10-12 14:59:00;In-Process;Oil Content;%;24.0;21.0;27.0;22.88;10;0;Pass;Released;EMP-0303
+QC-0687;PRO-0799;PRR-03410;2025-10-13 07:12:00;In-Process;Moisture;%;2.5;1.5;3.5;2.11;10;0;Pass;Released;EMP-0020
+QC-0688;PRO-0839;PRR-03416;2025-11-01 07:05:00;Finished Product Release;Double Seam Thickness;mm;1.1;1.02;1.18;1.194;5;5;Fail;Rework;EMP-0223
+QC-0689;PRO-0860;PRR-03419;2025-11-01 10:22:00;Finished Product Release;Moisture;%;1.8;1.0;2.5;1.75;20;0;Pass;Released;EMP-0255
+QC-0690;PRO-0851;PRR-03420;2025-11-01 12:06:00;In-Process;Oil Content;%;34.0;31.0;37.0;33.65;50;0;Pass;Released;EMP-0271
+QC-0691;PRO-0848;PRR-03421;2025-11-01 16:47:00;In-Process;Brix;Bx;6.0;5.8;6.3;5.933;20;0;Pass;Released;EMP-0079
+QC-0692;PRO-0851;PRR-03427;2025-11-01 21:10:00;Finished Product Release;Moisture;%;1.6;1.0;2.2;2.47;32;7;Fail;Rework;EMP-0260
+QC-0693;PRO-0859;PRR-03436;2025-11-02 09:22:00;Finished Product Release;Fill Volume;ml;1500.0;1485.0;1522.5;1506.6;10;0;Pass;Released;EMP-0175
+QC-0694;PRO-0843;PRR-03443;2025-11-02 21:16:00;Finished Product Release;Bulk Density;g/L;95.0;80.0;110.0;87.0;5;0;Pass;Released;EMP-0127
+QC-0695;PRO-0844;PRR-03451;2025-11-03 02:04:00;Finished Product Release;Fill Volume;ml;1500.0;1485.0;1522.5;1500.3;5;0;Pass;Released;EMP-0191
+QC-0696;PRO-0865;PRR-03456;2025-11-03 07:42:00;In-Process;Breakage;%;4.0;0.0;8.0;4.39;5;0;Pass;Released;EMP-0095
+QC-0697;PRO-0844;PRR-03475;2025-11-04 01:52:00;Finished Product Release;Fill Volume;ml;1500.0;1485.0;1522.5;1495.1;50;0;Pass;Released;EMP-0191
+QC-0698;PRO-0850;PRR-03478;2025-11-04 10:07:00;In-Process;Seasoning Coverage;%;8.0;6.5;9.5;8.05;20;0;Pass;Released;EMP-0127
+QC-0699;PRO-0878;PRR-03491;2025-11-04 17:38:00;Finished Product Release;Pack Net Weight;g;225.0;222.8;236.2;222.06;32;8;Fail;Rejected - Scrapped;EMP-0287
+QC-0700;PRO-0850;PRR-03505;2025-11-05 08:27:00;In-Process;Moisture;%;1.4;0.8;2.0;1.49;50;0;Pass;Released;EMP-0127
+QC-0701;PRO-0877;PRR-03507;2025-11-05 10:38:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;15.06;5;0;Pass;Released;EMP-0191
+QC-0702;PRO-0852;PRR-03515;2025-11-05 16:16:00;In-Process;Oil Content;%;34.0;31.0;37.0;33.85;5;0;Pass;Released;EMP-0031
+QC-0703;PRO-0877;PRR-03519;2025-11-05 17:40:00;Finished Product Release;Seasoning Coverage;%;14.0;11.0;17.0;14.0;10;0;Pass;Released;EMP-0191
+QC-0704;PRO-0857;PRR-03530;2025-11-06 02:38:00;In-Process;Brix;Bx;0.3;0.1;0.6;0.278;10;0;Pass;Released;EMP-0287
+QC-0705;PRO-0855;PRR-03542;2025-11-06 10:17:00;In-Process;pH;pH;7.0;6.5;7.5;7.15;50;0;Pass;Released;EMP-0212
+QC-0706;PRO-0887;PRR-03545;2025-11-06 07:03:00;In-Process;Oil Content;%;34.0;31.0;37.0;33.31;32;0;Pass;Released;EMP-0303
+QC-0707;PRO-0869;PRR-03547;2025-11-06 20:15:00;In-Process;Moisture;%;1.6;1.0;2.2;1.6;50;0;Pass;Released;EMP-0015
+QC-0708;PRO-0894;PRR-03550;2025-11-06 16:00:00;Finished Product Release;Seal Strength;N/15mm;9.0;6.0;14.0;9.13;20;0;Pass;Released;EMP-0079
+QC-0709;PRO-0872;PRR-03552;2025-11-06 17:41:00;In-Process;Pack Net Weight;g;90.0;89.1;94.5;89.21;20;0;Pass;Released;EMP-0095
+QC-0710;PRO-0885;PRR-03556;2025-11-06 18:38:00;Finished Product Release;TDS;ppm;45.0;30.0;60.0;51.6;20;0;Pass;Released;EMP-0223
+QC-0711;PRO-0885;PRR-03565;2025-11-07 00:04:00;Finished Product Release;Fill Volume;ml;1500.0;1485.0;1522.5;1504.7;20;0;Pass;Released;EMP-0223
+QC-0712;PRO-0869;PRR-03568;2025-11-07 11:52:00;Finished Product Release;Pack Net Weight;g;25.0;24.8;26.2;24.98;50;0;Pass;Released;EMP-0015
+QC-0713;PRO-0896;PRR-03573;2025-11-07 11:44:00;Finished Product Release;Moisture;%;1.4;0.8;2.0;1.26;50;0;Pass;Released;EMP-0127
+QC-0714;PRO-0911;PRR-03574;2025-11-07 11:01:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.827;50;0;Pass;Released;EMP-0143
+QC-0715;PRO-0898;PRR-03575;2025-11-07 13:03:00;Finished Product Release;Brix;Bx;10.8;10.6;11.0;10.756;20;0;Pass;Released;EMP-0180
+QC-0716;PRO-0907;PRR-03576;2025-11-07 13:14:00;Finished Product Release;Ozone Residual;ppm;0.2;0.1;0.4;0.209;50;0;Pass;Released;EMP-0223
+QC-0717;PRO-0879;PRR-03595;2025-11-08 10:06:00;Finished Product Release;Fill Volume;ml;946.0;936.5;960.2;946.9;10;0;Pass;Released;EMP-0015
+QC-0718;PRO-0892;PRR-03596;2025-11-08 07:20:00;In-Process;Flake Thickness;mm;0.8;0.6;1.0;0.777;10;0;Pass;Released;EMP-0063
+QC-0719;PRO-0858;PRR-03600;2025-11-08 13:11:00;In-Process;Fill Volume;ml;591.0;585.1;599.9;593.2;50;0;Pass;Released;EMP-0143
+QC-0720;PRO-0874;PRR-03601;2025-11-08 12:36:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.397;50;0;Pass;Released;EMP-0159
+QC-0721;PRO-0886;PRR-03604;2025-11-08 09:29:00;In-Process;Moisture;%;1.6;1.0;2.2;1.62;50;0;Pass;Released;EMP-0255
+QC-0722;PRO-0902;PRR-03606;2025-11-08 11:24:00;Finished Product Release;Brix;Bx;10.8;10.6;11.0;10.825;5;0;Pass;Released;EMP-0271
+QC-0723;PRO-0873;PRR-03611;2025-11-08 20:30:00;Finished Product Release;Bulk Density;g/L;95.0;80.0;110.0;98.3;10;0;Pass;Released;EMP-0127
+QC-0724;PRO-0874;PRR-03613;2025-11-08 21:00:00;Finished Product Release;Salt Content;%;1.5;1.1;1.9;1.964;10;1;Fail;Rejected - Scrapped;EMP-0159
+QC-0725;PRO-0900;PRR-03615;2025-11-08 14:51:00;Finished Product Release;CO2 Volumes;vol;3.8;3.6;4.0;3.807;50;0;Pass;Released;EMP-0223
+QC-0726;PRO-0908;PRR-03617;2025-11-08 18:49:00;Finished Product Release;Bulk Density;g/L;95.0;80.0;110.0;95.5;32;0;Pass;Released;EMP-0271
+QC-0727;PRO-0915;PRR-03629;2025-11-09 11:55:00;In-Process;Pack Net Weight;g;350.0;346.5;367.5;349.5;20;0;Pass;Released;EMP-0031
+QC-0728;PRO-0918;PRR-03647;2025-11-09 17:35:00;In-Process;Seasoning Coverage;%;14.0;11.0;17.0;15.33;5;0;Pass;Released;EMP-0111
+QC-0729;PRO-0916;PRR-03656;2025-11-09 22:41:00;In-Process;Pack Net Weight;g;280.0;277.2;294.0;277.54;32;0;Pass;Released;EMP-0036
+QC-0730;PRO-0918;PRR-03657;2025-11-10 00:54:00;In-Process;Moisture;%;1.8;1.0;2.5;1.73;5;0;Pass;Released;EMP-0111
+QC-0731;PRO-0919;PRR-03660;2025-11-09 23:07:00;In-Process;Fill Volume;ml;1500.0;1485.0;1522.5;1479.7;5;2;Fail;Rejected - Scrapped;EMP-0223
+QC-0732;PRO-0908;PRR-03662;2025-11-09 23:31:00;In-Process;Pack Net Weight;g;55.0;54.5;57.8;55.51;32;0;Pass;Released;EMP-0271
+QC-0733;PRO-0886;PRR-03671;2025-11-10 19:13:00;Finished Product Release;Seal Strength;N/15mm;9.0;6.0;14.0;9.28;20;0;Pass;Released;EMP-0244
+QC-0734;PRO-0909;PRR-03673;2025-11-10 16:18:00;In-Process;Seal Strength;N/15mm;9.0;6.0;14.0;15.45;32;1;Fail;Rework;EMP-0318
+QC-0735;PRO-0909;PRR-03677;2025-11-11 05:30:00;In-Process;Seal Strength;N/15mm;9.0;6.0;14.0;8.11;32;0;Pass;Released;EMP-0308
+QC-0736;PRO-0917;PRR-03679;2025-11-11 08:45:00;In-Process;Moisture;%;1.6;1.0;2.2;1.93;20;0;Pass;Released;EMP-0111
+QC-0737;PRO-0920;PRR-03682;2025-11-11 08:27:00;In-Process;Cap Removal Torque;in-lb;17.0;13.0;21.0;17.01;10;0;Pass;Released;EMP-0271
+QC-0738;PRO-0920;PRR-03686;2025-11-11 21:12:00;In-Process;CO2 Volumes;vol;3.8;3.6;4.0;3.781;10;0;Pass;Released;EMP-0271
+QC-0739;PRO-0909;PRR-03687;2025-11-11 18:21:00;In-Process;Pack Net Weight;g;150.0;148.5;157.5;149.48;5;0;Pass;Released;EMP-0318
+QC-0740;PRO-0909;PRR-03690;2025-11-12 01:41:00;Finished Product Release;Oil Content;%;34.0;31.0;37.0;35.17;5;0;Pass;Released;EMP-0308
+QC-0741;PRO-0895;PRR-03692;2025-11-12 10:31:00;In-Process;Oil Content;%;34.0;31.0;37.0;38.47;20;2;Fail;Rework;EMP-0111
+QC-0742;PRO-0928;PRR-03702;2025-12-01 09:46:00;In-Process;Moisture;%;10.0;8.0;12.0;9.51;50;0;Pass;Released;EMP-0031
+QC-0743;PRO-0937;PRR-03703;2025-12-01 09:43:00;Finished Product Release;Breakage;%;4.0;0.0;8.0;9.5;20;6;Fail;Rework;EMP-0047
+QC-0744;PRO-0928;PRR-03706;2025-12-01 18:57:00;In-Process;Pack Net Weight;g;850.0;841.5;892.5;859.7;5;0;Pass;Released;EMP-0020
+QC-0745;PRO-0923;PRR-03708;2025-12-01 16:19:00;In-Process;Pack Net Weight;g;70.0;69.3;73.5;74.49;50;2;Fail;On Hold;EMP-0079
+QC-0746;PRO-0924;PRR-03712;2025-12-02 12:26:00;In-Process;pH;pH;3.1;2.9;3.3;3.104;32;0;Pass;Released;EMP-0015
+QC-0747;PRO-0928;PRR-03713;2025-12-02 08:33:00;Finished Product Release;Moisture;%;10.0;8.0;12.0;10.27;20;0;Pass;Released;EMP-0031
+QC-0748;PRO-0926;PRR-03716;2025-12-02 12:19:00;Finished Product Release;Ozone Residual;ppm;0.2;0.1;0.4;0.148;20;0;Pass;Released;EMP-0223
+QC-0749;PRO-0926;PRR-03722;2025-12-03 03:58:00;In-Process;Fill Volume;ml;600.0;594.0;609.0;599.61;20;0;Pass;Released;EMP-0223
+QC-0750;PRO-0929;PRR-03724;2025-12-03 08:54:00;In-Process;Moisture;%;1.8;1.0;2.5;1.76;5;0;Pass;Released;EMP-0063
+QC-0751;PRO-0945;PRR-03725;2025-12-03 11:41:00;Finished Product Release;Seal Strength;N/15mm;9.0;6.0;14.0;15.35;32;1;Fail;On Hold;EMP-0095
+QC-0752;PRO-0947;PRR-03746;2025-12-04 07:25:00;Finished Product Release;Pack Net Weight;g;40.0;39.6;42.0;39.65;50;0;Pass;Released;EMP-0111
+QC-0753;PRO-0964;PRR-03753;2025-12-04 09:13:00;Finished Product Release;Oil Content;%;34.0;31.0;37.0;33.72;20;0;Pass;Released;EMP-0255
+QC-0754;PRO-0934;PRR-03762;2025-12-04 14:42:00;Finished Product Release;Seasoning Coverage;%;14.0;11.0;17.0;13.73;5;0;Pass;Released;EMP-0191
+QC-0755;PRO-0954;PRR-03765;2025-12-04 21:03:00;In-Process;Seasoning Coverage;%;8.0;6.5;9.5;7.94;32;0;Pass;Released;EMP-0303
+QC-0756;PRO-0968;PRR-03766;2025-12-05 05:01:00;Finished Product Release;Oil Content;%;34.0;31.0;37.0;35.0;5;0;Pass;Released;EMP-0036
+QC-0757;PRO-0947;PRR-03769;2025-12-05 00:40:00;In-Process;Breakage;%;4.0;0.0;8.0;4.79;20;0;Pass;Released;EMP-0111
+QC-0758;PRO-0959;PRR-03782;2025-12-05 07:57:00;In-Process;Pack Net Weight;g;28.0;27.7;29.4;28.45;5;0;Pass;Released;EMP-0100
+QC-0759;PRO-0925;PRR-03789;2025-12-05 11:47:00;In-Process;Cap Removal Torque;in-lb;17.0;13.0;21.0;18.16;50;0;Pass;Released;EMP-0223
+QC-0760;PRO-0952;PRR-03792;2025-12-05 08:11:00;Finished Product Release;Cap Removal Torque;in-lb;17.0;13.0;21.0;19.21;20;0;Pass;Released;EMP-0255
+QC-0761;PRO-0954;PRR-03793;2025-12-05 08:27:00;Finished Product Release;Seasoning Coverage;%;8.0;6.5;9.5;8.79;10;0;Pass;Released;EMP-0292
+QC-0762;PRO-0946;PRR-03799;2025-12-05 14:37:00;In-Process;Moisture;%;1.6;1.0;2.2;1.45;20;0;Pass;Released;EMP-0111
+QC-0763;PRO-0934;PRR-03806;2025-12-05 20:33:00;In-Process;Moisture;%;1.8;1.0;2.5;1.85;20;0;Pass;Released;EMP-0191
+QC-0764;PRO-0943;PRR-03807;2025-12-05 16:45:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.816;32;0;Pass;Released;EMP-0207
+QC-0765;PRO-0944;PRR-03809;2025-12-05 17:21:00;In-Process;Fill Volume;ml;355.0;351.4;360.3;355.28;20;0;Pass;Released;EMP-0223
+QC-0766;PRO-0938;PRR-03814;2025-12-05 22:37:00;In-Process;Breakage;%;4.0;0.0;8.0;2.57;32;0;Pass;Released;EMP-0084
+QC-0767;PRO-0939;PRR-03816;2025-12-06 05:23:00;In-Process;Moisture;%;1.6;1.0;2.2;1.49;5;0;Pass;Released;EMP-0127
+QC-0768;PRO-0934;PRR-03830;2025-12-06 12:50:00;In-Process;Pack Net Weight;g;90.0;89.1;94.5;89.51;10;0;Pass;Released;EMP-0191
+QC-0769;PRO-0965;PRR-03835;2025-12-06 11:27:00;In-Process;Pack Net Weight;g;30.0;29.7;31.5;31.79;20;2;Fail;On Hold;EMP-0255
+QC-0770;PRO-0975;PRR-03837;2025-12-06 07:33:00;In-Process;Fill Volume;ml;1500.0;1485.0;1522.5;1496.8;10;0;Pass;Released;EMP-0271
+QC-0771;PRO-0953;PRR-03838;2025-12-06 12:07:00;In-Process;Moisture;%;1.6;1.0;2.2;1.65;20;0;Pass;Released;EMP-0287
+QC-0772;PRO-0958;PRR-03843;2025-12-06 17:22:00;Finished Product Release;Moisture;%;10.0;8.0;12.0;10.38;5;0;Pass;Released;EMP-0063
+QC-0773;PRO-0934;PRR-03845;2025-12-06 19:43:00;In-Process;Pack Net Weight;g;90.0;89.1;94.5;89.37;32;0;Pass;Released;EMP-0191
+QC-0774;PRO-0984;PRR-03851;2025-12-06 15:47:00;In-Process;Pack Net Weight;g;40.0;39.6;42.0;39.96;20;0;Pass;Released;EMP-0303
+QC-0775;PRO-0935;PRR-03853;2025-12-06 20:15:00;Finished Product Release;Moisture;%;1.8;1.0;2.5;1.57;32;0;Pass;Released;EMP-0318
+QC-0776;PRO-0956;PRR-03854;2025-12-06 17:46:00;Finished Product Release;Seasoning Coverage;%;8.0;6.5;9.5;10.2;32;6;Fail;Rejected - Scrapped;EMP-0308
+QC-0777;PRO-0984;PRR-03858;2025-12-07 04:58:00;In-Process;Seasoning Coverage;%;8.0;6.5;9.5;8.14;32;0;Pass;Released;EMP-0303
+QC-0778;PRO-0957;PRR-03882;2025-12-08 02:08:00;In-Process;Pack Net Weight;g;280.0;277.2;294.0;280.26;10;0;Pass;Released;EMP-0015
+QC-0779;PRO-0957;PRR-03891;2025-12-08 12:41:00;Finished Product Release;Seasoning Coverage;%;8.0;6.5;9.5;8.05;10;0;Pass;Released;EMP-0015
+QC-0780;PRO-0992;PRR-03893;2025-12-08 11:47:00;In-Process;Pack Net Weight;g;350.0;346.5;367.5;372.5;50;1;Fail;Rework;EMP-0031
+QC-0781;PRO-0970;PRR-03894;2025-12-08 09:28:00;Finished Product Release;Brix;Bx;6.0;5.8;6.3;6.045;50;0;Pass;Released;EMP-0068
+QC-0782;PRO-0961;PRR-03899;2025-12-08 06:59:00;In-Process;Pack Net Weight;g;30.0;29.7;31.5;29.86;20;0;Pass;Released;EMP-0148
+QC-0783;PRO-0982;PRR-03902;2025-12-08 12:26:00;Finished Product Release;Moisture;%;1.6;1.0;2.2;1.5;32;0;Pass;Released;EMP-0287
+QC-0784;PRO-0988;PRR-03905;2025-12-08 08:37:00;Finished Product Release;Pack Net Weight;g;40.0;39.6;42.0;39.65;20;0;Pass;Released;EMP-0318
+QC-0785;PRO-0966;PRR-03906;2025-12-08 17:22:00;Finished Product Release;Salt Content;%;1.5;1.1;1.9;1.515;20;0;Pass;Released;EMP-0015
+QC-0786;PRO-0994;PRR-03910;2025-12-08 16:03:00;Finished Product Release;Moisture;%;1.8;1.0;2.5;1.95;20;0;Pass;Released;EMP-0095
+QC-0787;PRO-0983;PRR-03916;2025-12-08 20:15:00;Finished Product Release;Moisture;%;1.6;1.0;2.2;1.43;5;0;Pass;Released;EMP-0303
+QC-0788;PRO-0966;PRR-03917;2025-12-09 01:56:00;In-Process;Oil Content;%;34.0;31.0;37.0;33.94;20;0;Pass;Released;EMP-0015
+QC-0789;PRO-0995;PRR-03922;2025-12-08 23:02:00;In-Process;Moisture;%;1.8;1.0;2.5;2.6;5;4;Fail;On Hold;EMP-0255
+QC-0790;PRO-0941;PRR-03934;2025-12-09 12:53:00;Finished Product Release;Fill Volume;ml;355.0;351.4;360.3;353.71;5;0;Pass;Released;EMP-0175
+QC-0791;PRO-0980;PRR-03935;2025-12-09 08:24:00;In-Process;Oil Content;%;34.0;31.0;37.0;34.79;5;0;Pass;Released;EMP-0164
+QC-0792;PRO-0982;PRR-03939;2025-12-09 07:30:00;Finished Product Release;Pack Net Weight;g;25.0;24.8;26.2;25.12;5;0;Pass;Released;EMP-0287
+QC-0793;PRO-0996;PRR-03944;2025-12-09 19:41:00;Finished Product Release;Brix;Bx;10.8;10.6;11.0;10.716;20;0;Pass;Released;EMP-0079
+QC-0794;PRO-0990;PRR-03960;2025-12-10 02:02:00;Finished Product Release;Pack Net Weight;g;280.0;277.2;294.0;281.83;10;0;Pass;Released;EMP-0127
+QC-0795;PRO-0995;PRR-03964;2025-12-10 04:29:00;Finished Product Release;Pack Net Weight;g;30.0;29.7;31.5;29.74;32;0;Pass;Released;EMP-0255
+QC-0796;PRO-0980;PRR-03975;2025-12-10 11:44:00;Finished Product Release;Oil Content;%;34.0;31.0;37.0;33.19;32;0;Pass;Released;EMP-0175
+QC-0797;PRO-0999;PRR-03978;2025-12-10 12:07:00;In-Process;Pack Net Weight;g;30.0;29.7;31.5;30.35;10;0;Pass;Released;EMP-0303
+QC-0798;PRO-0980;PRR-03985;2025-12-10 18:59:00;In-Process;Salt Content;%;1.5;1.1;1.9;1.926;50;5;Fail;Rework;EMP-0175
+QC-0799;PRO-0950;PRR-03986;2025-12-10 16:18:00;In-Process;Brix;Bx;10.8;10.6;11.0;10.788;10;0;Pass;Released;EMP-0207
+QC-0800;PRO-0980;PRR-03993;2025-12-11 02:59:00;In-Process;Oil Content;%;34.0;31.0;37.0;33.36;50;0;Pass;Released;EMP-0175

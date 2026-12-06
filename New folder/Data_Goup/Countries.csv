@@ -1,0 +1,21 @@
+Country_ID;Country_Name;ISO_Code;Continent;PepsiCo_Reporting_Division;Market_Type;Hemisphere;Currency_Code;Currency_Name;Avg_FX_Rate_per_USD_2025;Price_Index_vs_US;Time_Zone;Country_Status
+CNT-001;United States;USA;North America;North America (FLNA / QFNA / PBNA);Developed;Northern;USD;US Dollar;1.0;1.0;America/Chicago;Active
+CNT-002;Canada;CAN;North America;North America (FLNA / QFNA / PBNA);Developed;Northern;CAD;Canadian Dollar;1.39;0.95;America/Toronto;Active
+CNT-003;Mexico;MEX;North America;Latin America (LatAm);Emerging;Northern;MXN;Mexican Peso;19.3;0.6;America/Mexico_City;Active
+CNT-004;Brazil;BRA;South America;Latin America (LatAm);Emerging;Southern;BRL;Brazilian Real;5.6;0.62;America/Sao_Paulo;Active
+CNT-005;Argentina;ARG;South America;Latin America (LatAm);Emerging;Southern;ARS;Argentine Peso;1150.0;0.58;America/Argentina/Buenos_Aires;Active
+CNT-006;Colombia;COL;South America;Latin America (LatAm);Emerging;Northern;COP;Colombian Peso;4150.0;0.52;America/Bogota;Active
+CNT-007;United Kingdom;GBR;Europe;Europe;Developed;Northern;GBP;Pound Sterling;0.76;0.95;Europe/London;Active
+CNT-008;Netherlands;NLD;Europe;Europe;Developed;Northern;EUR;Euro;0.9;0.95;Europe/Amsterdam;Active
+CNT-009;Spain;ESP;Europe;Europe;Developed;Northern;EUR;Euro;0.9;0.85;Europe/Madrid;Active
+CNT-010;Poland;POL;Europe;Europe;Developed;Northern;PLN;Polish Zloty;3.8;0.65;Europe/Warsaw;Active
+CNT-011;Turkey;TUR;Europe / Asia;Europe;Emerging;Northern;TRY;Turkish Lira;39.0;0.48;Europe/Istanbul;Active
+CNT-012;Egypt;EGY;Africa;Africa, Middle East & South Asia (AMESA);Emerging;Northern;EGP;Egyptian Pound;50.2;0.33;Africa/Cairo;Active
+CNT-013;Saudi Arabia;SAU;Asia;Africa, Middle East & South Asia (AMESA);Emerging;Northern;SAR;Saudi Riyal;3.75;0.8;Asia/Riyadh;Active
+CNT-014;United Arab Emirates;ARE;Asia;Africa, Middle East & South Asia (AMESA);Developed;Northern;AED;UAE Dirham;3.6725;0.85;Asia/Dubai;Active
+CNT-015;India;IND;Asia;Africa, Middle East & South Asia (AMESA);Emerging;Northern;INR;Indian Rupee;86.5;0.3;Asia/Kolkata;Active
+CNT-016;Pakistan;PAK;Asia;Africa, Middle East & South Asia (AMESA);Emerging;Northern;PKR;Pakistani Rupee;281.0;0.27;Asia/Karachi;Active
+CNT-017;China;CHN;Asia;Asia Pacific, Australia/NZ & China (APAC);Emerging;Northern;CNY;Chinese Yuan;7.2;0.55;Asia/Shanghai;Active
+CNT-018;Thailand;THA;Asia;Asia Pacific, Australia/NZ & China (APAC);Emerging;Northern;THB;Thai Baht;33.5;0.45;Asia/Bangkok;Active
+CNT-019;Australia;AUS;Oceania;Asia Pacific, Australia/NZ & China (APAC);Developed;Southern;AUD;Australian Dollar;1.56;1.05;Australia/Sydney;Active
+CNT-020;South Africa;ZAF;Africa;Africa, Middle East & South Asia (AMESA);Emerging;Southern;ZAR;South African Rand;18.2;0.5;Africa/Johannesburg;Active

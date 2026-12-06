@@ -1,0 +1,501 @@
+Product_ID;Product_Name;Brand_ID;Product_Category;Sub_Category;Flavor;Package_Type;Net_Content;Content_UoM;Units_per_Case;Case_Gross_Weight_kg;Shelf_Life_Days;Production_Line_Type;Sourcing_Type;Standard_Cost_USD_per_Unit;List_Price_USD_per_Unit;Launch_Date;Product_Status
+PRD-0001;Pepsi Lime 330ml Can;BRD-001;Beverages;Carbonated Soft Drink;Lime;Can;330;ml;24;8.81;365;Can Filling Line;Franchise Bottler;0.2664;0.63;2025-04-17;New Launch
+PRD-0002;Pepsi Lime 250ml Glass Bottle;BRD-001;Beverages;Carbonated Soft Drink;Lime;Glass Bottle;250;ml;24;11.28;240;PET CSD Bottling Line;Franchise Bottler;0.2553;0.54;2024-03-09;Active
+PRD-0003;Pepsi Lime 500ml PET Bottle;BRD-001;Beverages;Carbonated Soft Drink;Lime;PET Bottle;500;ml;24;13.46;240;PET CSD Bottling Line;Franchise Bottler;0.2316;0.49;2025-03-16;New Launch
+PRD-0004;Pepsi Lime 1L PET Bottle;BRD-001;Beverages;Carbonated Soft Drink;Lime;PET Bottle;1000;ml;12;12.96;240;PET CSD Bottling Line;In-house;0.3979;0.79;2011-09-05;Active
+PRD-0005;Pepsi Lime 1.5L PET Bottle;BRD-001;Beverages;Carbonated Soft Drink;Lime;PET Bottle;1500;ml;6;9.69;240;PET CSD Bottling Line;Franchise Bottler;0.5783;1.28;2021-09-06;Active
+PRD-0006;Pepsi Lime 2L PET Bottle;BRD-001;Beverages;Carbonated Soft Drink;Lime;PET Bottle;2000;ml;6;12.93;240;PET CSD Bottling Line;Franchise Bottler;0.7287;1.5;2011-06-05;Active
+PRD-0007;Pepsi Mango 330ml Can;BRD-001;Beverages;Carbonated Soft Drink;Mango;Can;330;ml;24;8.94;365;Can Filling Line;Franchise Bottler;0.2664;0.59;2016-06-10;Active
+PRD-0008;Pepsi Mango 355ml Can;BRD-001;Beverages;Carbonated Soft Drink;Mango;Can;355;ml;24;9.4;365;Can Filling Line;Franchise Bottler;0.2831;0.65;2023-04-07;Active
+PRD-0009;Pepsi Mango 1L PET Bottle;BRD-001;Beverages;Carbonated Soft Drink;Mango;PET Bottle;1000;ml;12;13.08;240;PET CSD Bottling Line;In-house;0.3979;0.95;2011-06-17;Active
+PRD-0010;Pepsi Mango 1.5L PET Bottle;BRD-001;Beverages;Carbonated Soft Drink;Mango;PET Bottle;1500;ml;6;9.73;240;PET CSD Bottling Line;In-house;0.5783;1.5;2012-07-22;Active
+PRD-0011;Pepsi Mango 2L PET Bottle;BRD-001;Beverages;Carbonated Soft Drink;Mango;PET Bottle;2000;ml;6;12.97;240;PET CSD Bottling Line;Franchise Bottler;0.7287;1.62;2020-09-08;Active
+PRD-0012;Pepsi Original 330ml Can;BRD-001;Beverages;Carbonated Soft Drink;Original;Can;330;ml;24;8.9;365;Can Filling Line;In-house;0.2664;0.66;2019-10-28;Active
+PRD-0013;Pepsi Original 355ml Can;BRD-001;Beverages;Carbonated Soft Drink;Original;Can;355;ml;24;9.52;365;Can Filling Line;Franchise Bottler;0.2831;0.61;2023-07-02;Active
+PRD-0014;Pepsi Original 250ml Glass Bottle;BRD-001;Beverages;Carbonated Soft Drink;Original;Glass Bottle;250;ml;24;11.22;240;PET CSD Bottling Line;Franchise Bottler;0.2553;0.6;2022-11-19;Active
+PRD-0015;Pepsi Original 500ml PET Bottle;BRD-001;Beverages;Carbonated Soft Drink;Original;PET Bottle;500;ml;24;13.34;240;PET CSD Bottling Line;In-house;0.2316;0.45;2015-09-24;Active
+PRD-0016;Pepsi Original 1.5L PET Bottle;BRD-001;Beverages;Carbonated Soft Drink;Original;PET Bottle;1500;ml;6;9.91;240;PET CSD Bottling Line;Franchise Bottler;0.5783;1.49;2022-11-02;Active
+PRD-0017;Pepsi Original 2L PET Bottle;BRD-001;Beverages;Carbonated Soft Drink;Original;PET Bottle;2000;ml;6;12.85;240;PET CSD Bottling Line;In-house;0.7287;1.49;2022-07-14;Active
+PRD-0018;Pepsi Wild Cherry 500ml PET Bottle;BRD-001;Beverages;Carbonated Soft Drink;Wild Cherry;PET Bottle;500;ml;24;13.36;240;PET CSD Bottling Line;Franchise Bottler;0.2316;0.53;2020-03-09;Discontinued
+PRD-0019;Pepsi Wild Cherry 1L PET Bottle;BRD-001;Beverages;Carbonated Soft Drink;Wild Cherry;PET Bottle;1000;ml;12;12.99;240;PET CSD Bottling Line;In-house;0.3979;0.99;2015-12-12;Active
+PRD-0020;Pepsi Wild Cherry 1.5L PET Bottle;BRD-001;Beverages;Carbonated Soft Drink;Wild Cherry;PET Bottle;1500;ml;6;9.94;240;PET CSD Bottling Line;Franchise Bottler;0.5783;1.25;2019-11-18;Active
+PRD-0021;Pepsi Wild Cherry 2L PET Bottle;BRD-001;Beverages;Carbonated Soft Drink;Wild Cherry;PET Bottle;2000;ml;6;12.99;240;PET CSD Bottling Line;Franchise Bottler;0.7287;1.53;2020-07-30;Active
+PRD-0022;Pepsi Max Cherry 330ml Can;BRD-002;Beverages;Carbonated Soft Drink;Cherry;Can;330;ml;24;8.86;365;Can Filling Line;In-house;0.2492;0.52;2017-11-29;Active
+PRD-0023;Pepsi Max Cherry 355ml Can;BRD-002;Beverages;Carbonated Soft Drink;Cherry;Can;355;ml;24;9.55;365;Can Filling Line;In-house;0.2569;0.57;2022-04-15;Active
+PRD-0024;Pepsi Max Cherry 500ml PET Bottle;BRD-002;Beverages;Carbonated Soft Drink;Cherry;PET Bottle;500;ml;24;13.38;240;PET CSD Bottling Line;Franchise Bottler;0.2055;0.4;2020-09-08;Active
+PRD-0025;Pepsi Max Cherry 1L PET Bottle;BRD-002;Beverages;Carbonated Soft Drink;Cherry;PET Bottle;1000;ml;12;13.14;240;PET CSD Bottling Line;Franchise Bottler;0.3457;0.83;2015-10-13;Active
+PRD-0026;Pepsi Max Cherry 2L PET Bottle;BRD-002;Beverages;Carbonated Soft Drink;Cherry;PET Bottle;2000;ml;6;12.96;240;PET CSD Bottling Line;Franchise Bottler;0.6242;1.29;2010-02-23;Active
+PRD-0027;Pepsi Max Lime 330ml Can;BRD-002;Beverages;Carbonated Soft Drink;Lime;Can;330;ml;24;8.88;365;Can Filling Line;Franchise Bottler;0.2492;0.5;2014-12-24;Active
+PRD-0028;Pepsi Max Lime 355ml Can;BRD-002;Beverages;Carbonated Soft Drink;Lime;Can;355;ml;24;9.47;365;Can Filling Line;Franchise Bottler;0.2569;0.61;2020-11-10;Active
+PRD-0029;Pepsi Max Lime 500ml PET Bottle;BRD-002;Beverages;Carbonated Soft Drink;Lime;PET Bottle;500;ml;24;13.24;240;PET CSD Bottling Line;Franchise Bottler;0.2055;0.41;2015-11-09;Active
+PRD-0030;Pepsi Max Lime 1.5L PET Bottle;BRD-002;Beverages;Carbonated Soft Drink;Lime;PET Bottle;1500;ml;6;9.72;240;PET CSD Bottling Line;Franchise Bottler;0.5;1.23;2012-07-31;Active
+PRD-0031;Pepsi Max Lime 2L PET Bottle;BRD-002;Beverages;Carbonated Soft Drink;Lime;PET Bottle;2000;ml;6;12.96;240;PET CSD Bottling Line;Franchise Bottler;0.6242;1.23;2016-03-11;Active
+PRD-0032;Pepsi Max Mango 355ml Can;BRD-002;Beverages;Carbonated Soft Drink;Mango;Can;355;ml;24;9.51;365;Can Filling Line;In-house;0.2569;0.61;2024-06-16;Active
+PRD-0033;Pepsi Max Mango 250ml Glass Bottle;BRD-002;Beverages;Carbonated Soft Drink;Mango;Glass Bottle;250;ml;24;11.2;240;PET CSD Bottling Line;Franchise Bottler;0.2422;0.6;2021-07-13;Active
+PRD-0034;Pepsi Max Mango 500ml PET Bottle;BRD-002;Beverages;Carbonated Soft Drink;Mango;PET Bottle;500;ml;24;13.27;240;PET CSD Bottling Line;Franchise Bottler;0.2055;0.48;2015-10-13;Active
+PRD-0035;Pepsi Max Mango 1L PET Bottle;BRD-002;Beverages;Carbonated Soft Drink;Mango;PET Bottle;1000;ml;12;12.97;240;PET CSD Bottling Line;Franchise Bottler;0.3457;0.71;2022-03-10;Active
+PRD-0036;Pepsi Max Mango 1.5L PET Bottle;BRD-002;Beverages;Carbonated Soft Drink;Mango;PET Bottle;1500;ml;6;9.84;240;PET CSD Bottling Line;Franchise Bottler;0.5;1.16;2014-04-03;Active
+PRD-0037;Pepsi Max Mango 2L PET Bottle;BRD-002;Beverages;Carbonated Soft Drink;Mango;PET Bottle;2000;ml;6;12.89;240;PET CSD Bottling Line;Franchise Bottler;0.6242;1.44;2021-12-23;Active
+PRD-0038;Pepsi Max Original 330ml Can;BRD-002;Beverages;Carbonated Soft Drink;Original;Can;330;ml;24;8.9;365;Can Filling Line;In-house;0.2492;0.54;2023-08-09;Active
+PRD-0039;Pepsi Max Original 355ml Can;BRD-002;Beverages;Carbonated Soft Drink;Original;Can;355;ml;24;9.47;365;Can Filling Line;Franchise Bottler;0.2569;0.66;2020-12-19;Active
+PRD-0040;Pepsi Max Original 250ml Glass Bottle;BRD-002;Beverages;Carbonated Soft Drink;Original;Glass Bottle;250;ml;24;11.12;240;PET CSD Bottling Line;Franchise Bottler;0.2422;0.54;2016-10-31;Active
+PRD-0041;Pepsi Max Original 500ml PET Bottle;BRD-002;Beverages;Carbonated Soft Drink;Original;PET Bottle;500;ml;24;13.37;240;PET CSD Bottling Line;Franchise Bottler;0.2055;0.43;2025-04-16;New Launch
+PRD-0042;Pepsi Max Original 1L PET Bottle;BRD-002;Beverages;Carbonated Soft Drink;Original;PET Bottle;1000;ml;12;13.08;240;PET CSD Bottling Line;Franchise Bottler;0.3457;0.75;2023-09-07;Active
+PRD-0043;Pepsi Max Original 1.5L PET Bottle;BRD-002;Beverages;Carbonated Soft Drink;Original;PET Bottle;1500;ml;6;9.8;240;PET CSD Bottling Line;Franchise Bottler;0.5;1.07;2012-02-29;Active
+PRD-0044;Pepsi Max Raspberry 330ml Can;BRD-002;Beverages;Carbonated Soft Drink;Raspberry;Can;330;ml;24;8.83;365;Can Filling Line;Franchise Bottler;0.2492;0.56;2024-06-20;Active
+PRD-0045;Pepsi Max Raspberry 355ml Can;BRD-002;Beverages;Carbonated Soft Drink;Raspberry;Can;355;ml;24;9.38;365;Can Filling Line;Franchise Bottler;0.2569;0.64;2011-03-07;Active
+PRD-0046;Pepsi Max Raspberry 1L PET Bottle;BRD-002;Beverages;Carbonated Soft Drink;Raspberry;PET Bottle;1000;ml;12;13.03;240;PET CSD Bottling Line;In-house;0.3457;0.7;2011-09-20;Active
+PRD-0047;Pepsi Max Raspberry 1.5L PET Bottle;BRD-002;Beverages;Carbonated Soft Drink;Raspberry;PET Bottle;1500;ml;6;9.68;240;PET CSD Bottling Line;Franchise Bottler;0.5;1.25;2020-07-09;Active
+PRD-0048;Pepsi Max Raspberry 2L PET Bottle;BRD-002;Beverages;Carbonated Soft Drink;Raspberry;PET Bottle;2000;ml;6;13.0;240;PET CSD Bottling Line;Franchise Bottler;0.6242;1.2;2022-10-13;Active
+PRD-0049;7UP Cherry 330ml Can;BRD-003;Beverages;Carbonated Soft Drink;Cherry;Can;330;ml;24;8.77;365;Can Filling Line;Franchise Bottler;0.2664;0.58;2025-05-06;New Launch
+PRD-0050;7UP Cherry 355ml Can;BRD-003;Beverages;Carbonated Soft Drink;Cherry;Can;355;ml;24;9.41;365;Can Filling Line;In-house;0.2831;0.64;2017-09-07;Active
+PRD-0051;7UP Cherry 250ml Glass Bottle;BRD-003;Beverages;Carbonated Soft Drink;Cherry;Glass Bottle;250;ml;24;11.07;240;PET CSD Bottling Line;Franchise Bottler;0.2553;0.5;2010-12-12;Active
+PRD-0052;7UP Cherry 2L PET Bottle;BRD-003;Beverages;Carbonated Soft Drink;Cherry;PET Bottle;2000;ml;6;12.83;240;PET CSD Bottling Line;Franchise Bottler;0.7287;1.62;2020-04-14;Active
+PRD-0053;7UP Free (Zero Sugar) 330ml Can;BRD-003;Beverages;Carbonated Soft Drink;Free (Zero Sugar);Can;330;ml;24;8.97;365;Can Filling Line;Franchise Bottler;0.2492;0.63;2024-02-10;Discontinued
+PRD-0054;7UP Free (Zero Sugar) 355ml Can;BRD-003;Beverages;Carbonated Soft Drink;Free (Zero Sugar);Can;355;ml;24;9.36;365;Can Filling Line;Franchise Bottler;0.2569;0.64;2020-09-05;Active
+PRD-0055;7UP Free (Zero Sugar) 500ml PET Bottle;BRD-003;Beverages;Carbonated Soft Drink;Free (Zero Sugar);PET Bottle;500;ml;24;13.24;240;PET CSD Bottling Line;Franchise Bottler;0.2055;0.46;2017-12-21;Active
+PRD-0056;7UP Free (Zero Sugar) 1L PET Bottle;BRD-003;Beverages;Carbonated Soft Drink;Free (Zero Sugar);PET Bottle;1000;ml;12;13.04;240;PET CSD Bottling Line;Franchise Bottler;0.3457;0.79;2014-04-28;Active
+PRD-0057;7UP Free (Zero Sugar) 1.5L PET Bottle;BRD-003;Beverages;Carbonated Soft Drink;Free (Zero Sugar);PET Bottle;1500;ml;6;9.77;240;PET CSD Bottling Line;Franchise Bottler;0.5;1.01;2017-04-10;Active
+PRD-0058;7UP Free (Zero Sugar) 2L PET Bottle;BRD-003;Beverages;Carbonated Soft Drink;Free (Zero Sugar);PET Bottle;2000;ml;6;13.01;240;PET CSD Bottling Line;Franchise Bottler;0.6242;1.31;2018-03-09;Active
+PRD-0059;7UP Lemon Lime 330ml Can;BRD-003;Beverages;Carbonated Soft Drink;Lemon Lime;Can;330;ml;24;8.92;365;Can Filling Line;Franchise Bottler;0.2664;0.59;2015-10-13;Active
+PRD-0060;7UP Lemon Lime 355ml Can;BRD-003;Beverages;Carbonated Soft Drink;Lemon Lime;Can;355;ml;24;9.53;365;Can Filling Line;In-house;0.2831;0.65;2015-10-22;Active
+PRD-0061;7UP Lemon Lime 500ml PET Bottle;BRD-003;Beverages;Carbonated Soft Drink;Lemon Lime;PET Bottle;500;ml;24;13.51;240;PET CSD Bottling Line;Franchise Bottler;0.2316;0.52;2012-10-17;Active
+PRD-0062;7UP Lemon Lime 1L PET Bottle;BRD-003;Beverages;Carbonated Soft Drink;Lemon Lime;PET Bottle;1000;ml;12;13.09;240;PET CSD Bottling Line;Franchise Bottler;0.3979;0.78;2023-05-07;Active
+PRD-0063;7UP Lemon Lime 1.5L PET Bottle;BRD-003;Beverages;Carbonated Soft Drink;Lemon Lime;PET Bottle;1500;ml;6;9.8;240;PET CSD Bottling Line;In-house;0.5783;1.2;2016-10-16;Active
+PRD-0064;7UP Mojito 330ml Can;BRD-003;Beverages;Carbonated Soft Drink;Mojito;Can;330;ml;24;8.92;365;Can Filling Line;Franchise Bottler;0.2664;0.64;2019-04-04;Active
+PRD-0065;7UP Mojito 250ml Glass Bottle;BRD-003;Beverages;Carbonated Soft Drink;Mojito;Glass Bottle;250;ml;24;11.17;240;PET CSD Bottling Line;Franchise Bottler;0.2553;0.62;2025-09-13;New Launch
+PRD-0066;7UP Mojito 500ml PET Bottle;BRD-003;Beverages;Carbonated Soft Drink;Mojito;PET Bottle;500;ml;24;13.4;240;PET CSD Bottling Line;In-house;0.2316;0.51;2010-06-23;Active
+PRD-0067;7UP Mojito 1L PET Bottle;BRD-003;Beverages;Carbonated Soft Drink;Mojito;PET Bottle;1000;ml;12;13.15;240;PET CSD Bottling Line;Franchise Bottler;0.3979;0.91;2012-04-29;Active
+PRD-0068;7UP Mojito 1.5L PET Bottle;BRD-003;Beverages;Carbonated Soft Drink;Mojito;PET Bottle;1500;ml;6;9.82;240;PET CSD Bottling Line;In-house;0.5783;1.5;2013-08-23;Active
+PRD-0069;Mountain Dew Code Red 330ml Can;BRD-004;Beverages;Carbonated Soft Drink;Code Red;Can;330;ml;24;8.88;365;Can Filling Line;Franchise Bottler;0.2664;0.59;2017-02-14;Active
+PRD-0070;Mountain Dew Code Red 355ml Can;BRD-004;Beverages;Carbonated Soft Drink;Code Red;Can;355;ml;24;9.58;365;Can Filling Line;Franchise Bottler;0.2831;0.56;2013-09-02;Active
+PRD-0071;Mountain Dew Code Red 250ml Glass Bottle;BRD-004;Beverages;Carbonated Soft Drink;Code Red;Glass Bottle;250;ml;24;11.03;240;PET CSD Bottling Line;Franchise Bottler;0.2553;0.55;2017-02-15;Discontinued
+PRD-0072;Mountain Dew Code Red 1L PET Bottle;BRD-004;Beverages;Carbonated Soft Drink;Code Red;PET Bottle;1000;ml;12;13.09;240;PET CSD Bottling Line;In-house;0.3979;0.87;2015-09-26;Active
+PRD-0073;Mountain Dew Livewire 330ml Can;BRD-004;Beverages;Carbonated Soft Drink;Livewire;Can;330;ml;24;8.78;365;Can Filling Line;Franchise Bottler;0.2664;0.52;2019-07-07;Discontinued
+PRD-0074;Mountain Dew Livewire 250ml Glass Bottle;BRD-004;Beverages;Carbonated Soft Drink;Livewire;Glass Bottle;250;ml;24;11.0;240;PET CSD Bottling Line;Franchise Bottler;0.2553;0.54;2025-08-01;New Launch
+PRD-0075;Mountain Dew Livewire 500ml PET Bottle;BRD-004;Beverages;Carbonated Soft Drink;Livewire;PET Bottle;500;ml;24;13.39;240;PET CSD Bottling Line;In-house;0.2316;0.57;2022-02-12;Active
+PRD-0076;Mountain Dew Livewire 1L PET Bottle;BRD-004;Beverages;Carbonated Soft Drink;Livewire;PET Bottle;1000;ml;12;13.01;240;PET CSD Bottling Line;In-house;0.3979;0.95;2022-01-14;Active
+PRD-0077;Mountain Dew Livewire 1.5L PET Bottle;BRD-004;Beverages;Carbonated Soft Drink;Livewire;PET Bottle;1500;ml;6;9.81;240;PET CSD Bottling Line;Franchise Bottler;0.5783;1.39;2010-02-28;Active
+PRD-0078;Mountain Dew Livewire 2L PET Bottle;BRD-004;Beverages;Carbonated Soft Drink;Livewire;PET Bottle;2000;ml;6;12.85;240;PET CSD Bottling Line;Franchise Bottler;0.7287;1.81;2012-01-26;Active
+PRD-0079;Mountain Dew Major Melon 355ml Can;BRD-004;Beverages;Carbonated Soft Drink;Major Melon;Can;355;ml;24;9.44;365;Can Filling Line;Franchise Bottler;0.2831;0.73;2011-12-12;Active
+PRD-0080;Mountain Dew Major Melon 250ml Glass Bottle;BRD-004;Beverages;Carbonated Soft Drink;Major Melon;Glass Bottle;250;ml;24;11.05;240;PET CSD Bottling Line;Franchise Bottler;0.2553;0.57;2013-06-21;Active
+PRD-0081;Mountain Dew Major Melon 500ml PET Bottle;BRD-004;Beverages;Carbonated Soft Drink;Major Melon;PET Bottle;500;ml;24;13.21;240;PET CSD Bottling Line;Franchise Bottler;0.2316;0.49;2025-07-11;New Launch
+PRD-0082;Mountain Dew Major Melon 1.5L PET Bottle;BRD-004;Beverages;Carbonated Soft Drink;Major Melon;PET Bottle;1500;ml;6;9.84;240;PET CSD Bottling Line;Franchise Bottler;0.5783;1.41;2023-04-21;Active
+PRD-0083;Mountain Dew Original 330ml Can;BRD-004;Beverages;Carbonated Soft Drink;Original;Can;330;ml;24;8.91;365;Can Filling Line;Franchise Bottler;0.2664;0.64;2012-04-22;Active
+PRD-0084;Mountain Dew Original 355ml Can;BRD-004;Beverages;Carbonated Soft Drink;Original;Can;355;ml;24;9.46;365;Can Filling Line;Franchise Bottler;0.2831;0.56;2016-10-04;Active
+PRD-0085;Mountain Dew Original 500ml PET Bottle;BRD-004;Beverages;Carbonated Soft Drink;Original;PET Bottle;500;ml;24;13.23;240;PET CSD Bottling Line;Franchise Bottler;0.2316;0.51;2010-04-26;Active
+PRD-0086;Mountain Dew Original 1.5L PET Bottle;BRD-004;Beverages;Carbonated Soft Drink;Original;PET Bottle;1500;ml;6;9.79;240;PET CSD Bottling Line;In-house;0.5783;1.37;2022-03-06;Active
+PRD-0087;Mountain Dew Voltage 330ml Can;BRD-004;Beverages;Carbonated Soft Drink;Voltage;Can;330;ml;24;8.74;365;Can Filling Line;Franchise Bottler;0.2664;0.68;2016-08-05;Active
+PRD-0088;Mountain Dew Voltage 355ml Can;BRD-004;Beverages;Carbonated Soft Drink;Voltage;Can;355;ml;24;9.35;365;Can Filling Line;Franchise Bottler;0.2831;0.68;2010-03-04;Active
+PRD-0089;Mountain Dew Voltage 250ml Glass Bottle;BRD-004;Beverages;Carbonated Soft Drink;Voltage;Glass Bottle;250;ml;24;11.24;240;PET CSD Bottling Line;Franchise Bottler;0.2553;0.52;2012-09-16;Active
+PRD-0090;Mountain Dew Voltage 1L PET Bottle;BRD-004;Beverages;Carbonated Soft Drink;Voltage;PET Bottle;1000;ml;12;13.11;240;PET CSD Bottling Line;Franchise Bottler;0.3979;1.01;2025-03-06;New Launch
+PRD-0091;Mountain Dew Zero Sugar 330ml Can;BRD-004;Beverages;Carbonated Soft Drink;Zero Sugar;Can;330;ml;24;8.86;365;Can Filling Line;Franchise Bottler;0.2492;0.53;2024-01-10;Active
+PRD-0092;Mountain Dew Zero Sugar 355ml Can;BRD-004;Beverages;Carbonated Soft Drink;Zero Sugar;Can;355;ml;24;9.4;365;Can Filling Line;Franchise Bottler;0.2569;0.58;2022-06-19;Active
+PRD-0093;Mountain Dew Zero Sugar 250ml Glass Bottle;BRD-004;Beverages;Carbonated Soft Drink;Zero Sugar;Glass Bottle;250;ml;24;11.12;240;PET CSD Bottling Line;Franchise Bottler;0.2422;0.59;2020-02-02;Active
+PRD-0094;Mountain Dew Zero Sugar 500ml PET Bottle;BRD-004;Beverages;Carbonated Soft Drink;Zero Sugar;PET Bottle;500;ml;24;13.49;240;PET CSD Bottling Line;Franchise Bottler;0.2055;0.48;2016-07-20;Discontinued
+PRD-0095;Mountain Dew Zero Sugar 1L PET Bottle;BRD-004;Beverages;Carbonated Soft Drink;Zero Sugar;PET Bottle;1000;ml;12;13.14;240;PET CSD Bottling Line;In-house;0.3457;0.83;2018-06-04;Active
+PRD-0096;Mountain Dew Zero Sugar 1.5L PET Bottle;BRD-004;Beverages;Carbonated Soft Drink;Zero Sugar;PET Bottle;1500;ml;6;9.69;240;PET CSD Bottling Line;Franchise Bottler;0.5;1.11;2018-02-03;Active
+PRD-0097;Mountain Dew Zero Sugar 2L PET Bottle;BRD-004;Beverages;Carbonated Soft Drink;Zero Sugar;PET Bottle;2000;ml;6;12.9;240;PET CSD Bottling Line;Franchise Bottler;0.6242;1.61;2011-02-16;Active
+PRD-0098;Mirinda Apple 330ml Can;BRD-005;Beverages;Carbonated Soft Drink;Apple;Can;330;ml;24;8.97;365;Can Filling Line;In-house;0.2664;0.55;2016-12-28;Active
+PRD-0099;Mirinda Apple 250ml Glass Bottle;BRD-005;Beverages;Carbonated Soft Drink;Apple;Glass Bottle;250;ml;24;11.06;240;PET CSD Bottling Line;Franchise Bottler;0.2553;0.62;2020-10-07;Active
+PRD-0100;Mirinda Apple 1L PET Bottle;BRD-005;Beverages;Carbonated Soft Drink;Apple;PET Bottle;1000;ml;12;13.05;240;PET CSD Bottling Line;In-house;0.3979;0.83;2018-10-17;Active
+PRD-0101;Mirinda Apple 1.5L PET Bottle;BRD-005;Beverages;Carbonated Soft Drink;Apple;PET Bottle;1500;ml;6;9.78;240;PET CSD Bottling Line;Franchise Bottler;0.5783;1.38;2022-12-01;Active
+PRD-0102;Mirinda Citrus 355ml Can;BRD-005;Beverages;Carbonated Soft Drink;Citrus;Can;355;ml;24;9.56;365;Can Filling Line;Franchise Bottler;0.2831;0.57;2021-05-21;Active
+PRD-0103;Mirinda Citrus 250ml Glass Bottle;BRD-005;Beverages;Carbonated Soft Drink;Citrus;Glass Bottle;250;ml;24;11.02;240;PET CSD Bottling Line;Franchise Bottler;0.2553;0.59;2020-11-12;Active
+PRD-0104;Mirinda Citrus 500ml PET Bottle;BRD-005;Beverages;Carbonated Soft Drink;Citrus;PET Bottle;500;ml;24;13.47;240;PET CSD Bottling Line;In-house;0.2316;0.46;2014-06-11;Active
+PRD-0105;Mirinda Citrus 1L PET Bottle;BRD-005;Beverages;Carbonated Soft Drink;Citrus;PET Bottle;1000;ml;12;13.02;240;PET CSD Bottling Line;Franchise Bottler;0.3979;0.98;2016-10-04;Active
+PRD-0106;Mirinda Citrus 1.5L PET Bottle;BRD-005;Beverages;Carbonated Soft Drink;Citrus;PET Bottle;1500;ml;6;9.84;240;PET CSD Bottling Line;In-house;0.5783;1.29;2010-04-19;Active
+PRD-0107;Mirinda Mango 330ml Can;BRD-005;Beverages;Carbonated Soft Drink;Mango;Can;330;ml;24;8.86;365;Can Filling Line;Franchise Bottler;0.2664;0.56;2018-12-13;Active
+PRD-0108;Mirinda Mango 500ml PET Bottle;BRD-005;Beverages;Carbonated Soft Drink;Mango;PET Bottle;500;ml;24;13.48;240;PET CSD Bottling Line;Franchise Bottler;0.2316;0.51;2025-04-22;New Launch
+PRD-0109;Mirinda Mango 1L PET Bottle;BRD-005;Beverages;Carbonated Soft Drink;Mango;PET Bottle;1000;ml;12;12.95;240;PET CSD Bottling Line;Franchise Bottler;0.3979;0.86;2019-04-26;Active
+PRD-0110;Mirinda Mango 1.5L PET Bottle;BRD-005;Beverages;Carbonated Soft Drink;Mango;PET Bottle;1500;ml;6;9.82;240;PET CSD Bottling Line;In-house;0.5783;1.37;2014-01-17;Active
+PRD-0111;Mirinda Mango 2L PET Bottle;BRD-005;Beverages;Carbonated Soft Drink;Mango;PET Bottle;2000;ml;6;12.85;240;PET CSD Bottling Line;Franchise Bottler;0.7287;1.48;2017-02-25;Active
+PRD-0112;Mirinda Orange 355ml Can;BRD-005;Beverages;Carbonated Soft Drink;Orange;Can;355;ml;24;9.46;365;Can Filling Line;Franchise Bottler;0.2831;0.59;2022-02-21;Discontinued
+PRD-0113;Mirinda Orange 250ml Glass Bottle;BRD-005;Beverages;Carbonated Soft Drink;Orange;Glass Bottle;250;ml;24;11.14;240;PET CSD Bottling Line;Franchise Bottler;0.2553;0.61;2025-05-22;New Launch
+PRD-0114;Mirinda Orange 500ml PET Bottle;BRD-005;Beverages;Carbonated Soft Drink;Orange;PET Bottle;500;ml;24;13.31;240;PET CSD Bottling Line;Franchise Bottler;0.2316;0.48;2019-05-03;Active
+PRD-0115;Mirinda Orange 1L PET Bottle;BRD-005;Beverages;Carbonated Soft Drink;Orange;PET Bottle;1000;ml;12;12.95;240;PET CSD Bottling Line;Franchise Bottler;0.3979;0.82;2013-05-07;Active
+PRD-0116;Mirinda Orange 1.5L PET Bottle;BRD-005;Beverages;Carbonated Soft Drink;Orange;PET Bottle;1500;ml;6;9.69;240;PET CSD Bottling Line;In-house;0.5783;1.3;2022-11-03;Active
+PRD-0117;Mirinda Pineapple 330ml Can;BRD-005;Beverages;Carbonated Soft Drink;Pineapple;Can;330;ml;24;8.78;365;Can Filling Line;Franchise Bottler;0.2664;0.57;2022-12-23;Active
+PRD-0118;Mirinda Pineapple 355ml Can;BRD-005;Beverages;Carbonated Soft Drink;Pineapple;Can;355;ml;24;9.63;365;Can Filling Line;In-house;0.2831;0.61;2021-08-10;Active
+PRD-0119;Mirinda Pineapple 250ml Glass Bottle;BRD-005;Beverages;Carbonated Soft Drink;Pineapple;Glass Bottle;250;ml;24;11.0;240;PET CSD Bottling Line;Franchise Bottler;0.2553;0.53;2018-11-18;Active
+PRD-0120;Mirinda Pineapple 500ml PET Bottle;BRD-005;Beverages;Carbonated Soft Drink;Pineapple;PET Bottle;500;ml;24;13.47;240;PET CSD Bottling Line;Franchise Bottler;0.2316;0.44;2019-05-16;Active
+PRD-0121;Mirinda Pineapple 1L PET Bottle;BRD-005;Beverages;Carbonated Soft Drink;Pineapple;PET Bottle;1000;ml;12;13.04;240;PET CSD Bottling Line;In-house;0.3979;1.0;2012-04-09;Active
+PRD-0122;Mirinda Pineapple 2L PET Bottle;BRD-005;Beverages;Carbonated Soft Drink;Pineapple;PET Bottle;2000;ml;6;12.84;240;PET CSD Bottling Line;Franchise Bottler;0.7287;1.57;2025-06-25;New Launch
+PRD-0123;Mirinda Strawberry 355ml Can;BRD-005;Beverages;Carbonated Soft Drink;Strawberry;Can;355;ml;24;9.34;365;Can Filling Line;Franchise Bottler;0.2831;0.54;2019-02-09;Active
+PRD-0124;Mirinda Strawberry 250ml Glass Bottle;BRD-005;Beverages;Carbonated Soft Drink;Strawberry;Glass Bottle;250;ml;24;11.12;240;PET CSD Bottling Line;Franchise Bottler;0.2553;0.55;2019-03-04;Active
+PRD-0125;Mirinda Strawberry 2L PET Bottle;BRD-005;Beverages;Carbonated Soft Drink;Strawberry;PET Bottle;2000;ml;6;12.98;240;PET CSD Bottling Line;In-house;0.7287;1.68;2018-09-14;Active
+PRD-0126;Starry Lemon Lime 330ml Can;BRD-006;Beverages;Carbonated Soft Drink;Lemon Lime;Can;330;ml;24;8.94;365;Can Filling Line;Franchise Bottler;0.2735;0.68;2024-04-17;Active
+PRD-0127;Starry Lemon Lime 355ml Can;BRD-006;Beverages;Carbonated Soft Drink;Lemon Lime;Can;355;ml;24;9.6;365;Can Filling Line;Franchise Bottler;0.2831;0.6;2023-03-10;Active
+PRD-0128;Starry Lemon Lime 250ml Glass Bottle;BRD-006;Beverages;Carbonated Soft Drink;Lemon Lime;Glass Bottle;250;ml;24;11.1;240;PET CSD Bottling Line;Franchise Bottler;0.2606;0.59;2023-06-28;Active
+PRD-0129;Starry Lemon Lime 500ml PET Bottle;BRD-006;Beverages;Carbonated Soft Drink;Lemon Lime;PET Bottle;500;ml;24;13.32;240;PET CSD Bottling Line;Franchise Bottler;0.2423;0.6;2024-10-17;Active
+PRD-0130;Starry Lemon Lime 1L PET Bottle;BRD-006;Beverages;Carbonated Soft Drink;Lemon Lime;PET Bottle;1000;ml;12;12.91;240;PET CSD Bottling Line;Franchise Bottler;0.4193;0.94;2023-06-19;Active
+PRD-0131;Starry Lemon Lime 2L PET Bottle;BRD-006;Beverages;Carbonated Soft Drink;Lemon Lime;PET Bottle;2000;ml;6;12.78;240;PET CSD Bottling Line;Franchise Bottler;0.7715;1.9;2023-03-27;Active
+PRD-0132;Starry Zero Sugar 330ml Can;BRD-006;Beverages;Carbonated Soft Drink;Zero Sugar;Can;330;ml;24;8.73;365;Can Filling Line;Franchise Bottler;0.2492;0.51;2024-06-15;Active
+PRD-0133;Starry Zero Sugar 355ml Can;BRD-006;Beverages;Carbonated Soft Drink;Zero Sugar;Can;355;ml;24;9.49;365;Can Filling Line;Franchise Bottler;0.2569;0.55;2024-08-16;Active
+PRD-0134;Starry Zero Sugar 500ml PET Bottle;BRD-006;Beverages;Carbonated Soft Drink;Zero Sugar;PET Bottle;500;ml;24;13.25;240;PET CSD Bottling Line;Franchise Bottler;0.2055;0.5;2024-05-30;Active
+PRD-0135;Starry Zero Sugar 1L PET Bottle;BRD-006;Beverages;Carbonated Soft Drink;Zero Sugar;PET Bottle;1000;ml;12;13.08;240;PET CSD Bottling Line;Franchise Bottler;0.3457;0.79;2024-04-15;Active
+PRD-0136;Starry Zero Sugar 1.5L PET Bottle;BRD-006;Beverages;Carbonated Soft Drink;Zero Sugar;PET Bottle;1500;ml;6;9.82;240;PET CSD Bottling Line;Franchise Bottler;0.5;1.26;2024-10-02;Active
+PRD-0137;Starry Zero Sugar 2L PET Bottle;BRD-006;Beverages;Carbonated Soft Drink;Zero Sugar;PET Bottle;2000;ml;6;12.79;240;PET CSD Bottling Line;Franchise Bottler;0.6242;1.37;2023-07-02;Active
+PRD-0138;Sting Berry Blast 250ml Can;BRD-007;Beverages;Energy Drink;Berry Blast;Can;250;ml;24;6.9;365;Can Filling Line;In-house;0.254;0.57;2019-09-19;Active
+PRD-0139;Sting Berry Blast 330ml PET Bottle;BRD-007;Beverages;Energy Drink;Berry Blast;PET Bottle;330;ml;24;9.04;365;PET CSD Bottling Line;Franchise Bottler;0.2066;0.45;2017-04-13;Active
+PRD-0140;Sting Gold Rush 250ml Can;BRD-007;Beverages;Energy Drink;Gold Rush;Can;250;ml;24;6.83;365;Can Filling Line;Franchise Bottler;0.254;0.59;2016-10-17;Active
+PRD-0141;Sting Gold Rush 330ml PET Bottle;BRD-007;Beverages;Energy Drink;Gold Rush;PET Bottle;330;ml;24;9.25;365;PET CSD Bottling Line;Franchise Bottler;0.2066;0.49;2025-05-22;New Launch
+PRD-0142;Sting Original 250ml Can;BRD-007;Beverages;Energy Drink;Original;Can;250;ml;24;7.02;365;Can Filling Line;Franchise Bottler;0.254;0.55;2021-10-31;Active
+PRD-0143;Sting Original 330ml PET Bottle;BRD-007;Beverages;Energy Drink;Original;PET Bottle;330;ml;24;9.26;365;PET CSD Bottling Line;Franchise Bottler;0.2066;0.45;2017-01-22;Active
+PRD-0144;Rockstar Energy Original 355ml Can;BRD-008;Beverages;Energy Drink;Original;Can;355;ml;24;9.49;365;Can Filling Line;Franchise Bottler;0.3114;0.74;2020-12-04;Active
+PRD-0145;Rockstar Energy Original 473ml Can;BRD-008;Beverages;Energy Drink;Original;Can;473;ml;12;6.49;365;Can Filling Line;Franchise Bottler;0.3833;0.8;2023-12-18;Active
+PRD-0146;Rockstar Energy Punched 250ml Can;BRD-008;Beverages;Energy Drink;Punched;Can;250;ml;24;6.86;365;Can Filling Line;Franchise Bottler;0.254;0.52;2022-11-17;Active
+PRD-0147;Rockstar Energy Punched 473ml Can;BRD-008;Beverages;Energy Drink;Punched;Can;473;ml;12;6.35;365;Can Filling Line;Franchise Bottler;0.3833;0.92;2023-01-22;Active
+PRD-0148;Rockstar Energy Recovery Lemonade 250ml Can;BRD-008;Beverages;Energy Drink;Recovery Lemonade;Can;250;ml;24;6.85;365;Can Filling Line;Franchise Bottler;0.254;0.56;2021-01-25;Active
+PRD-0149;Rockstar Energy Recovery Lemonade 355ml Can;BRD-008;Beverages;Energy Drink;Recovery Lemonade;Can;355;ml;24;9.41;365;Can Filling Line;Franchise Bottler;0.3114;0.78;2023-12-08;Active
+PRD-0150;Rockstar Energy Zero Sugar 250ml Can;BRD-008;Beverages;Energy Drink;Zero Sugar;Can;250;ml;24;6.96;365;Can Filling Line;Franchise Bottler;0.241;0.55;2023-04-27;Active
+PRD-0151;Rockstar Energy Zero Sugar 355ml Can;BRD-008;Beverages;Energy Drink;Zero Sugar;Can;355;ml;24;9.51;365;Can Filling Line;Franchise Bottler;0.2853;0.64;2023-04-21;Active
+PRD-0152;Rockstar Energy Zero Sugar 473ml Can;BRD-008;Beverages;Energy Drink;Zero Sugar;Can;473;ml;12;6.3;365;Can Filling Line;Franchise Bottler;0.3585;0.79;2022-03-01;Active
+PRD-0153;bubly Grapefruit 355ml Can;BRD-009;Beverages;Sparkling Water;Grapefruit;Can;355;ml;24;9.58;365;Can Filling Line;Franchise Bottler;0.2048;0.45;2023-04-05;Active
+PRD-0154;bubly Lime 355ml Can;BRD-009;Beverages;Sparkling Water;Lime;Can;355;ml;24;9.56;365;Can Filling Line;Franchise Bottler;0.2048;0.51;2024-10-29;Active
+PRD-0155;bubly Mango 355ml Can;BRD-009;Beverages;Sparkling Water;Mango;Can;355;ml;24;9.52;365;Can Filling Line;Franchise Bottler;0.2048;0.51;2023-06-24;Active
+PRD-0156;bubly Strawberry 355ml Can;BRD-009;Beverages;Sparkling Water;Strawberry;Can;355;ml;24;9.6;365;Can Filling Line;Franchise Bottler;0.2048;0.39;2022-03-17;Active
+PRD-0157;Gatorade Cool Blue 500ml PET Bottle;BRD-010;Beverages;Sports Drink;Cool Blue;PET Bottle;500;ml;24;13.35;270;Isotonic Hot-Fill Line;Franchise Bottler;0.2021;0.43;2017-05-29;Active
+PRD-0158;Gatorade Cool Blue 591ml PET Bottle;BRD-010;Beverages;Sports Drink;Cool Blue;PET Bottle;591;ml;24;15.72;270;Isotonic Hot-Fill Line;Franchise Bottler;0.2223;0.53;2021-09-16;Active
+PRD-0159;Gatorade Cool Blue 946ml PET Bottle;BRD-010;Beverages;Sports Drink;Cool Blue;PET Bottle;946;ml;12;12.38;270;Isotonic Hot-Fill Line;In-house;0.3141;0.69;2015-05-02;Active
+PRD-0160;Gatorade Fruit Punch 500ml PET Bottle;BRD-010;Beverages;Sports Drink;Fruit Punch;PET Bottle;500;ml;24;13.38;270;Isotonic Hot-Fill Line;Franchise Bottler;0.2021;0.46;2023-04-17;Discontinued
+PRD-0161;Gatorade Fruit Punch 946ml PET Bottle;BRD-010;Beverages;Sports Drink;Fruit Punch;PET Bottle;946;ml;12;12.34;270;Isotonic Hot-Fill Line;Franchise Bottler;0.3141;0.63;2021-05-23;Active
+PRD-0162;Gatorade Glacier Freeze 591ml PET Bottle;BRD-010;Beverages;Sports Drink;Glacier Freeze;PET Bottle;591;ml;24;15.62;270;Isotonic Hot-Fill Line;Franchise Bottler;0.212;0.49;2014-08-05;Active
+PRD-0163;Gatorade Lemon-Lime 591ml PET Bottle;BRD-010;Beverages;Sports Drink;Lemon-Lime;PET Bottle;591;ml;24;15.61;270;Isotonic Hot-Fill Line;Franchise Bottler;0.2223;0.42;2022-05-11;Active
+PRD-0164;Gatorade Lemon-Lime 750ml PET Bottle;BRD-010;Beverages;Sports Drink;Lemon-Lime;PET Bottle;750;ml;12;10.09;270;Isotonic Hot-Fill Line;In-house;0.2682;0.64;2023-11-03;Active
+PRD-0165;Gatorade Orange 500ml PET Bottle;BRD-010;Beverages;Sports Drink;Orange;PET Bottle;500;ml;24;13.24;270;Isotonic Hot-Fill Line;Franchise Bottler;0.2021;0.39;2022-08-23;Active
+PRD-0166;Gatorade Orange 591ml PET Bottle;BRD-010;Beverages;Sports Drink;Orange;PET Bottle;591;ml;24;15.55;270;Isotonic Hot-Fill Line;In-house;0.2223;0.56;2012-10-29;Active
+PRD-0167;Gatorade Orange 750ml PET Bottle;BRD-010;Beverages;Sports Drink;Orange;PET Bottle;750;ml;12;9.88;270;Isotonic Hot-Fill Line;In-house;0.2682;0.69;2014-02-02;Active
+PRD-0168;Gatorade Orange 946ml PET Bottle;BRD-010;Beverages;Sports Drink;Orange;PET Bottle;946;ml;12;12.49;270;Isotonic Hot-Fill Line;Franchise Bottler;0.3141;0.62;2014-04-08;Active
+PRD-0169;Gatorade Zero Lemon-Lime 591ml PET Bottle;BRD-010;Beverages;Sports Drink;Zero Lemon-Lime;PET Bottle;591;ml;24;15.68;270;Isotonic Hot-Fill Line;Franchise Bottler;0.212;0.53;2012-03-22;Active
+PRD-0170;Gatorade Zero Lemon-Lime 750ml PET Bottle;BRD-010;Beverages;Sports Drink;Zero Lemon-Lime;PET Bottle;750;ml;12;9.88;270;Isotonic Hot-Fill Line;Franchise Bottler;0.255;0.58;2019-04-03;Active
+PRD-0171;Gatorade Zero Lemon-Lime 946ml PET Bottle;BRD-010;Beverages;Sports Drink;Zero Lemon-Lime;PET Bottle;946;ml;12;12.41;270;Isotonic Hot-Fill Line;In-house;0.2975;0.74;2012-12-17;Active
+PRD-0172;Gatorade Zero Orange 500ml PET Bottle;BRD-010;Beverages;Sports Drink;Zero Orange;PET Bottle;500;ml;24;13.39;270;Isotonic Hot-Fill Line;In-house;0.1933;0.4;2013-03-27;Active
+PRD-0173;Gatorade Zero Orange 591ml PET Bottle;BRD-010;Beverages;Sports Drink;Zero Orange;PET Bottle;591;ml;24;15.51;270;Isotonic Hot-Fill Line;Franchise Bottler;0.212;0.45;2018-11-09;Active
+PRD-0174;Gatorade Zero Orange 750ml PET Bottle;BRD-010;Beverages;Sports Drink;Zero Orange;PET Bottle;750;ml;12;9.96;270;Isotonic Hot-Fill Line;Franchise Bottler;0.255;0.51;2022-12-12;Active
+PRD-0175;Aquafina Purified Water 600ml PET Bottle;BRD-011;Beverages;Bottled Water;Purified Water;PET Bottle;600;ml;24;15.8;540;Water Bottling Line;In-house;0.1105;0.24;2021-09-26;Active
+PRD-0176;Aquafina Purified Water 1.5L PET Bottle;BRD-011;Beverages;Bottled Water;Purified Water;PET Bottle;1500;ml;6;9.86;540;Water Bottling Line;In-house;0.1983;0.38;2017-09-15;Active
+PRD-0177;Aquafina Purified Water 5L PET Jug;BRD-011;Beverages;Bottled Water;Purified Water;PET Jug;5000;ml;4;21.37;540;Water Bottling Line;In-house;0.4868;1.11;2022-04-05;Active
+PRD-0178;Aquafina Purified Water Sport Cap 500ml PET Bottle;BRD-011;Beverages;Bottled Water;Purified Water Sport Cap;PET Bottle;500;ml;24;13.25;540;Water Bottling Line;Franchise Bottler;0.1129;0.26;2025-06-01;New Launch
+PRD-0179;Lay's Barbecue 25g Bag;BRD-012;Convenient Foods;Potato Chips;Barbecue;Bag;25;g;48;1.65;90;Potato Chips Fryer Line;Co-manufacturer;0.1201;0.3;2017-10-08;Active
+PRD-0180;Lay's Barbecue 50g Bag;BRD-012;Convenient Foods;Potato Chips;Barbecue;Bag;50;g;40;2.49;90;Potato Chips Fryer Line;In-house;0.2159;0.56;2022-09-04;Active
+PRD-0181;Lay's Barbecue 150g Bag;BRD-012;Convenient Foods;Potato Chips;Barbecue;Bag;150;g;15;2.7;90;Potato Chips Fryer Line;Co-manufacturer;0.6257;1.59;2013-08-25;Active
+PRD-0182;Lay's Barbecue 225g Bag;BRD-012;Convenient Foods;Potato Chips;Barbecue;Bag;225;g;12;3.24;90;Potato Chips Fryer Line;In-house;0.9276;2.35;2022-02-27;Active
+PRD-0183;Lay's Barbecue 6x25g Multipack;BRD-012;Convenient Foods;Potato Chips;Barbecue;Multipack;150;g;12;2.25;90;Potato Chips Fryer Line;Co-manufacturer;0.7423;1.85;2024-04-07;Active
+PRD-0184;Lay's Cheddar & Sour Cream 25g Bag;BRD-012;Convenient Foods;Potato Chips;Cheddar & Sour Cream;Bag;25;g;48;1.85;90;Potato Chips Fryer Line;Co-manufacturer;0.1155;0.22;2021-03-16;Active
+PRD-0185;Lay's Cheddar & Sour Cream 40g Bag;BRD-012;Convenient Foods;Potato Chips;Cheddar & Sour Cream;Bag;40;g;40;2.16;90;Potato Chips Fryer Line;Co-manufacturer;0.1714;0.35;2020-05-14;Active
+PRD-0186;Lay's Cheddar & Sour Cream 50g Bag;BRD-012;Convenient Foods;Potato Chips;Cheddar & Sour Cream;Bag;50;g;40;2.45;90;Potato Chips Fryer Line;Co-manufacturer;0.2065;0.52;2010-04-16;Active
+PRD-0187;Lay's Cheddar & Sour Cream 70g Bag;BRD-012;Convenient Foods;Potato Chips;Cheddar & Sour Cream;Bag;70;g;24;2.24;90;Potato Chips Fryer Line;Co-manufacturer;0.2944;0.57;2023-10-26;Active
+PRD-0188;Lay's Cheddar & Sour Cream 150g Bag;BRD-012;Convenient Foods;Potato Chips;Cheddar & Sour Cream;Bag;150;g;15;2.75;90;Potato Chips Fryer Line;In-house;0.5977;1.52;2018-10-05;Active
+PRD-0189;Lay's Cheddar & Sour Cream 225g Bag;BRD-012;Convenient Foods;Potato Chips;Cheddar & Sour Cream;Bag;225;g;12;3.29;90;Potato Chips Fryer Line;Co-manufacturer;0.8857;1.7;2025-05-26;New Launch
+PRD-0190;Lay's Cheddar & Sour Cream 6x25g Multipack;BRD-012;Convenient Foods;Potato Chips;Cheddar & Sour Cream;Multipack;150;g;12;2.21;90;Potato Chips Fryer Line;Co-manufacturer;0.7143;1.58;2022-10-05;Active
+PRD-0191;Lay's Chile Limon 25g Bag;BRD-012;Convenient Foods;Potato Chips;Chile Limon;Bag;25;g;48;1.82;90;Potato Chips Fryer Line;Co-manufacturer;0.1151;0.28;2025-07-10;New Launch
+PRD-0192;Lay's Chile Limon 40g Bag;BRD-012;Convenient Foods;Potato Chips;Chile Limon;Bag;40;g;40;2.3;90;Potato Chips Fryer Line;Co-manufacturer;0.1708;0.34;2021-05-10;Active
+PRD-0193;Lay's Chile Limon 50g Bag;BRD-012;Convenient Foods;Potato Chips;Chile Limon;Bag;50;g;40;2.42;90;Potato Chips Fryer Line;Co-manufacturer;0.2057;0.49;2011-07-17;Active
+PRD-0194;Lay's Chile Limon 70g Bag;BRD-012;Convenient Foods;Potato Chips;Chile Limon;Bag;70;g;24;2.23;90;Potato Chips Fryer Line;Co-manufacturer;0.2932;0.56;2017-10-29;Active
+PRD-0195;Lay's Chile Limon 150g Bag;BRD-012;Convenient Foods;Potato Chips;Chile Limon;Bag;150;g;15;2.79;90;Potato Chips Fryer Line;Co-manufacturer;0.5952;1.46;2012-08-20;Active
+PRD-0196;Lay's Chile Limon 225g Bag;BRD-012;Convenient Foods;Potato Chips;Chile Limon;Bag;225;g;12;3.01;90;Potato Chips Fryer Line;In-house;0.8819;1.68;2021-06-30;Active
+PRD-0197;Lay's Chile Limon 6x25g Multipack;BRD-012;Convenient Foods;Potato Chips;Chile Limon;Multipack;150;g;12;2.29;90;Potato Chips Fryer Line;Co-manufacturer;0.7118;1.75;2015-10-27;Active
+PRD-0198;Lay's Classic 40g Bag;BRD-012;Convenient Foods;Potato Chips;Classic;Bag;40;g;40;2.14;90;Potato Chips Fryer Line;In-house;0.1467;0.35;2016-08-29;Active
+PRD-0199;Lay's Classic 50g Bag;BRD-012;Convenient Foods;Potato Chips;Classic;Bag;50;g;40;2.62;90;Potato Chips Fryer Line;In-house;0.1756;0.36;2013-09-04;Active
+PRD-0200;Lay's Classic 70g Bag;BRD-012;Convenient Foods;Potato Chips;Classic;Bag;70;g;24;2.16;90;Potato Chips Fryer Line;In-house;0.251;0.58;2019-04-28;Active
+PRD-0201;Lay's Classic 225g Bag;BRD-012;Convenient Foods;Potato Chips;Classic;Bag;225;g;12;3.18;90;Potato Chips Fryer Line;Co-manufacturer;0.7463;1.67;2014-08-20;Active
+PRD-0202;Lay's Classic 6x25g Multipack;BRD-012;Convenient Foods;Potato Chips;Classic;Multipack;150;g;12;2.36;90;Potato Chips Fryer Line;In-house;0.6214;1.27;2021-10-10;Active
+PRD-0203;Lay's Cucumber 40g Bag;BRD-012;Convenient Foods;Potato Chips;Cucumber;Bag;40;g;40;2.08;90;Potato Chips Fryer Line;In-house;0.1733;0.34;2023-02-01;Active
+PRD-0204;Lay's Cucumber 50g Bag;BRD-012;Convenient Foods;Potato Chips;Cucumber;Bag;50;g;40;2.59;90;Potato Chips Fryer Line;Co-manufacturer;0.2088;0.51;2020-04-10;Active
+PRD-0205;Lay's Cucumber 70g Bag;BRD-012;Convenient Foods;Potato Chips;Cucumber;Bag;70;g;24;2.29;90;Potato Chips Fryer Line;Co-manufacturer;0.2976;0.66;2019-03-12;Active
+PRD-0206;Lay's Cucumber 225g Bag;BRD-012;Convenient Foods;Potato Chips;Cucumber;Bag;225;g;12;3.28;90;Potato Chips Fryer Line;Co-manufacturer;0.8961;1.91;2019-10-11;Active
+PRD-0207;Lay's Kettle Cooked Jalapeno 25g Bag;BRD-012;Convenient Foods;Potato Chips;Kettle Cooked Jalapeno;Bag;25;g;48;1.88;90;Potato Chips Fryer Line;Co-manufacturer;0.1215;0.26;2023-03-13;Active
+PRD-0208;Lay's Kettle Cooked Jalapeno 40g Bag;BRD-012;Convenient Foods;Potato Chips;Kettle Cooked Jalapeno;Bag;40;g;40;2.26;90;Potato Chips Fryer Line;Co-manufacturer;0.1812;0.39;2013-05-18;Discontinued
+PRD-0209;Lay's Kettle Cooked Jalapeno 50g Bag;BRD-012;Convenient Foods;Potato Chips;Kettle Cooked Jalapeno;Bag;50;g;40;2.66;90;Potato Chips Fryer Line;Co-manufacturer;0.2187;0.46;2016-12-30;Active
+PRD-0210;Lay's Kettle Cooked Jalapeno 225g Bag;BRD-012;Convenient Foods;Potato Chips;Kettle Cooked Jalapeno;Bag;225;g;12;3.19;90;Potato Chips Fryer Line;Co-manufacturer;0.9403;2.14;2014-05-25;Active
+PRD-0211;Lay's Kettle Cooked Jalapeno 6x25g Multipack;BRD-012;Convenient Foods;Potato Chips;Kettle Cooked Jalapeno;Multipack;150;g;12;2.23;90;Potato Chips Fryer Line;Co-manufacturer;0.7507;1.7;2025-08-13;New Launch
+PRD-0212;Lay's Magic Masala 40g Bag;BRD-012;Convenient Foods;Potato Chips;Magic Masala;Bag;40;g;40;2.03;90;Potato Chips Fryer Line;Co-manufacturer;0.1681;0.37;2014-08-02;Active
+PRD-0213;Lay's Magic Masala 50g Bag;BRD-012;Convenient Foods;Potato Chips;Magic Masala;Bag;50;g;40;2.69;90;Potato Chips Fryer Line;Co-manufacturer;0.2023;0.4;2015-10-11;Active
+PRD-0214;Lay's Magic Masala 70g Bag;BRD-012;Convenient Foods;Potato Chips;Magic Masala;Bag;70;g;24;2.22;90;Potato Chips Fryer Line;In-house;0.2885;0.73;2023-03-23;Active
+PRD-0215;Lay's Magic Masala 150g Bag;BRD-012;Convenient Foods;Potato Chips;Magic Masala;Bag;150;g;15;2.66;90;Potato Chips Fryer Line;Co-manufacturer;0.5851;1.47;2020-08-05;Active
+PRD-0216;Lay's Oven Baked Original 70g Bag;BRD-012;Convenient Foods;Potato Chips;Oven Baked Original;Bag;70;g;24;2.19;90;Potato Chips Fryer Line;Co-manufacturer;0.251;0.56;2014-01-05;Active
+PRD-0217;Lay's Oven Baked Original 150g Bag;BRD-012;Convenient Foods;Potato Chips;Oven Baked Original;Bag;150;g;15;2.81;90;Potato Chips Fryer Line;In-house;0.5048;1.26;2023-11-26;Active
+PRD-0218;Lay's Oven Baked Original 225g Bag;BRD-012;Convenient Foods;Potato Chips;Oven Baked Original;Bag;225;g;12;3.04;90;Potato Chips Fryer Line;Co-manufacturer;0.7463;1.61;2012-10-18;Active
+PRD-0219;Lay's Paprika 25g Bag;BRD-012;Convenient Foods;Potato Chips;Paprika;Bag;25;g;48;1.67;90;Potato Chips Fryer Line;In-house;0.1188;0.25;2012-06-12;Active
+PRD-0220;Lay's Paprika 50g Bag;BRD-012;Convenient Foods;Potato Chips;Paprika;Bag;50;g;40;2.52;90;Potato Chips Fryer Line;In-house;0.2132;0.45;2013-10-28;Active
+PRD-0221;Lay's Paprika 70g Bag;BRD-012;Convenient Foods;Potato Chips;Paprika;Bag;70;g;24;2.31;90;Potato Chips Fryer Line;In-house;0.3037;0.78;2024-07-03;Active
+PRD-0222;Lay's Paprika 150g Bag;BRD-012;Convenient Foods;Potato Chips;Paprika;Bag;150;g;15;2.71;90;Potato Chips Fryer Line;In-house;0.6177;1.41;2018-01-12;Active
+PRD-0223;Lay's Paprika 225g Bag;BRD-012;Convenient Foods;Potato Chips;Paprika;Bag;225;g;12;3.17;90;Potato Chips Fryer Line;Co-manufacturer;0.9157;2.07;2018-03-14;Active
+PRD-0224;Lay's Salt & Vinegar 50g Bag;BRD-012;Convenient Foods;Potato Chips;Salt & Vinegar;Bag;50;g;40;2.62;90;Potato Chips Fryer Line;Co-manufacturer;0.2065;0.42;2018-09-20;Active
+PRD-0225;Lay's Salt & Vinegar 70g Bag;BRD-012;Convenient Foods;Potato Chips;Salt & Vinegar;Bag;70;g;24;2.14;90;Potato Chips Fryer Line;In-house;0.2944;0.72;2020-11-24;Active
+PRD-0226;Lay's Salt & Vinegar 150g Bag;BRD-012;Convenient Foods;Potato Chips;Salt & Vinegar;Bag;150;g;15;2.6;90;Potato Chips Fryer Line;In-house;0.5977;1.53;2020-03-20;Active
+PRD-0227;Lay's Salt & Vinegar 225g Bag;BRD-012;Convenient Foods;Potato Chips;Salt & Vinegar;Bag;225;g;12;3.01;90;Potato Chips Fryer Line;Co-manufacturer;0.8857;1.74;2022-03-24;Active
+PRD-0228;Lay's Salt & Vinegar 6x25g Multipack;BRD-012;Convenient Foods;Potato Chips;Salt & Vinegar;Multipack;150;g;12;2.28;90;Potato Chips Fryer Line;Co-manufacturer;0.7143;1.5;2020-02-06;Active
+PRD-0229;Lay's Sour Cream & Onion 25g Bag;BRD-012;Convenient Foods;Potato Chips;Sour Cream & Onion;Bag;25;g;48;1.66;90;Potato Chips Fryer Line;In-house;0.113;0.26;2015-03-03;Active
+PRD-0230;Lay's Sour Cream & Onion 50g Bag;BRD-012;Convenient Foods;Potato Chips;Sour Cream & Onion;Bag;50;g;40;2.67;90;Potato Chips Fryer Line;In-house;0.2017;0.51;2015-10-20;Active
+PRD-0231;Lay's Sour Cream & Onion 225g Bag;BRD-012;Convenient Foods;Potato Chips;Sour Cream & Onion;Bag;225;g;12;3.24;90;Potato Chips Fryer Line;In-house;0.8638;1.68;2016-08-18;Active
+PRD-0232;Lay's Spicy 25g Bag;BRD-012;Convenient Foods;Potato Chips;Spicy;Bag;25;g;48;1.85;90;Potato Chips Fryer Line;Co-manufacturer;0.1183;0.28;2017-11-28;Active
+PRD-0233;Lay's Spicy 50g Bag;BRD-012;Convenient Foods;Potato Chips;Spicy;Bag;50;g;40;2.5;90;Potato Chips Fryer Line;Co-manufacturer;0.2123;0.42;2016-10-10;Active
+PRD-0234;Lay's Spicy 225g Bag;BRD-012;Convenient Foods;Potato Chips;Spicy;Bag;225;g;12;3.04;90;Potato Chips Fryer Line;Co-manufacturer;0.9115;1.89;2017-12-07;Active
+PRD-0235;Lay's Spicy 6x25g Multipack;BRD-012;Convenient Foods;Potato Chips;Spicy;Multipack;150;g;12;2.36;90;Potato Chips Fryer Line;In-house;0.7315;1.53;2015-09-10;Active
+PRD-0236;Doritos Cool Ranch 40g Bag;BRD-013;Convenient Foods;Tortilla Chips;Cool Ranch;Bag;40;g;48;2.57;120;Tortilla & Corn Chips Line;In-house;0.118;0.3;2020-12-16;Active
+PRD-0237;Doritos Cool Ranch 170g Bag;BRD-013;Convenient Foods;Tortilla Chips;Cool Ranch;Bag;170;g;15;2.97;120;Tortilla & Corn Chips Line;Co-manufacturer;0.4629;1.01;2019-12-08;Active
+PRD-0238;Doritos Cool Ranch 280g Bag;BRD-013;Convenient Foods;Tortilla Chips;Cool Ranch;Bag;280;g;10;3.14;120;Tortilla & Corn Chips Line;Co-manufacturer;0.7452;1.87;2016-03-21;Active
+PRD-0239;Doritos Cool Ranch 400g Bag;BRD-013;Convenient Foods;Tortilla Chips;Cool Ranch;Bag;400;g;8;3.67;120;Tortilla & Corn Chips Line;Co-manufacturer;1.0416;2.45;2011-04-07;Active
+PRD-0240;Doritos Flamin' Hot 40g Bag;BRD-013;Convenient Foods;Tortilla Chips;Flamin' Hot;Bag;40;g;48;2.56;120;Tortilla & Corn Chips Line;Co-manufacturer;0.1173;0.28;2022-10-11;Active
+PRD-0241;Doritos Flamin' Hot 280g Bag;BRD-013;Convenient Foods;Tortilla Chips;Flamin' Hot;Bag;280;g;10;3.14;120;Tortilla & Corn Chips Line;In-house;0.7403;1.55;2011-06-22;Active
+PRD-0242;Doritos Flamin' Hot 400g Bag;BRD-013;Convenient Foods;Tortilla Chips;Flamin' Hot;Bag;400;g;8;3.64;120;Tortilla & Corn Chips Line;In-house;1.0345;2.64;2023-11-30;Active
+PRD-0243;Doritos Nacho Cheese 40g Bag;BRD-013;Convenient Foods;Tortilla Chips;Nacho Cheese;Bag;40;g;48;2.55;120;Tortilla & Corn Chips Line;In-house;0.1251;0.24;2024-08-09;Active
+PRD-0244;Doritos Nacho Cheese 280g Bag;BRD-013;Convenient Foods;Tortilla Chips;Nacho Cheese;Bag;280;g;10;3.16;120;Tortilla & Corn Chips Line;In-house;0.795;2.04;2019-03-28;Active
+PRD-0245;Doritos Nacho Cheese 400g Bag;BRD-013;Convenient Foods;Tortilla Chips;Nacho Cheese;Bag;400;g;8;3.6;120;Tortilla & Corn Chips Line;Co-manufacturer;1.1127;2.56;2022-08-16;Active
+PRD-0246;Doritos Salsa 170g Bag;BRD-013;Convenient Foods;Tortilla Chips;Salsa;Bag;170;g;15;3.04;120;Tortilla & Corn Chips Line;In-house;0.4351;1.05;2023-02-21;Active
+PRD-0247;Doritos Salsa 280g Bag;BRD-013;Convenient Foods;Tortilla Chips;Salsa;Bag;280;g;10;3.22;120;Tortilla & Corn Chips Line;In-house;0.6995;1.49;2021-01-09;Active
+PRD-0248;Doritos Salsa 400g Bag;BRD-013;Convenient Foods;Tortilla Chips;Salsa;Bag;400;g;8;3.48;120;Tortilla & Corn Chips Line;In-house;0.9762;2.52;2019-07-25;Active
+PRD-0249;Doritos Spicy Sweet Chili 40g Bag;BRD-013;Convenient Foods;Tortilla Chips;Spicy Sweet Chili;Bag;40;g;48;2.49;120;Tortilla & Corn Chips Line;Co-manufacturer;0.1173;0.23;2017-04-11;Discontinued
+PRD-0250;Doritos Spicy Sweet Chili 90g Bag;BRD-013;Convenient Foods;Tortilla Chips;Spicy Sweet Chili;Bag;90;g;24;2.66;120;Tortilla & Corn Chips Line;Co-manufacturer;0.2503;0.56;2012-09-01;Active
+PRD-0251;Doritos Spicy Sweet Chili 170g Bag;BRD-013;Convenient Foods;Tortilla Chips;Spicy Sweet Chili;Bag;170;g;15;3.04;120;Tortilla & Corn Chips Line;Co-manufacturer;0.4599;0.96;2017-10-26;Active
+PRD-0252;Doritos Spicy Sweet Chili 280g Bag;BRD-013;Convenient Foods;Tortilla Chips;Spicy Sweet Chili;Bag;280;g;10;3.18;120;Tortilla & Corn Chips Line;In-house;0.7403;1.41;2017-12-31;Active
+PRD-0253;Doritos Spicy Sweet Chili 400g Bag;BRD-013;Convenient Foods;Tortilla Chips;Spicy Sweet Chili;Bag;400;g;8;3.74;120;Tortilla & Corn Chips Line;Co-manufacturer;1.0345;2.34;2019-08-30;Discontinued
+PRD-0254;Doritos Tangy Cheese 40g Bag;BRD-013;Convenient Foods;Tortilla Chips;Tangy Cheese;Bag;40;g;48;2.47;120;Tortilla & Corn Chips Line;In-house;0.1088;0.28;2017-04-07;Active
+PRD-0255;Doritos Tangy Cheese 90g Bag;BRD-013;Convenient Foods;Tortilla Chips;Tangy Cheese;Bag;90;g;24;2.59;120;Tortilla & Corn Chips Line;Co-manufacturer;0.2311;0.49;2025-04-28;New Launch
+PRD-0256;Doritos Tangy Cheese 170g Bag;BRD-013;Convenient Foods;Tortilla Chips;Tangy Cheese;Bag;170;g;15;3.02;120;Tortilla & Corn Chips Line;Co-manufacturer;0.4237;0.91;2013-09-15;Active
+PRD-0257;Cheetos Cheddar Jalapeno 90g Bag;BRD-014;Convenient Foods;Extruded Snacks;Cheddar Jalapeno;Bag;90;g;24;2.75;150;Extruded & Popped Snacks Line;In-house;0.2845;0.58;2020-02-06;Active
+PRD-0258;Cheetos Cheddar Jalapeno 190g Bag;BRD-014;Convenient Foods;Extruded Snacks;Cheddar Jalapeno;Bag;190;g;12;2.74;150;Extruded & Popped Snacks Line;In-house;0.594;1.17;2023-11-25;Active
+PRD-0259;Cheetos Crunchy 30g Bag;BRD-014;Convenient Foods;Extruded Snacks;Crunchy;Bag;30;g;48;2.13;150;Extruded & Popped Snacks Line;In-house;0.1182;0.27;2020-06-04;Active
+PRD-0260;Cheetos Crunchy 55g Bag;BRD-014;Convenient Foods;Extruded Snacks;Crunchy;Bag;55;g;40;2.77;150;Extruded & Popped Snacks Line;In-house;0.1995;0.39;2015-10-23;Active
+PRD-0261;Cheetos Crunchy 90g Bag;BRD-014;Convenient Foods;Extruded Snacks;Crunchy;Bag;90;g;24;2.54;150;Extruded & Popped Snacks Line;In-house;0.3201;0.75;2024-01-09;Active
+PRD-0262;Cheetos Flamin' Hot 55g Bag;BRD-014;Convenient Foods;Extruded Snacks;Flamin' Hot;Bag;55;g;40;2.64;150;Extruded & Popped Snacks Line;In-house;0.1974;0.4;2021-05-19;Active
+PRD-0263;Cheetos Flamin' Hot 90g Bag;BRD-014;Convenient Foods;Extruded Snacks;Flamin' Hot;Bag;90;g;24;2.65;150;Extruded & Popped Snacks Line;In-house;0.3168;0.72;2018-02-23;Active
+PRD-0264;Cheetos Flamin' Hot 190g Bag;BRD-014;Convenient Foods;Extruded Snacks;Flamin' Hot;Bag;190;g;12;2.66;150;Extruded & Popped Snacks Line;In-house;0.6621;1.33;2024-07-19;Active
+PRD-0265;Cheetos Ketchup 30g Bag;BRD-014;Convenient Foods;Extruded Snacks;Ketchup;Bag;30;g;48;2.12;150;Extruded & Popped Snacks Line;In-house;0.1156;0.26;2015-07-18;Active
+PRD-0266;Cheetos Ketchup 55g Bag;BRD-014;Convenient Foods;Extruded Snacks;Ketchup;Bag;55;g;40;2.89;150;Extruded & Popped Snacks Line;In-house;0.1946;0.42;2020-02-24;Active
+PRD-0267;Cheetos Ketchup 90g Bag;BRD-014;Convenient Foods;Extruded Snacks;Ketchup;Bag;90;g;24;2.53;150;Extruded & Popped Snacks Line;In-house;0.3121;0.78;2021-10-03;Active
+PRD-0268;Cheetos Ketchup 190g Bag;BRD-014;Convenient Foods;Extruded Snacks;Ketchup;Bag;190;g;12;2.59;150;Extruded & Popped Snacks Line;In-house;0.6523;1.69;2023-02-11;Active
+PRD-0269;Cheetos Pizza 30g Bag;BRD-014;Convenient Foods;Extruded Snacks;Pizza;Bag;30;g;48;2.0;150;Extruded & Popped Snacks Line;In-house;0.1118;0.27;2011-11-19;Active
+PRD-0270;Cheetos Pizza 55g Bag;BRD-014;Convenient Foods;Extruded Snacks;Pizza;Bag;55;g;40;2.7;150;Extruded & Popped Snacks Line;Co-manufacturer;0.1878;0.4;2011-06-14;Discontinued
+PRD-0271;Cheetos Pizza 190g Bag;BRD-014;Convenient Foods;Extruded Snacks;Pizza;Bag;190;g;12;2.58;150;Extruded & Popped Snacks Line;In-house;0.6288;1.46;2018-09-28;Active
+PRD-0272;Cheetos Puffs 30g Bag;BRD-014;Convenient Foods;Extruded Snacks;Puffs;Bag;30;g;48;2.11;150;Extruded & Popped Snacks Line;In-house;0.1182;0.3;2023-06-03;Active
+PRD-0273;Cheetos Puffs 190g Bag;BRD-014;Convenient Foods;Extruded Snacks;Puffs;Bag;190;g;12;2.8;150;Extruded & Popped Snacks Line;In-house;0.6691;1.43;2012-01-31;Active
+PRD-0274;Ruffles Barbecue 25g Bag;BRD-015;Convenient Foods;Potato Chips;Barbecue;Bag;25;g;48;1.76;90;Potato Chips Fryer Line;Co-manufacturer;0.1195;0.31;2018-07-08;Active
+PRD-0275;Ruffles Barbecue 40g Bag;BRD-015;Convenient Foods;Potato Chips;Barbecue;Bag;40;g;40;2.12;90;Potato Chips Fryer Line;In-house;0.1779;0.4;2010-08-14;Active
+PRD-0276;Ruffles Barbecue 50g Bag;BRD-015;Convenient Foods;Potato Chips;Barbecue;Bag;50;g;40;2.58;90;Potato Chips Fryer Line;Co-manufacturer;0.2146;0.51;2024-05-05;Active
+PRD-0277;Ruffles Barbecue 70g Bag;BRD-015;Convenient Foods;Potato Chips;Barbecue;Bag;70;g;24;2.2;90;Potato Chips Fryer Line;Co-manufacturer;0.3057;0.6;2016-08-09;Active
+PRD-0278;Ruffles Barbecue 225g Bag;BRD-015;Convenient Foods;Potato Chips;Barbecue;Bag;225;g;12;3.18;90;Potato Chips Fryer Line;Co-manufacturer;0.922;2.28;2023-08-12;Active
+PRD-0279;Ruffles Barbecue 6x25g Multipack;BRD-015;Convenient Foods;Potato Chips;Barbecue;Multipack;150;g;12;2.31;90;Potato Chips Fryer Line;In-house;0.7386;1.75;2024-03-20;Active
+PRD-0280;Ruffles Cheddar & Sour Cream 70g Bag;BRD-015;Convenient Foods;Potato Chips;Cheddar & Sour Cream;Bag;70;g;24;2.19;90;Potato Chips Fryer Line;Co-manufacturer;0.2926;0.63;2010-06-08;Active
+PRD-0281;Ruffles Cheddar & Sour Cream 150g Bag;BRD-015;Convenient Foods;Potato Chips;Cheddar & Sour Cream;Bag;150;g;15;2.64;90;Potato Chips Fryer Line;Co-manufacturer;0.5939;1.18;2019-09-02;Discontinued
+PRD-0282;Ruffles Cheddar & Sour Cream 6x25g Multipack;BRD-015;Convenient Foods;Potato Chips;Cheddar & Sour Cream;Multipack;150;g;12;2.3;90;Potato Chips Fryer Line;Co-manufacturer;0.7106;1.64;2010-08-19;Active
+PRD-0283;Ruffles Original 25g Bag;BRD-015;Convenient Foods;Potato Chips;Original;Bag;25;g;48;1.85;90;Potato Chips Fryer Line;In-house;0.0994;0.2;2015-07-03;Active
+PRD-0284;Ruffles Original 225g Bag;BRD-015;Convenient Foods;Potato Chips;Original;Bag;225;g;12;3.02;90;Potato Chips Fryer Line;Co-manufacturer;0.7407;1.8;2016-08-30;Active
+PRD-0285;Ruffles Original 6x25g Multipack;BRD-015;Convenient Foods;Potato Chips;Original;Multipack;150;g;12;2.32;90;Potato Chips Fryer Line;Co-manufacturer;0.6177;1.27;2023-02-04;Active
+PRD-0286;Ruffles Queso 25g Bag;BRD-015;Convenient Foods;Potato Chips;Queso;Bag;25;g;48;1.71;90;Potato Chips Fryer Line;Co-manufacturer;0.1168;0.25;2022-02-21;Active
+PRD-0287;Ruffles Queso 40g Bag;BRD-015;Convenient Foods;Potato Chips;Queso;Bag;40;g;40;2.06;90;Potato Chips Fryer Line;Co-manufacturer;0.1735;0.44;2013-12-24;Active
+PRD-0288;Ruffles Queso 70g Bag;BRD-015;Convenient Foods;Potato Chips;Queso;Bag;70;g;24;2.05;90;Potato Chips Fryer Line;Co-manufacturer;0.298;0.57;2022-08-03;Active
+PRD-0289;Ruffles Queso 150g Bag;BRD-015;Convenient Foods;Potato Chips;Queso;Bag;150;g;15;2.74;90;Potato Chips Fryer Line;In-house;0.6055;1.29;2018-01-24;Active
+PRD-0290;Ruffles Queso 225g Bag;BRD-015;Convenient Foods;Potato Chips;Queso;Bag;225;g;12;3.1;90;Potato Chips Fryer Line;In-house;0.8974;1.87;2023-12-16;Active
+PRD-0291;Ruffles Queso 6x25g Multipack;BRD-015;Convenient Foods;Potato Chips;Queso;Multipack;150;g;12;2.37;90;Potato Chips Fryer Line;Co-manufacturer;0.7222;1.77;2014-12-04;Discontinued
+PRD-0292;Ruffles Sour Cream & Onion 40g Bag;BRD-015;Convenient Foods;Potato Chips;Sour Cream & Onion;Bag;40;g;40;2.14;90;Potato Chips Fryer Line;Co-manufacturer;0.1666;0.39;2025-08-23;New Launch
+PRD-0293;Ruffles Sour Cream & Onion 150g Bag;BRD-015;Convenient Foods;Potato Chips;Sour Cream & Onion;Bag;150;g;15;2.84;90;Potato Chips Fryer Line;In-house;0.5794;1.31;2019-12-12;Active
+PRD-0294;Ruffles Sour Cream & Onion 6x25g Multipack;BRD-015;Convenient Foods;Potato Chips;Sour Cream & Onion;Multipack;150;g;12;2.21;90;Potato Chips Fryer Line;Co-manufacturer;0.696;1.55;2011-06-26;Active
+PRD-0295;Tostitos Bite Size Rounds 90g Bag;BRD-016;Convenient Foods;Tortilla Chips;Bite Size Rounds;Bag;90;g;24;2.51;120;Tortilla & Corn Chips Line;Co-manufacturer;0.1651;0.32;2021-11-25;Active
+PRD-0296;Tostitos Bite Size Rounds 280g Bag;BRD-016;Convenient Foods;Tortilla Chips;Bite Size Rounds;Bag;280;g;10;3.3;120;Tortilla & Corn Chips Line;Co-manufacturer;0.4753;1.23;2012-01-25;Active
+PRD-0297;Tostitos Bite Size Rounds 400g Bag;BRD-016;Convenient Foods;Tortilla Chips;Bite Size Rounds;Bag;400;g;8;3.61;120;Tortilla & Corn Chips Line;Co-manufacturer;0.656;1.28;2010-12-14;Active
+PRD-0298;Tostitos Hint of Lime 40g Bag;BRD-016;Convenient Foods;Tortilla Chips;Hint of Lime;Bag;40;g;48;2.63;120;Tortilla & Corn Chips Line;Co-manufacturer;0.1072;0.25;2024-03-18;Active
+PRD-0299;Tostitos Original Restaurant Style 40g Bag;BRD-016;Convenient Foods;Tortilla Chips;Original Restaurant Style;Bag;40;g;48;2.4;120;Tortilla & Corn Chips Line;Co-manufacturer;0.0795;0.18;2012-01-15;Active
+PRD-0300;Tostitos Original Restaurant Style 90g Bag;BRD-016;Convenient Foods;Tortilla Chips;Original Restaurant Style;Bag;90;g;24;2.73;120;Tortilla & Corn Chips Line;Co-manufacturer;0.1651;0.39;2012-10-13;Active
+PRD-0301;Tostitos Original Restaurant Style 170g Bag;BRD-016;Convenient Foods;Tortilla Chips;Original Restaurant Style;Bag;170;g;15;3.11;120;Tortilla & Corn Chips Line;Co-manufacturer;0.299;0.72;2016-11-10;Active
+PRD-0302;Tostitos Scoops! 40g Bag;BRD-016;Convenient Foods;Tortilla Chips;Scoops!;Bag;40;g;48;2.43;120;Tortilla & Corn Chips Line;Co-manufacturer;0.0795;0.16;2020-05-30;Active
+PRD-0303;Tostitos Scoops! 90g Bag;BRD-016;Convenient Foods;Tortilla Chips;Scoops!;Bag;90;g;24;2.66;120;Tortilla & Corn Chips Line;Co-manufacturer;0.1651;0.43;2013-06-01;Active
+PRD-0304;Tostitos Scoops! 170g Bag;BRD-016;Convenient Foods;Tortilla Chips;Scoops!;Bag;170;g;15;2.89;120;Tortilla & Corn Chips Line;Co-manufacturer;0.299;0.77;2018-03-14;Active
+PRD-0305;Tostitos Scoops! 280g Bag;BRD-016;Convenient Foods;Tortilla Chips;Scoops!;Bag;280;g;10;3.28;120;Tortilla & Corn Chips Line;Co-manufacturer;0.4753;0.97;2019-06-10;Active
+PRD-0306;Tostitos Scoops! 400g Bag;BRD-016;Convenient Foods;Tortilla Chips;Scoops!;Bag;400;g;8;3.5;120;Tortilla & Corn Chips Line;Co-manufacturer;0.656;1.56;2013-10-15;Active
+PRD-0307;Fritos Chili Cheese 40g Bag;BRD-017;Convenient Foods;Corn Chips;Chili Cheese;Bag;40;g;48;2.61;120;Tortilla & Corn Chips Line;Co-manufacturer;0.1077;0.23;2023-03-10;Active
+PRD-0308;Fritos Chili Cheese 90g Bag;BRD-017;Convenient Foods;Corn Chips;Chili Cheese;Bag;90;g;24;2.6;120;Tortilla & Corn Chips Line;In-house;0.2287;0.49;2010-03-17;Active
+PRD-0309;Fritos Chili Cheese 280g Bag;BRD-017;Convenient Foods;Corn Chips;Chili Cheese;Bag;280;g;10;3.31;120;Tortilla & Corn Chips Line;Co-manufacturer;0.673;1.52;2016-05-16;Active
+PRD-0310;Fritos Honey BBQ 40g Bag;BRD-017;Convenient Foods;Corn Chips;Honey BBQ;Bag;40;g;48;2.55;120;Tortilla & Corn Chips Line;Co-manufacturer;0.119;0.29;2017-02-22;Active
+PRD-0311;Fritos Honey BBQ 90g Bag;BRD-017;Convenient Foods;Corn Chips;Honey BBQ;Bag;90;g;24;2.54;120;Tortilla & Corn Chips Line;Co-manufacturer;0.254;0.49;2015-09-30;Active
+PRD-0312;Fritos Honey BBQ 170g Bag;BRD-017;Convenient Foods;Corn Chips;Honey BBQ;Bag;170;g;15;3.16;120;Tortilla & Corn Chips Line;Co-manufacturer;0.4669;1.2;2012-03-28;Active
+PRD-0313;Fritos Original 90g Bag;BRD-017;Convenient Foods;Corn Chips;Original;Bag;90;g;24;2.67;120;Tortilla & Corn Chips Line;Co-manufacturer;0.1767;0.37;2010-03-18;Active
+PRD-0314;Fritos Original 170g Bag;BRD-017;Convenient Foods;Corn Chips;Original;Bag;170;g;15;3.14;120;Tortilla & Corn Chips Line;Co-manufacturer;0.3209;0.7;2011-09-11;Discontinued
+PRD-0315;Fritos Original 280g Bag;BRD-017;Convenient Foods;Corn Chips;Original;Bag;280;g;10;3.23;120;Tortilla & Corn Chips Line;In-house;0.5114;1.08;2012-01-04;Active
+PRD-0316;Fritos Original 400g Bag;BRD-017;Convenient Foods;Corn Chips;Original;Bag;400;g;8;3.73;120;Tortilla & Corn Chips Line;In-house;0.7075;1.68;2024-09-14;Active
+PRD-0317;Fritos Scoops! 40g Bag;BRD-017;Convenient Foods;Corn Chips;Scoops!;Bag;40;g;48;2.6;120;Tortilla & Corn Chips Line;Co-manufacturer;0.0846;0.2;2018-07-16;Active
+PRD-0318;Fritos Scoops! 90g Bag;BRD-017;Convenient Foods;Corn Chips;Scoops!;Bag;90;g;24;2.8;120;Tortilla & Corn Chips Line;Co-manufacturer;0.1767;0.34;2022-08-19;Active
+PRD-0319;Fritos Scoops! 280g Bag;BRD-017;Convenient Foods;Corn Chips;Scoops!;Bag;280;g;10;3.31;120;Tortilla & Corn Chips Line;Co-manufacturer;0.5114;1.12;2014-08-28;Active
+PRD-0320;SunChips French Onion 170g Bag;BRD-018;Convenient Foods;Multigrain Chips;French Onion;Bag;170;g;15;2.9;120;Tortilla & Corn Chips Line;Co-manufacturer;0.5104;1.18;2011-10-16;Active
+PRD-0321;SunChips French Onion 280g Bag;BRD-018;Convenient Foods;Multigrain Chips;French Onion;Bag;280;g;10;3.21;120;Tortilla & Corn Chips Line;Co-manufacturer;0.8235;2.01;2022-04-22;Active
+PRD-0322;SunChips French Onion 400g Bag;BRD-018;Convenient Foods;Multigrain Chips;French Onion;Bag;400;g;8;3.62;120;Tortilla & Corn Chips Line;Co-manufacturer;1.1534;2.45;2018-02-27;Active
+PRD-0323;SunChips Garden Salsa 40g Bag;BRD-018;Convenient Foods;Multigrain Chips;Garden Salsa;Bag;40;g;48;2.51;120;Tortilla & Corn Chips Line;Co-manufacturer;0.1348;0.3;2020-07-07;Active
+PRD-0324;SunChips Garden Salsa 90g Bag;BRD-018;Convenient Foods;Multigrain Chips;Garden Salsa;Bag;90;g;24;2.58;120;Tortilla & Corn Chips Line;Co-manufacturer;0.2897;0.62;2012-07-29;Active
+PRD-0325;SunChips Garden Salsa 280g Bag;BRD-018;Convenient Foods;Multigrain Chips;Garden Salsa;Bag;280;g;10;3.26;120;Tortilla & Corn Chips Line;Co-manufacturer;0.8628;2.2;2017-11-06;Active
+PRD-0326;SunChips Garden Salsa 400g Bag;BRD-018;Convenient Foods;Multigrain Chips;Garden Salsa;Bag;400;g;8;3.7;120;Tortilla & Corn Chips Line;Co-manufacturer;1.2095;2.3;2010-02-23;Active
+PRD-0327;SunChips Harvest Cheddar 40g Bag;BRD-018;Convenient Foods;Multigrain Chips;Harvest Cheddar;Bag;40;g;48;2.64;120;Tortilla & Corn Chips Line;Co-manufacturer;0.1352;0.28;2023-08-18;Active
+PRD-0328;SunChips Harvest Cheddar 280g Bag;BRD-018;Convenient Foods;Multigrain Chips;Harvest Cheddar;Bag;280;g;10;3.35;120;Tortilla & Corn Chips Line;Co-manufacturer;0.8653;1.69;2011-10-20;Active
+PRD-0329;SunChips Harvest Cheddar 400g Bag;BRD-018;Convenient Foods;Multigrain Chips;Harvest Cheddar;Bag;400;g;8;3.59;120;Tortilla & Corn Chips Line;Co-manufacturer;1.2131;2.64;2023-06-05;Active
+PRD-0330;SunChips Original 40g Bag;BRD-018;Convenient Foods;Multigrain Chips;Original;Bag;40;g;48;2.49;120;Tortilla & Corn Chips Line;Co-manufacturer;0.0969;0.22;2021-01-09;Active
+PRD-0331;SunChips Original 90g Bag;BRD-018;Convenient Foods;Multigrain Chips;Original;Bag;90;g;24;2.57;120;Tortilla & Corn Chips Line;Co-manufacturer;0.2043;0.51;2014-10-03;Active
+PRD-0332;SunChips Original 170g Bag;BRD-018;Convenient Foods;Multigrain Chips;Original;Bag;170;g;15;2.92;120;Tortilla & Corn Chips Line;Co-manufacturer;0.3731;0.81;2023-02-07;Active
+PRD-0333;SunChips Original 400g Bag;BRD-018;Convenient Foods;Multigrain Chips;Original;Bag;400;g;8;3.69;120;Tortilla & Corn Chips Line;Co-manufacturer;0.8302;1.66;2023-04-17;Active
+PRD-0334;Smartfood Delight Sea Salt 28g Bag;BRD-019;Convenient Foods;Popcorn & Popped Snacks;Delight Sea Salt;Bag;28;g;48;1.98;120;Extruded & Popped Snacks Line;Co-manufacturer;0.0743;0.14;2019-01-19;Active
+PRD-0335;Smartfood Delight Sea Salt 85g Bag;BRD-019;Convenient Foods;Popcorn & Popped Snacks;Delight Sea Salt;Bag;85;g;24;2.63;120;Extruded & Popped Snacks Line;Co-manufacturer;0.1899;0.46;2025-09-11;New Launch
+PRD-0336;Smartfood Delight Sea Salt 155g Bag;BRD-019;Convenient Foods;Popcorn & Popped Snacks;Delight Sea Salt;Bag;155;g;12;2.32;120;Extruded & Popped Snacks Line;Co-manufacturer;0.3537;0.72;2022-06-13;Active
+PRD-0337;Smartfood Kettle Corn 28g Bag;BRD-019;Convenient Foods;Popcorn & Popped Snacks;Kettle Corn;Bag;28;g;48;2.07;120;Extruded & Popped Snacks Line;Co-manufacturer;0.0941;0.19;2022-08-03;Active
+PRD-0338;Smartfood Kettle Corn 85g Bag;BRD-019;Convenient Foods;Popcorn & Popped Snacks;Kettle Corn;Bag;85;g;24;2.41;120;Extruded & Popped Snacks Line;Co-manufacturer;0.2501;0.52;2021-10-02;Active
+PRD-0339;Smartfood White Cheddar 28g Bag;BRD-019;Convenient Foods;Popcorn & Popped Snacks;White Cheddar;Bag;28;g;48;2.05;120;Extruded & Popped Snacks Line;Co-manufacturer;0.0895;0.19;2022-05-07;Active
+PRD-0340;Smartfood White Cheddar 85g Bag;BRD-019;Convenient Foods;Popcorn & Popped Snacks;White Cheddar;Bag;85;g;24;2.48;120;Extruded & Popped Snacks Line;Co-manufacturer;0.2361;0.52;2015-06-16;Active
+PRD-0341;Smartfood White Cheddar 155g Bag;BRD-019;Convenient Foods;Popcorn & Popped Snacks;White Cheddar;Bag;155;g;12;2.19;120;Extruded & Popped Snacks Line;Co-manufacturer;0.4379;0.88;2025-05-10;New Launch
+PRD-0342;PopCorners Kettle Corn 28g Bag;BRD-020;Convenient Foods;Popcorn & Popped Snacks;Kettle Corn;Bag;28;g;48;1.85;120;Extruded & Popped Snacks Line;Co-manufacturer;0.1041;0.24;2022-11-16;Active
+PRD-0343;PopCorners Kettle Corn 85g Bag;BRD-020;Convenient Foods;Popcorn & Popped Snacks;Kettle Corn;Bag;85;g;24;2.4;120;Extruded & Popped Snacks Line;Co-manufacturer;0.2805;0.56;2025-06-23;New Launch
+PRD-0344;PopCorners Sea Salt 28g Bag;BRD-020;Convenient Foods;Popcorn & Popped Snacks;Sea Salt;Bag;28;g;48;2.06;120;Extruded & Popped Snacks Line;Co-manufacturer;0.0843;0.22;2023-05-23;Active
+PRD-0345;PopCorners Sea Salt 85g Bag;BRD-020;Convenient Foods;Popcorn & Popped Snacks;Sea Salt;Bag;85;g;24;2.67;120;Extruded & Popped Snacks Line;Co-manufacturer;0.2204;0.44;2020-10-30;Active
+PRD-0346;PopCorners Sea Salt 155g Bag;BRD-020;Convenient Foods;Popcorn & Popped Snacks;Sea Salt;Bag;155;g;12;2.22;120;Extruded & Popped Snacks Line;Co-manufacturer;0.4092;0.82;2022-12-13;Active
+PRD-0347;PopCorners Sweet Chili 28g Bag;BRD-020;Convenient Foods;Popcorn & Popped Snacks;Sweet Chili;Bag;28;g;48;2.04;120;Extruded & Popped Snacks Line;In-house;0.1109;0.28;2020-09-09;Active
+PRD-0348;PopCorners Sweet Chili 85g Bag;BRD-020;Convenient Foods;Popcorn & Popped Snacks;Sweet Chili;Bag;85;g;24;2.63;120;Extruded & Popped Snacks Line;Co-manufacturer;0.3012;0.65;2021-06-27;Active
+PRD-0349;PopCorners Sweet Chili 155g Bag;BRD-020;Convenient Foods;Popcorn & Popped Snacks;Sweet Chili;Bag;155;g;12;2.3;120;Extruded & Popped Snacks Line;In-house;0.5567;1.13;2021-07-29;Active
+PRD-0350;PopCorners White Cheddar 28g Bag;BRD-020;Convenient Foods;Popcorn & Popped Snacks;White Cheddar;Bag;28;g;48;1.79;120;Extruded & Popped Snacks Line;Co-manufacturer;0.0995;0.26;2022-07-25;Active
+PRD-0351;PopCorners White Cheddar 85g Bag;BRD-020;Convenient Foods;Popcorn & Popped Snacks;White Cheddar;Bag;85;g;24;2.46;120;Extruded & Popped Snacks Line;Co-manufacturer;0.2665;0.68;2025-09-10;New Launch
+PRD-0352;PopCorners White Cheddar 155g Bag;BRD-020;Convenient Foods;Popcorn & Popped Snacks;White Cheddar;Bag;155;g;12;2.44;120;Extruded & Popped Snacks Line;Co-manufacturer;0.4934;1.05;2021-07-15;Active
+PRD-0353;Walkers Cheese & Onion 50g Bag;BRD-021;Convenient Foods;Potato Chips;Cheese & Onion;Bag;50;g;40;2.55;90;Potato Chips Fryer Line;Co-manufacturer;0.2031;0.51;2019-12-10;Active
+PRD-0354;Walkers Cheese & Onion 70g Bag;BRD-021;Convenient Foods;Potato Chips;Cheese & Onion;Bag;70;g;24;2.1;90;Potato Chips Fryer Line;Co-manufacturer;0.2896;0.62;2016-07-29;Active
+PRD-0355;Walkers Cheese & Onion 6x25g Multipack;BRD-021;Convenient Foods;Potato Chips;Cheese & Onion;Multipack;150;g;12;2.33;90;Potato Chips Fryer Line;Co-manufacturer;0.7042;1.79;2021-05-03;Active
+PRD-0356;Walkers Prawn Cocktail 25g Bag;BRD-021;Convenient Foods;Potato Chips;Prawn Cocktail;Bag;25;g;48;1.93;90;Potato Chips Fryer Line;Co-manufacturer;0.1075;0.24;2014-09-18;Active
+PRD-0357;Walkers Prawn Cocktail 50g Bag;BRD-021;Convenient Foods;Potato Chips;Prawn Cocktail;Bag;50;g;40;2.52;90;Potato Chips Fryer Line;Co-manufacturer;0.1906;0.44;2025-08-23;New Launch
+PRD-0358;Walkers Prawn Cocktail 70g Bag;BRD-021;Convenient Foods;Potato Chips;Prawn Cocktail;Bag;70;g;24;2.04;90;Potato Chips Fryer Line;Co-manufacturer;0.2721;0.57;2024-07-24;Active
+PRD-0359;Walkers Prawn Cocktail 225g Bag;BRD-021;Convenient Foods;Potato Chips;Prawn Cocktail;Bag;225;g;12;3.02;90;Potato Chips Fryer Line;Co-manufacturer;0.8141;1.8;2024-01-13;Active
+PRD-0360;Walkers Prawn Cocktail 6x25g Multipack;BRD-021;Convenient Foods;Potato Chips;Prawn Cocktail;Multipack;150;g;12;2.13;90;Potato Chips Fryer Line;In-house;0.6666;1.52;2019-10-31;Active
+PRD-0361;Walkers Ready Salted 25g Bag;BRD-021;Convenient Foods;Potato Chips;Ready Salted;Bag;25;g;48;1.88;90;Potato Chips Fryer Line;Co-manufacturer;0.095;0.21;2017-07-03;Active
+PRD-0362;Walkers Ready Salted 50g Bag;BRD-021;Convenient Foods;Potato Chips;Ready Salted;Bag;50;g;40;2.63;90;Potato Chips Fryer Line;Co-manufacturer;0.1656;0.32;2025-04-26;New Launch
+PRD-0363;Walkers Ready Salted 70g Bag;BRD-021;Convenient Foods;Potato Chips;Ready Salted;Bag;70;g;24;2.2;90;Potato Chips Fryer Line;Co-manufacturer;0.237;0.47;2020-11-15;Active
+PRD-0364;Walkers Ready Salted 150g Bag;BRD-021;Convenient Foods;Potato Chips;Ready Salted;Bag;150;g;15;2.72;90;Potato Chips Fryer Line;In-house;0.4748;0.97;2010-01-22;Active
+PRD-0365;Walkers Ready Salted 6x25g Multipack;BRD-021;Convenient Foods;Potato Chips;Ready Salted;Multipack;150;g;12;2.3;90;Potato Chips Fryer Line;Co-manufacturer;0.5914;1.23;2016-03-25;Active
+PRD-0366;Walkers Roast Chicken 25g Bag;BRD-021;Convenient Foods;Potato Chips;Roast Chicken;Bag;25;g;48;1.83;90;Potato Chips Fryer Line;Co-manufacturer;0.12;0.28;2022-04-22;Active
+PRD-0367;Walkers Roast Chicken 50g Bag;BRD-021;Convenient Foods;Potato Chips;Roast Chicken;Bag;50;g;40;2.55;90;Potato Chips Fryer Line;Co-manufacturer;0.2156;0.46;2012-09-29;Active
+PRD-0368;Walkers Roast Chicken 70g Bag;BRD-021;Convenient Foods;Potato Chips;Roast Chicken;Bag;70;g;24;2.24;90;Potato Chips Fryer Line;Co-manufacturer;0.3071;0.62;2019-05-23;Active
+PRD-0369;Walkers Roast Chicken 150g Bag;BRD-021;Convenient Foods;Potato Chips;Roast Chicken;Bag;150;g;15;2.69;90;Potato Chips Fryer Line;Co-manufacturer;0.625;1.33;2017-09-12;Active
+PRD-0370;Walkers Roast Chicken 225g Bag;BRD-021;Convenient Foods;Potato Chips;Roast Chicken;Bag;225;g;12;3.21;90;Potato Chips Fryer Line;Co-manufacturer;0.9266;2.13;2013-11-29;Active
+PRD-0371;Walkers Roast Chicken 6x25g Multipack;BRD-021;Convenient Foods;Potato Chips;Roast Chicken;Multipack;150;g;12;2.22;90;Potato Chips Fryer Line;Co-manufacturer;0.7416;1.79;2012-02-21;Active
+PRD-0372;Walkers Salt & Vinegar 25g Bag;BRD-021;Convenient Foods;Potato Chips;Salt & Vinegar;Bag;25;g;48;1.71;90;Potato Chips Fryer Line;Co-manufacturer;0.1105;0.26;2015-12-10;Active
+PRD-0373;Walkers Salt & Vinegar 40g Bag;BRD-021;Convenient Foods;Potato Chips;Salt & Vinegar;Bag;40;g;40;2.06;90;Potato Chips Fryer Line;Co-manufacturer;0.1634;0.41;2012-11-26;Active
+PRD-0374;Walkers Salt & Vinegar 50g Bag;BRD-021;Convenient Foods;Potato Chips;Salt & Vinegar;Bag;50;g;40;2.66;90;Potato Chips Fryer Line;Co-manufacturer;0.1965;0.44;2020-03-31;Active
+PRD-0375;Walkers Salt & Vinegar 150g Bag;BRD-021;Convenient Foods;Potato Chips;Salt & Vinegar;Bag;150;g;15;2.6;90;Potato Chips Fryer Line;Co-manufacturer;0.5677;1.36;2018-11-19;Active
+PRD-0376;Walkers Salt & Vinegar 225g Bag;BRD-021;Convenient Foods;Potato Chips;Salt & Vinegar;Bag;225;g;12;3.21;90;Potato Chips Fryer Line;Co-manufacturer;0.8406;1.94;2012-06-12;Active
+PRD-0377;Walkers Salt & Vinegar 6x25g Multipack;BRD-021;Convenient Foods;Potato Chips;Salt & Vinegar;Multipack;150;g;12;2.37;90;Potato Chips Fryer Line;Co-manufacturer;0.6843;1.54;2013-04-27;Active
+PRD-0378;Walkers Smoky Bacon 25g Bag;BRD-021;Convenient Foods;Potato Chips;Smoky Bacon;Bag;25;g;48;1.88;90;Potato Chips Fryer Line;Co-manufacturer;0.1196;0.3;2015-04-03;Active
+PRD-0379;Walkers Smoky Bacon 40g Bag;BRD-021;Convenient Foods;Potato Chips;Smoky Bacon;Bag;40;g;40;2.07;90;Potato Chips Fryer Line;Co-manufacturer;0.178;0.42;2025-06-25;New Launch
+PRD-0380;Walkers Smoky Bacon 50g Bag;BRD-021;Convenient Foods;Potato Chips;Smoky Bacon;Bag;50;g;40;2.58;90;Potato Chips Fryer Line;Co-manufacturer;0.2147;0.53;2013-06-20;Active
+PRD-0381;Walkers Smoky Bacon 150g Bag;BRD-021;Convenient Foods;Potato Chips;Smoky Bacon;Bag;150;g;15;2.83;90;Potato Chips Fryer Line;Co-manufacturer;0.6221;1.23;2019-01-03;Active
+PRD-0382;Walkers Smoky Bacon 225g Bag;BRD-021;Convenient Foods;Potato Chips;Smoky Bacon;Bag;225;g;12;3.08;90;Potato Chips Fryer Line;Co-manufacturer;0.9223;1.88;2019-04-28;Active
+PRD-0383;Sabritas Adobadas 40g Bag;BRD-022;Convenient Foods;Potato Chips;Adobadas;Bag;40;g;40;2.16;90;Potato Chips Fryer Line;Co-manufacturer;0.1782;0.44;2010-01-01;Active
+PRD-0384;Sabritas Adobadas 50g Bag;BRD-022;Convenient Foods;Potato Chips;Adobadas;Bag;50;g;40;2.62;90;Potato Chips Fryer Line;Co-manufacturer;0.215;0.5;2014-06-11;Active
+PRD-0385;Sabritas Adobadas 70g Bag;BRD-022;Convenient Foods;Potato Chips;Adobadas;Bag;70;g;24;2.3;90;Potato Chips Fryer Line;Co-manufacturer;0.3063;0.69;2019-10-06;Active
+PRD-0386;Sabritas Adobadas 225g Bag;BRD-022;Convenient Foods;Potato Chips;Adobadas;Bag;225;g;12;3.02;90;Potato Chips Fryer Line;Co-manufacturer;0.9238;1.78;2010-07-27;Active
+PRD-0387;Sabritas Flamin' Hot 25g Bag;BRD-022;Convenient Foods;Potato Chips;Flamin' Hot;Bag;25;g;48;1.83;90;Potato Chips Fryer Line;Co-manufacturer;0.115;0.29;2019-09-11;Active
+PRD-0388;Sabritas Flamin' Hot 40g Bag;BRD-022;Convenient Foods;Potato Chips;Flamin' Hot;Bag;40;g;40;2.22;90;Potato Chips Fryer Line;Co-manufacturer;0.1706;0.39;2023-01-01;Active
+PRD-0389;Sabritas Flamin' Hot 70g Bag;BRD-022;Convenient Foods;Potato Chips;Flamin' Hot;Bag;70;g;24;2.08;90;Potato Chips Fryer Line;Co-manufacturer;0.293;0.75;2023-02-05;Active
+PRD-0390;Sabritas Flamin' Hot 6x25g Multipack;BRD-022;Convenient Foods;Potato Chips;Flamin' Hot;Multipack;150;g;12;2.26;90;Potato Chips Fryer Line;Co-manufacturer;0.7113;1.77;2020-01-08;Active
+PRD-0391;Sabritas Habanero 25g Bag;BRD-022;Convenient Foods;Potato Chips;Habanero;Bag;25;g;48;1.77;90;Potato Chips Fryer Line;Co-manufacturer;0.1079;0.25;2011-08-31;Active
+PRD-0392;Sabritas Habanero 50g Bag;BRD-022;Convenient Foods;Potato Chips;Habanero;Bag;50;g;40;2.57;90;Potato Chips Fryer Line;Co-manufacturer;0.1914;0.38;2019-01-02;Active
+PRD-0393;Sabritas Habanero 70g Bag;BRD-022;Convenient Foods;Potato Chips;Habanero;Bag;70;g;24;2.14;90;Potato Chips Fryer Line;Co-manufacturer;0.2732;0.63;2018-03-06;Active
+PRD-0394;Sabritas Habanero 150g Bag;BRD-022;Convenient Foods;Potato Chips;Habanero;Bag;150;g;15;2.78;90;Potato Chips Fryer Line;Co-manufacturer;0.5523;1.37;2022-02-03;Active
+PRD-0395;Sabritas Habanero 225g Bag;BRD-022;Convenient Foods;Potato Chips;Habanero;Bag;225;g;12;3.0;90;Potato Chips Fryer Line;Co-manufacturer;0.8175;1.91;2015-12-12;Active
+PRD-0396;Sabritas Habanero 6x25g Multipack;BRD-022;Convenient Foods;Potato Chips;Habanero;Multipack;150;g;12;2.35;90;Potato Chips Fryer Line;In-house;0.6689;1.67;2014-12-24;Active
+PRD-0397;Sabritas Limon 25g Bag;BRD-022;Convenient Foods;Potato Chips;Limon;Bag;25;g;48;1.71;90;Potato Chips Fryer Line;Co-manufacturer;0.1097;0.25;2014-11-29;Active
+PRD-0398;Sabritas Limon 50g Bag;BRD-022;Convenient Foods;Potato Chips;Limon;Bag;50;g;40;2.41;90;Potato Chips Fryer Line;Co-manufacturer;0.195;0.4;2018-08-12;Active
+PRD-0399;Sabritas Limon 6x25g Multipack;BRD-022;Convenient Foods;Potato Chips;Limon;Multipack;150;g;12;2.19;90;Potato Chips Fryer Line;Co-manufacturer;0.6798;1.71;2020-04-25;Active
+PRD-0400;Sabritas Original 50g Bag;BRD-022;Convenient Foods;Potato Chips;Original;Bag;50;g;40;2.47;90;Potato Chips Fryer Line;Co-manufacturer;0.1656;0.36;2014-08-21;Active
+PRD-0401;Sabritas Original 150g Bag;BRD-022;Convenient Foods;Potato Chips;Original;Bag;150;g;15;2.75;90;Potato Chips Fryer Line;Co-manufacturer;0.4748;0.96;2020-09-04;Active
+PRD-0402;Sabritas Original 225g Bag;BRD-022;Convenient Foods;Potato Chips;Original;Bag;225;g;12;3.28;90;Potato Chips Fryer Line;Co-manufacturer;0.7013;1.66;2016-09-01;Active
+PRD-0403;Sabritas Original 6x25g Multipack;BRD-022;Convenient Foods;Potato Chips;Original;Multipack;150;g;12;2.26;90;Potato Chips Fryer Line;Co-manufacturer;0.5914;1.34;2018-12-08;Active
+PRD-0404;Chipsy Cheese 25g Bag;BRD-023;Convenient Foods;Potato Chips;Cheese;Bag;25;g;48;1.86;90;Potato Chips Fryer Line;Co-manufacturer;0.1159;0.26;2011-05-22;Discontinued
+PRD-0405;Chipsy Cheese 50g Bag;BRD-023;Convenient Foods;Potato Chips;Cheese;Bag;50;g;40;2.61;90;Potato Chips Fryer Line;Co-manufacturer;0.2074;0.52;2021-07-13;Active
+PRD-0406;Chipsy Cheese 225g Bag;BRD-023;Convenient Foods;Potato Chips;Cheese;Bag;225;g;12;3.08;90;Potato Chips Fryer Line;Co-manufacturer;0.8896;1.79;2025-05-09;New Launch
+PRD-0407;Chipsy Cheese 6x25g Multipack;BRD-023;Convenient Foods;Potato Chips;Cheese;Multipack;150;g;12;2.34;90;Potato Chips Fryer Line;Co-manufacturer;0.717;1.46;2011-01-15;Active
+PRD-0408;Chipsy Chili & Lemon 25g Bag;BRD-023;Convenient Foods;Potato Chips;Chili & Lemon;Bag;25;g;48;1.89;90;Potato Chips Fryer Line;Co-manufacturer;0.1247;0.26;2024-03-07;Active
+PRD-0409;Chipsy Chili & Lemon 40g Bag;BRD-023;Convenient Foods;Potato Chips;Chili & Lemon;Bag;40;g;40;2.27;90;Potato Chips Fryer Line;In-house;0.1862;0.4;2019-08-13;Active
+PRD-0410;Chipsy Chili & Lemon 50g Bag;BRD-023;Convenient Foods;Potato Chips;Chili & Lemon;Bag;50;g;40;2.5;90;Potato Chips Fryer Line;Co-manufacturer;0.2249;0.54;2021-12-31;Active
+PRD-0411;Chipsy Chili & Lemon 70g Bag;BRD-023;Convenient Foods;Potato Chips;Chili & Lemon;Bag;70;g;24;2.13;90;Potato Chips Fryer Line;Co-manufacturer;0.3201;0.69;2013-03-13;Active
+PRD-0412;Chipsy Chili & Lemon 6x25g Multipack;BRD-023;Convenient Foods;Potato Chips;Chili & Lemon;Multipack;150;g;12;2.18;90;Potato Chips Fryer Line;Co-manufacturer;0.7695;1.99;2017-01-27;Active
+PRD-0413;Chipsy Kebab 25g Bag;BRD-023;Convenient Foods;Potato Chips;Kebab;Bag;25;g;48;1.82;90;Potato Chips Fryer Line;Co-manufacturer;0.1185;0.29;2019-01-25;Active
+PRD-0414;Chipsy Kebab 40g Bag;BRD-023;Convenient Foods;Potato Chips;Kebab;Bag;40;g;40;2.16;90;Potato Chips Fryer Line;Co-manufacturer;0.1763;0.35;2023-09-30;Active
+PRD-0415;Chipsy Kebab 50g Bag;BRD-023;Convenient Foods;Potato Chips;Kebab;Bag;50;g;40;2.45;90;Potato Chips Fryer Line;Co-manufacturer;0.2126;0.52;2021-11-02;Active
+PRD-0416;Chipsy Kebab 70g Bag;BRD-023;Convenient Foods;Potato Chips;Kebab;Bag;70;g;24;2.21;90;Potato Chips Fryer Line;Co-manufacturer;0.3029;0.59;2011-11-23;Active
+PRD-0417;Chipsy Kebab 150g Bag;BRD-023;Convenient Foods;Potato Chips;Kebab;Bag;150;g;15;2.64;90;Potato Chips Fryer Line;Co-manufacturer;0.6159;1.47;2019-05-25;Discontinued
+PRD-0418;Chipsy Kebab 225g Bag;BRD-023;Convenient Foods;Potato Chips;Kebab;Bag;225;g;12;3.23;90;Potato Chips Fryer Line;Co-manufacturer;0.913;2.31;2020-03-18;Active
+PRD-0419;Chipsy Kebab 6x25g Multipack;BRD-023;Convenient Foods;Potato Chips;Kebab;Multipack;150;g;12;2.13;90;Potato Chips Fryer Line;Co-manufacturer;0.7325;1.48;2023-09-19;Active
+PRD-0420;Chipsy Salt 25g Bag;BRD-023;Convenient Foods;Potato Chips;Salt;Bag;25;g;48;1.85;90;Potato Chips Fryer Line;Co-manufacturer;0.1;0.21;2023-04-03;Active
+PRD-0421;Chipsy Salt 40g Bag;BRD-023;Convenient Foods;Potato Chips;Salt;Bag;40;g;40;2.23;90;Potato Chips Fryer Line;In-house;0.1467;0.36;2022-11-12;Active
+PRD-0422;Chipsy Salt 50g Bag;BRD-023;Convenient Foods;Potato Chips;Salt;Bag;50;g;40;2.64;90;Potato Chips Fryer Line;Co-manufacturer;0.1756;0.35;2022-09-07;Active
+PRD-0423;Chipsy Salt 70g Bag;BRD-023;Convenient Foods;Potato Chips;Salt;Bag;70;g;24;2.12;90;Potato Chips Fryer Line;Co-manufacturer;0.251;0.51;2011-08-01;Active
+PRD-0424;Chipsy Salt 150g Bag;BRD-023;Convenient Foods;Potato Chips;Salt;Bag;150;g;15;2.6;90;Potato Chips Fryer Line;Co-manufacturer;0.5048;1.3;2019-10-01;Active
+PRD-0425;Chipsy Salt 225g Bag;BRD-023;Convenient Foods;Potato Chips;Salt;Bag;225;g;12;3.22;90;Potato Chips Fryer Line;Co-manufacturer;0.7463;1.65;2012-07-28;Active
+PRD-0426;Chipsy Shatta 25g Bag;BRD-023;Convenient Foods;Potato Chips;Shatta;Bag;25;g;48;1.77;90;Potato Chips Fryer Line;Co-manufacturer;0.1259;0.27;2018-11-24;Discontinued
+PRD-0427;Chipsy Shatta 40g Bag;BRD-023;Convenient Foods;Potato Chips;Shatta;Bag;40;g;40;2.3;90;Potato Chips Fryer Line;Co-manufacturer;0.1881;0.44;2023-02-22;Active
+PRD-0428;Chipsy Shatta 225g Bag;BRD-023;Convenient Foods;Potato Chips;Shatta;Bag;225;g;12;3.03;90;Potato Chips Fryer Line;Co-manufacturer;0.9791;2.02;2014-01-18;Active
+PRD-0429;Chipsy Tomato 40g Bag;BRD-023;Convenient Foods;Potato Chips;Tomato;Bag;40;g;40;2.31;90;Potato Chips Fryer Line;Co-manufacturer;0.1813;0.46;2024-07-15;Active
+PRD-0430;Chipsy Tomato 50g Bag;BRD-023;Convenient Foods;Potato Chips;Tomato;Bag;50;g;40;2.7;90;Potato Chips Fryer Line;Co-manufacturer;0.2189;0.51;2014-04-07;Active
+PRD-0431;Chipsy Tomato 150g Bag;BRD-023;Convenient Foods;Potato Chips;Tomato;Bag;150;g;15;2.73;90;Potato Chips Fryer Line;Co-manufacturer;0.6348;1.51;2023-11-21;Active
+PRD-0432;Chipsy Tomato 6x25g Multipack;BRD-023;Convenient Foods;Potato Chips;Tomato;Multipack;150;g;12;2.37;90;Potato Chips Fryer Line;Co-manufacturer;0.7514;1.43;2024-09-07;Active
+PRD-0433;Kurkure Chilli Chatka 30g Bag;BRD-024;Convenient Foods;Extruded Snacks;Chilli Chatka;Bag;30;g;48;2.11;150;Extruded & Popped Snacks Line;Co-manufacturer;0.0903;0.18;2022-11-19;Active
+PRD-0434;Kurkure Chilli Chatka 190g Bag;BRD-024;Convenient Foods;Extruded Snacks;Chilli Chatka;Bag;190;g;12;2.62;150;Extruded & Popped Snacks Line;Co-manufacturer;0.4926;1.21;2016-11-28;Active
+PRD-0435;Kurkure Masala Munch 30g Bag;BRD-024;Convenient Foods;Extruded Snacks;Masala Munch;Bag;30;g;48;1.94;150;Extruded & Popped Snacks Line;Co-manufacturer;0.0874;0.18;2010-04-09;Active
+PRD-0436;Kurkure Masala Munch 55g Bag;BRD-024;Convenient Foods;Extruded Snacks;Masala Munch;Bag;55;g;40;2.76;150;Extruded & Popped Snacks Line;In-house;0.1431;0.34;2011-10-06;Active
+PRD-0437;Kurkure Masala Munch 90g Bag;BRD-024;Convenient Foods;Extruded Snacks;Masala Munch;Bag;90;g;24;2.67;150;Extruded & Popped Snacks Line;Co-manufacturer;0.2278;0.54;2012-04-12;Active
+PRD-0438;Kurkure Masala Munch 190g Bag;BRD-024;Convenient Foods;Extruded Snacks;Masala Munch;Bag;190;g;12;2.79;150;Extruded & Popped Snacks Line;In-house;0.4743;1.06;2011-06-25;Active
+PRD-0439;Kurkure Solid Masti 30g Bag;BRD-024;Convenient Foods;Extruded Snacks;Solid Masti;Bag;30;g;48;1.92;150;Extruded & Popped Snacks Line;In-house;0.0933;0.21;2014-12-31;Active
+PRD-0440;Kurkure Solid Masti 55g Bag;BRD-024;Convenient Foods;Extruded Snacks;Solid Masti;Bag;55;g;40;2.73;150;Extruded & Popped Snacks Line;Co-manufacturer;0.1539;0.3;2011-04-05;Active
+PRD-0441;Kurkure Solid Masti 190g Bag;BRD-024;Convenient Foods;Extruded Snacks;Solid Masti;Bag;190;g;12;2.79;150;Extruded & Popped Snacks Line;Co-manufacturer;0.5116;1.18;2016-12-20;Active
+PRD-0442;Smith's Cheese & Onion 40g Bag;BRD-025;Convenient Foods;Potato Chips;Cheese & Onion;Bag;40;g;40;2.07;90;Potato Chips Fryer Line;Co-manufacturer;0.1757;0.39;2012-08-22;Active
+PRD-0443;Smith's Cheese & Onion 50g Bag;BRD-025;Convenient Foods;Potato Chips;Cheese & Onion;Bag;50;g;40;2.65;90;Potato Chips Fryer Line;Co-manufacturer;0.2119;0.44;2022-01-02;Active
+PRD-0444;Smith's Cheese & Onion 150g Bag;BRD-025;Convenient Foods;Potato Chips;Cheese & Onion;Bag;150;g;15;2.68;90;Potato Chips Fryer Line;Co-manufacturer;0.6138;1.23;2023-04-10;Active
+PRD-0445;Smith's Cheese & Onion 225g Bag;BRD-025;Convenient Foods;Potato Chips;Cheese & Onion;Bag;225;g;12;3.01;90;Potato Chips Fryer Line;Co-manufacturer;0.9098;1.96;2023-06-21;Active
+PRD-0446;Smith's Cheese & Onion 6x25g Multipack;BRD-025;Convenient Foods;Potato Chips;Cheese & Onion;Multipack;150;g;12;2.39;90;Potato Chips Fryer Line;Co-manufacturer;0.7304;1.73;2021-04-14;Active
+PRD-0447;Smith's Chicken 25g Bag;BRD-025;Convenient Foods;Potato Chips;Chicken;Bag;25;g;48;1.74;90;Potato Chips Fryer Line;Co-manufacturer;0.114;0.25;2014-08-17;Active
+PRD-0448;Smith's Chicken 40g Bag;BRD-025;Convenient Foods;Potato Chips;Chicken;Bag;40;g;40;2.02;90;Potato Chips Fryer Line;Co-manufacturer;0.169;0.32;2016-12-22;Active
+PRD-0449;Smith's Chicken 70g Bag;BRD-025;Convenient Foods;Potato Chips;Chicken;Bag;70;g;24;2.21;90;Potato Chips Fryer Line;Co-manufacturer;0.2902;0.67;2017-12-20;Active
+PRD-0450;Smith's Chicken 225g Bag;BRD-025;Convenient Foods;Potato Chips;Chicken;Bag;225;g;12;3.09;90;Potato Chips Fryer Line;Co-manufacturer;0.8721;1.77;2019-05-17;Active
+PRD-0451;Smith's Chicken 6x25g Multipack;BRD-025;Convenient Foods;Potato Chips;Chicken;Multipack;150;g;12;2.39;90;Potato Chips Fryer Line;Co-manufacturer;0.7053;1.43;2014-09-17;Active
+PRD-0452;Smith's Original 25g Bag;BRD-025;Convenient Foods;Potato Chips;Original;Bag;25;g;48;1.86;90;Potato Chips Fryer Line;Co-manufacturer;0.0994;0.23;2011-08-20;Discontinued
+PRD-0453;Smith's Original 70g Bag;BRD-025;Convenient Foods;Potato Chips;Original;Bag;70;g;24;2.27;90;Potato Chips Fryer Line;Co-manufacturer;0.2493;0.52;2025-06-13;New Launch
+PRD-0454;Smith's Original 150g Bag;BRD-025;Convenient Foods;Potato Chips;Original;Bag;150;g;15;2.71;90;Potato Chips Fryer Line;In-house;0.5011;1.2;2012-11-20;Active
+PRD-0455;Smith's Original 6x25g Multipack;BRD-025;Convenient Foods;Potato Chips;Original;Multipack;150;g;12;2.15;90;Potato Chips Fryer Line;Co-manufacturer;0.6177;1.43;2023-06-29;Active
+PRD-0456;Smith's Salt & Vinegar 40g Bag;BRD-025;Convenient Foods;Potato Chips;Salt & Vinegar;Bag;40;g;40;2.24;90;Potato Chips Fryer Line;Co-manufacturer;0.1704;0.42;2016-03-06;Active
+PRD-0457;Smith's Salt & Vinegar 50g Bag;BRD-025;Convenient Foods;Potato Chips;Salt & Vinegar;Bag;50;g;40;2.59;90;Potato Chips Fryer Line;Co-manufacturer;0.2053;0.45;2018-01-05;Discontinued
+PRD-0458;Smith's Salt & Vinegar 150g Bag;BRD-025;Convenient Foods;Potato Chips;Salt & Vinegar;Bag;150;g;15;2.71;90;Potato Chips Fryer Line;Co-manufacturer;0.5939;1.35;2025-05-20;New Launch
+PRD-0459;Smith's Salt & Vinegar 225g Bag;BRD-025;Convenient Foods;Potato Chips;Salt & Vinegar;Bag;225;g;12;3.23;90;Potato Chips Fryer Line;Co-manufacturer;0.88;1.82;2020-09-21;Active
+PRD-0460;Smith's Salt & Vinegar 6x25g Multipack;BRD-025;Convenient Foods;Potato Chips;Salt & Vinegar;Multipack;150;g;12;2.3;90;Potato Chips Fryer Line;Co-manufacturer;0.7106;1.61;2018-02-05;Active
+PRD-0461;Smith's Sour Cream & Chives 25g Bag;BRD-025;Convenient Foods;Potato Chips;Sour Cream & Chives;Bag;25;g;48;1.88;90;Potato Chips Fryer Line;Co-manufacturer;0.1191;0.27;2021-12-22;Active
+PRD-0462;Smith's Sour Cream & Chives 40g Bag;BRD-025;Convenient Foods;Potato Chips;Sour Cream & Chives;Bag;40;g;40;2.22;90;Potato Chips Fryer Line;In-house;0.1772;0.34;2017-01-04;Active
+PRD-0463;Smith's Sour Cream & Chives 50g Bag;BRD-025;Convenient Foods;Potato Chips;Sour Cream & Chives;Bag;50;g;40;2.57;90;Potato Chips Fryer Line;Co-manufacturer;0.2138;0.55;2023-12-11;Active
+PRD-0464;Smith's Sour Cream & Chives 70g Bag;BRD-025;Convenient Foods;Potato Chips;Sour Cream & Chives;Bag;70;g;24;2.1;90;Potato Chips Fryer Line;Co-manufacturer;0.3045;0.77;2017-05-23;Active
+PRD-0465;Smith's Sour Cream & Chives 6x25g Multipack;BRD-025;Convenient Foods;Potato Chips;Sour Cream & Chives;Multipack;150;g;12;2.1;90;Potato Chips Fryer Line;Co-manufacturer;0.7361;1.54;2018-08-28;Active
+PRD-0466;Simba Chakalaka 25g Bag;BRD-026;Convenient Foods;Potato Chips;Chakalaka;Bag;25;g;48;1.81;90;Potato Chips Fryer Line;Co-manufacturer;0.1235;0.3;2013-02-27;Active
+PRD-0467;Simba Chakalaka 40g Bag;BRD-026;Convenient Foods;Potato Chips;Chakalaka;Bag;40;g;40;2.12;90;Potato Chips Fryer Line;Co-manufacturer;0.1843;0.43;2012-05-19;Active
+PRD-0468;Simba Chakalaka 50g Bag;BRD-026;Convenient Foods;Potato Chips;Chakalaka;Bag;50;g;40;2.67;90;Potato Chips Fryer Line;Co-manufacturer;0.2225;0.52;2017-06-08;Active
+PRD-0469;Simba Chakalaka 70g Bag;BRD-026;Convenient Foods;Potato Chips;Chakalaka;Bag;70;g;24;2.27;90;Potato Chips Fryer Line;Co-manufacturer;0.3168;0.61;2021-09-15;Active
+PRD-0470;Simba Chakalaka 6x25g Multipack;BRD-026;Convenient Foods;Potato Chips;Chakalaka;Multipack;150;g;12;2.34;90;Potato Chips Fryer Line;Co-manufacturer;0.7623;1.63;2022-12-22;Active
+PRD-0471;Simba Cheese & Onion 25g Bag;BRD-026;Convenient Foods;Potato Chips;Cheese & Onion;Bag;25;g;48;1.93;90;Potato Chips Fryer Line;Co-manufacturer;0.1188;0.3;2016-11-26;Active
+PRD-0472;Simba Cheese & Onion 40g Bag;BRD-026;Convenient Foods;Potato Chips;Cheese & Onion;Bag;40;g;40;2.03;90;Potato Chips Fryer Line;Co-manufacturer;0.1767;0.39;2021-08-09;Active
+PRD-0473;Simba Cheese & Onion 70g Bag;BRD-026;Convenient Foods;Potato Chips;Cheese & Onion;Bag;70;g;24;2.23;90;Potato Chips Fryer Line;Co-manufacturer;0.3036;0.63;2012-01-08;Active
+PRD-0474;Simba Cheese & Onion 150g Bag;BRD-026;Convenient Foods;Potato Chips;Cheese & Onion;Bag;150;g;15;2.85;90;Potato Chips Fryer Line;Co-manufacturer;0.6176;1.2;2025-06-16;New Launch
+PRD-0475;Simba Salt & Vinegar 40g Bag;BRD-026;Convenient Foods;Potato Chips;Salt & Vinegar;Bag;40;g;40;2.12;90;Potato Chips Fryer Line;Co-manufacturer;0.1714;0.34;2018-07-08;Active
+PRD-0476;Simba Salt & Vinegar 50g Bag;BRD-026;Convenient Foods;Potato Chips;Salt & Vinegar;Bag;50;g;40;2.55;90;Potato Chips Fryer Line;Co-manufacturer;0.2065;0.4;2015-02-10;Active
+PRD-0477;Simba Salt & Vinegar 70g Bag;BRD-026;Convenient Foods;Potato Chips;Salt & Vinegar;Bag;70;g;24;2.19;90;Potato Chips Fryer Line;Co-manufacturer;0.2944;0.58;2022-05-25;Active
+PRD-0478;Simba Smoked Beef 50g Bag;BRD-026;Convenient Foods;Potato Chips;Smoked Beef;Bag;50;g;40;2.68;90;Potato Chips Fryer Line;Co-manufacturer;0.2154;0.55;2019-09-11;Active
+PRD-0479;Simba Smoked Beef 150g Bag;BRD-026;Convenient Foods;Potato Chips;Smoked Beef;Bag;150;g;15;2.64;90;Potato Chips Fryer Line;Co-manufacturer;0.6242;1.46;2018-08-21;Active
+PRD-0480;Simba Tomato Sauce 40g Bag;BRD-026;Convenient Foods;Potato Chips;Tomato Sauce;Bag;40;g;40;2.27;90;Potato Chips Fryer Line;Co-manufacturer;0.17;0.44;2022-10-04;Active
+PRD-0481;Simba Tomato Sauce 50g Bag;BRD-026;Convenient Foods;Potato Chips;Tomato Sauce;Bag;50;g;40;2.54;90;Potato Chips Fryer Line;Co-manufacturer;0.2048;0.52;2021-06-18;Active
+PRD-0482;Simba Tomato Sauce 150g Bag;BRD-026;Convenient Foods;Potato Chips;Tomato Sauce;Bag;150;g;15;2.67;90;Potato Chips Fryer Line;Co-manufacturer;0.5924;1.47;2020-03-06;Active
+PRD-0483;Quaker Instant Oats Maple & Brown Sugar 430g Box;BRD-027;Convenient Foods;Oats;Instant Oats Maple & Brown Sugar;Box;430;g;12;5.74;450;Dry Foods Milling & Packing Line;Co-manufacturer;0.8976;2.03;2014-08-31;Active
+PRD-0484;Quaker Oats Honey & Almond 500g Bag;BRD-027;Convenient Foods;Oats;Oats Honey & Almond;Bag;500;g;12;6.59;450;Dry Foods Milling & Packing Line;In-house;0.9514;2.46;2020-10-17;Active
+PRD-0485;Quaker Quick Oats 500g Bag;BRD-027;Convenient Foods;Oats;Quick Oats;Bag;500;g;12;6.45;450;Dry Foods Milling & Packing Line;In-house;0.4924;0.98;2010-05-04;Active
+PRD-0486;Quaker Quick Oats 1kg Bag;BRD-027;Convenient Foods;Oats;Quick Oats;Bag;1000;g;10;10.51;450;Dry Foods Milling & Packing Line;Co-manufacturer;0.8991;1.75;2021-08-21;Active
+PRD-0487;Quaker Rolled Oats 500g Bag;BRD-027;Convenient Foods;Oats;Rolled Oats;Bag;500;g;12;6.32;450;Dry Foods Milling & Packing Line;In-house;0.4924;1.19;2012-11-09;Active
+PRD-0488;Quaker Rolled Oats 1kg Canister;BRD-027;Convenient Foods;Oats;Rolled Oats;Canister;1000;g;12;12.4;450;Dry Foods Milling & Packing Line;In-house;1.2549;2.4;2018-11-04;Active
+PRD-0489;Quaker Steel Cut Oats 850g Canister;BRD-027;Convenient Foods;Oats;Steel Cut Oats;Canister;850;g;12;10.79;450;Dry Foods Milling & Packing Line;In-house;1.0917;2.56;2021-12-03;Active
+PRD-0490;Cap'n Crunch Crunch Berries 350g Box;BRD-028;Convenient Foods;Ready-to-Eat Cereal;Crunch Berries;Box;350;g;14;5.34;365;Cereal Extrusion & Packing Line;In-house;0.757;1.58;2010-10-23;Active
+PRD-0491;Cap'n Crunch Crunch Berries 510g Box;BRD-028;Convenient Foods;Ready-to-Eat Cereal;Crunch Berries;Box;510;g;12;6.59;365;Cereal Extrusion & Packing Line;Co-manufacturer;1.0131;2.35;2020-06-03;Discontinued
+PRD-0492;Cap'n Crunch Original 350g Box;BRD-028;Convenient Foods;Ready-to-Eat Cereal;Original;Box;350;g;14;5.38;365;Cereal Extrusion & Packing Line;In-house;0.639;1.34;2015-09-22;Active
+PRD-0493;Cap'n Crunch Original 510g Box;BRD-028;Convenient Foods;Ready-to-Eat Cereal;Original;Box;510;g;12;6.66;365;Cereal Extrusion & Packing Line;Co-manufacturer;0.8412;1.95;2013-09-18;Active
+PRD-0494;Cap'n Crunch Peanut Butter Crunch 350g Box;BRD-028;Convenient Foods;Ready-to-Eat Cereal;Peanut Butter Crunch;Box;350;g;14;5.47;365;Cereal Extrusion & Packing Line;Co-manufacturer;0.757;1.77;2013-05-17;Active
+PRD-0495;Rice-A-Roni Beef 195g Box;BRD-029;Convenient Foods;Rice & Pasta Sides;Beef;Box;195;g;12;2.88;365;Dry Foods Milling & Packing Line;Co-manufacturer;0.6591;1.42;2022-09-25;Active
+PRD-0496;Rice-A-Roni Chicken 195g Box;BRD-029;Convenient Foods;Rice & Pasta Sides;Chicken;Box;195;g;12;2.79;365;Dry Foods Milling & Packing Line;Co-manufacturer;0.673;1.46;2022-07-14;Active
+PRD-0497;Rice-A-Roni Spanish Rice 195g Box;BRD-029;Convenient Foods;Rice & Pasta Sides;Spanish Rice;Box;195;g;12;2.72;365;Dry Foods Milling & Packing Line;Co-manufacturer;0.672;1.37;2016-03-13;Active
+PRD-0498;Pearl Milling Company Buttermilk Pancake & Waffle Mix 907g Box;BRD-030;Convenient Foods;Pancake Mix;Buttermilk Pancake & Waffle Mix;Box;907;g;12;11.19;365;Dry Foods Milling & Packing Line;Co-manufacturer;1.1004;2.54;2025-04-14;New Launch
+PRD-0499;Pearl Milling Company Complete Pancake Mix 907g Box;BRD-030;Convenient Foods;Pancake Mix;Complete Pancake Mix;Box;907;g;12;11.27;365;Dry Foods Milling & Packing Line;Co-manufacturer;1.1004;2.71;2022-12-07;Active
+PRD-0500;Pearl Milling Company Original Pancake & Waffle Mix 907g Box;BRD-030;Convenient Foods;Pancake Mix;Original Pancake & Waffle Mix;Box;907;g;12;11.25;365;Dry Foods Milling & Packing Line;Co-manufacturer;0.9016;2.25;2023-03-02;Active

@@ -1,0 +1,301 @@
+Customer_ID;Customer_Name;Customer_Type;Sales_Channel;Country_ID;Region_ID;City_ID;Serving_Warehouse_ID;Customer_Tier;Credit_Limit_USD;Payment_Terms;Currency;Customer_Since;Customer_Status
+CUS-0001;Summit Hypermarket;Hypermarket;Modern Trade;CNT-001;REG-001;CIT-002;WH-002;Gold;194700;Net 30;USD;2013-06-24;Active
+CUS-0002;Bluebell Hypermarket;Hypermarket;Modern Trade;CNT-001;REG-001;CIT-001;WH-002;Gold;112300;Net 30;USD;2014-02-17;Active
+CUS-0003;Pioneer Supermarket;Supermarket;Modern Trade;CNT-001;REG-001;CIT-002;WH-002;Gold;168900;Net 45;USD;2013-02-18;Active
+CUS-0004;Brookfield Supermarket;Supermarket;Modern Trade;CNT-001;REG-001;CIT-002;WH-002;Silver;76000;Net 15;USD;2012-02-12;Active
+CUS-0005;Sunrise Supermarket;Supermarket;Modern Trade;CNT-001;REG-002;CIT-005;WH-002;Silver;51600;Net 15;USD;2005-06-14;Active
+CUS-0006;Northgate Convenience Stores;Convenience Store;Modern Trade;CNT-001;REG-002;CIT-005;WH-002;Bronze;16300;Cash on Delivery;USD;2020-06-29;Active
+CUS-0007;Summit Convenience Stores;Convenience Store;Modern Trade;CNT-001;REG-001;CIT-001;WH-002;Bronze;16600;Net 7;USD;2010-10-22;Active
+CUS-0008;Silverline Grocery;Traditional Grocery;Traditional Trade;CNT-001;REG-001;CIT-001;WH-002;Bronze;8200;Net 7;USD;2011-02-28;Active
+CUS-0009;Greenway Grocery;Traditional Grocery;Traditional Trade;CNT-001;REG-002;CIT-006;WH-002;Bronze;11800;Net 15;USD;2012-12-29;Active
+CUS-0010;Northgate Grocery;Traditional Grocery;Traditional Trade;CNT-001;REG-001;CIT-002;WH-002;Silver;31800;Net 15;USD;2017-05-04;Active
+CUS-0011;Riverside Wholesale & Distribution;Wholesaler / Distributor;Wholesale;CNT-001;REG-001;CIT-002;WH-001;Gold;102700;Net 30;USD;2012-06-20;Active
+CUS-0012;Northgate Wholesale & Distribution;Wholesaler / Distributor;Wholesale;CNT-001;REG-001;CIT-002;WH-002;Gold;277600;Net 30;USD;2015-01-24;Active
+CUS-0013;Harbour Foodservice Group;Foodservice;Foodservice;CNT-001;REG-002;CIT-004;WH-002;Bronze;13200;Cash on Delivery;USD;2008-11-25;Active
+CUS-0014;Evergreen Foodservice Group;Foodservice;Foodservice;CNT-001;REG-002;CIT-005;WH-002;Bronze;12600;Net 15;USD;2009-01-31;Active
+CUS-0015;Evergreen Online Grocery;E-commerce;E-commerce;CNT-001;REG-002;CIT-006;WH-002;Silver;72100;Net 15;USD;2008-12-12;Active
+CUS-0016;Maple Leaf Hypermarket;Hypermarket;Modern Trade;CNT-002;REG-004;CIT-010;WH-004;Gold;218500;Net 45;CAD;2010-01-18;Active
+CUS-0017;Pioneer Hypermarket;Hypermarket;Modern Trade;CNT-002;REG-003;CIT-007;WH-004;Gold;206900;Net 30;CAD;2008-04-04;Active
+CUS-0018;Riverside Supermarket;Supermarket;Modern Trade;CNT-002;REG-004;CIT-010;WH-004;Gold;260600;Net 30;CAD;2015-09-13;Active
+CUS-0019;Greenway Supermarket;Supermarket;Modern Trade;CNT-002;REG-004;CIT-012;WH-004;Gold;142700;Net 30;CAD;2023-10-07;On Credit Hold
+CUS-0020;Prairie Supermarket;Supermarket;Modern Trade;CNT-002;REG-004;CIT-010;WH-004;Silver;20000;Net 15;CAD;2019-05-31;Active
+CUS-0021;Harbour Convenience Stores;Convenience Store;Modern Trade;CNT-002;REG-004;CIT-010;WH-004;Silver;26400;Net 30;CAD;2017-03-25;Active
+CUS-0022;Oakwood Convenience Stores;Convenience Store;Modern Trade;CNT-002;REG-004;CIT-012;WH-004;Bronze;13300;Net 15;CAD;2007-10-01;On Credit Hold
+CUS-0023;Hilltop Grocery;Traditional Grocery;Traditional Trade;CNT-002;REG-003;CIT-009;WH-004;Silver;33500;Net 15;CAD;2013-07-07;Active
+CUS-0024;Pioneer Grocery;Traditional Grocery;Traditional Trade;CNT-002;REG-003;CIT-008;WH-004;Bronze;11000;Net 15;CAD;2008-05-05;Active
+CUS-0025;Sunrise Grocery;Traditional Grocery;Traditional Trade;CNT-002;REG-004;CIT-012;WH-004;Bronze;15800;Cash on Delivery;CAD;2018-10-23;Active
+CUS-0026;Northgate Wholesale & Distribution;Wholesaler / Distributor;Wholesale;CNT-002;REG-004;CIT-011;WH-003;Platinum;297600;Net 45;CAD;2011-06-29;Active
+CUS-0027;Silverline Wholesale & Distribution;Wholesaler / Distributor;Wholesale;CNT-002;REG-004;CIT-010;WH-003;Platinum;1124700;Net 45;CAD;2021-08-25;Active
+CUS-0028;Riverside Foodservice Group;Foodservice;Foodservice;CNT-002;REG-003;CIT-007;WH-004;Bronze;9300;Net 15;CAD;2015-11-16;Active
+CUS-0029;Lakeside Foodservice Group;Foodservice;Foodservice;CNT-002;REG-003;CIT-007;WH-004;Bronze;13500;Net 15;CAD;2019-01-21;Active
+CUS-0030;Oakwood Online Grocery;E-commerce;E-commerce;CNT-002;REG-004;CIT-012;WH-004;Gold;86500;Net 45;CAD;2007-12-11;Active
+CUS-0031;Hipermercados Rio Grande;Hypermarket;Modern Trade;CNT-003;REG-005;CIT-013;WH-006;Platinum;543100;Net 45;MXN;2022-04-02;Active
+CUS-0032;Hipermercados La Esperanza;Hypermarket;Modern Trade;CNT-003;REG-006;CIT-017;WH-006;Gold;197600;Net 45;MXN;2016-05-01;Active
+CUS-0033;Supermercados Don Pepe;Supermarket;Modern Trade;CNT-003;REG-005;CIT-013;WH-006;Silver;39700;Net 30;MXN;2011-10-17;Active
+CUS-0034;Supermercados La Estrella;Supermarket;Modern Trade;CNT-003;REG-005;CIT-014;WH-006;Silver;28600;Net 15;MXN;2013-12-16;Active
+CUS-0035;Supermercados El Puente;Supermarket;Modern Trade;CNT-003;REG-005;CIT-013;WH-006;Gold;115000;Net 30;MXN;2005-03-04;Active
+CUS-0036;Minimarket La Estrella;Convenience Store;Modern Trade;CNT-003;REG-006;CIT-017;WH-006;Bronze;13100;Net 15;MXN;2006-12-22;Active
+CUS-0037;Minimarket El Molino;Convenience Store;Modern Trade;CNT-003;REG-006;CIT-017;WH-006;Bronze;12500;Net 7;MXN;2018-04-09;Active
+CUS-0038;Abarrotes Las Palmas;Traditional Grocery;Traditional Trade;CNT-003;REG-006;CIT-016;WH-006;Bronze;3800;Cash on Delivery;MXN;2011-01-15;Active
+CUS-0039;Abarrotes El Sol;Traditional Grocery;Traditional Trade;CNT-003;REG-005;CIT-014;WH-006;Bronze;9800;Net 15;MXN;2022-04-06;Active
+CUS-0040;Abarrotes La Esperanza;Traditional Grocery;Traditional Trade;CNT-003;REG-005;CIT-015;WH-006;Silver;48300;Net 30;MXN;2006-01-09;Active
+CUS-0041;Distribuidora La Esperanza;Wholesaler / Distributor;Wholesale;CNT-003;REG-006;CIT-017;WH-005;Platinum;1084400;Net 60;MXN;2006-10-01;Active
+CUS-0042;Distribuidora La Estrella;Wholesaler / Distributor;Wholesale;CNT-003;REG-005;CIT-013;WH-006;Platinum;770500;Net 60;MXN;2017-07-28;Active
+CUS-0043;Restaurantes Dona Rosa;Foodservice;Foodservice;CNT-003;REG-006;CIT-017;WH-006;Silver;30300;Net 15;MXN;2006-01-19;Active
+CUS-0044;Restaurantes Los Andes;Foodservice;Foodservice;CNT-003;REG-006;CIT-017;WH-006;Bronze;13300;Net 15;MXN;2011-01-01;Active
+CUS-0045;Tienda Online Los Andes;E-commerce;E-commerce;CNT-003;REG-006;CIT-016;WH-006;Gold;125800;Net 45;MXN;2022-08-07;Active
+CUS-0046;Hipermercado Estrela;Hypermarket;Modern Trade;CNT-004;REG-007;CIT-019;WH-008;Gold;101100;Net 30;BRL;2011-02-01;Active
+CUS-0047;Hipermercado Ipe;Hypermarket;Modern Trade;CNT-004;REG-008;CIT-022;WH-008;Platinum;1084500;Net 60;BRL;2010-02-25;Active
+CUS-0048;Supermercados Estrela;Supermarket;Modern Trade;CNT-004;REG-007;CIT-020;WH-008;Gold;123000;Net 30;BRL;2018-04-14;Active
+CUS-0049;Supermercados Rio Claro;Supermarket;Modern Trade;CNT-004;REG-008;CIT-023;WH-008;Gold;87400;Net 30;BRL;2012-06-14;Active
+CUS-0050;Supermercados Sol Nascente;Supermarket;Modern Trade;CNT-004;REG-007;CIT-020;WH-008;Silver;31000;Net 15;BRL;2005-05-09;Active
+CUS-0051;Conveniencia Boa Vista;Convenience Store;Modern Trade;CNT-004;REG-008;CIT-023;WH-008;Bronze;11700;Net 7;BRL;2017-02-02;Active
+CUS-0052;Conveniencia Primavera;Convenience Store;Modern Trade;CNT-004;REG-008;CIT-022;WH-008;Silver;33300;Net 30;BRL;2016-07-23;Active
+CUS-0053;Mercearia Vila Nova;Traditional Grocery;Traditional Trade;CNT-004;REG-007;CIT-020;WH-008;Bronze;13800;Cash on Delivery;BRL;2011-07-13;Active
+CUS-0054;Mercearia Bom Preco;Traditional Grocery;Traditional Trade;CNT-004;REG-008;CIT-022;WH-008;Bronze;3600;Net 15;BRL;2022-06-05;Active
+CUS-0055;Mercearia Boa Vista;Traditional Grocery;Traditional Trade;CNT-004;REG-007;CIT-021;WH-008;Silver;42900;Net 15;BRL;2021-11-03;Active
+CUS-0056;Distribuidora Sol Nascente;Wholesaler / Distributor;Wholesale;CNT-004;REG-007;CIT-019;WH-008;Platinum;448100;Net 45;BRL;2014-08-06;Inactive
+CUS-0057;Distribuidora Pao Dourado;Wholesaler / Distributor;Wholesale;CNT-004;REG-008;CIT-022;WH-008;Gold;90100;Net 30;BRL;2008-06-11;Active
+CUS-0058;Food Service Bom Preco;Foodservice;Foodservice;CNT-004;REG-007;CIT-019;WH-008;Bronze;5300;Net 7;BRL;2017-02-26;Active
+CUS-0059;Food Service Primavera;Foodservice;Foodservice;CNT-004;REG-008;CIT-024;WH-008;Bronze;14700;Net 15;BRL;2005-01-29;Active
+CUS-0060;Mercado Online Estrela;E-commerce;E-commerce;CNT-004;REG-008;CIT-022;WH-008;Gold;193300;Net 45;BRL;2014-06-19;Active
+CUS-0061;Hipermercados Santa Fe;Hypermarket;Modern Trade;CNT-005;REG-009;CIT-025;WH-010;Platinum;856400;Net 60;ARS;2022-09-04;Active
+CUS-0062;Hipermercados Sierra Verde;Hypermarket;Modern Trade;CNT-005;REG-010;CIT-028;WH-010;Platinum;188000;Net 60;ARS;2017-11-07;Active
+CUS-0063;Supermercados La Esperanza;Supermarket;Modern Trade;CNT-005;REG-009;CIT-026;WH-010;Gold;82000;Net 30;ARS;2024-05-12;Active
+CUS-0064;Supermercados El Puente;Supermarket;Modern Trade;CNT-005;REG-009;CIT-027;WH-010;Gold;67100;Net 30;ARS;2011-06-14;Active
+CUS-0065;Supermercados Rio Grande;Supermarket;Modern Trade;CNT-005;REG-009;CIT-025;WH-010;Silver;58300;Net 30;ARS;2017-09-27;Active
+CUS-0066;Minimarket Las Palmas;Convenience Store;Modern Trade;CNT-005;REG-010;CIT-029;WH-010;Silver;56600;Net 30;ARS;2022-11-30;Active
+CUS-0067;Minimarket Santa Fe;Convenience Store;Modern Trade;CNT-005;REG-010;CIT-028;WH-010;Silver;32400;Net 30;ARS;2010-07-23;Active
+CUS-0068;Abarrotes El Puente;Traditional Grocery;Traditional Trade;CNT-005;REG-010;CIT-029;WH-010;Silver;47100;Net 30;ARS;2008-09-18;Active
+CUS-0069;Abarrotes Rio Grande;Traditional Grocery;Traditional Trade;CNT-005;REG-010;CIT-029;WH-010;Bronze;3100;Net 15;ARS;2010-01-16;Active
+CUS-0070;Abarrotes San Miguel;Traditional Grocery;Traditional Trade;CNT-005;REG-010;CIT-030;WH-010;Bronze;6200;Net 7;ARS;2012-11-03;Active
+CUS-0071;Distribuidora Sierra Verde;Wholesaler / Distributor;Wholesale;CNT-005;REG-010;CIT-029;WH-009;Platinum;401800;Net 45;ARS;2024-06-28;Active
+CUS-0072;Distribuidora Dona Rosa;Wholesaler / Distributor;Wholesale;CNT-005;REG-010;CIT-028;WH-009;Platinum;409500;Net 45;ARS;2018-05-29;Active
+CUS-0073;Restaurantes Dona Rosa;Foodservice;Foodservice;CNT-005;REG-010;CIT-029;WH-010;Silver;22900;Net 15;ARS;2022-04-04;Active
+CUS-0074;Restaurantes Santa Fe;Foodservice;Foodservice;CNT-005;REG-009;CIT-027;WH-010;Bronze;11700;Cash on Delivery;ARS;2020-07-12;Active
+CUS-0075;Tienda Online El Sol;E-commerce;E-commerce;CNT-005;REG-010;CIT-028;WH-010;Silver;29100;Net 15;ARS;2023-09-16;Active
+CUS-0076;Hipermercados Santa Fe;Hypermarket;Modern Trade;CNT-006;REG-012;CIT-036;WH-012;Gold;127300;Net 30;COP;2013-11-30;Active
+CUS-0077;Hipermercados Las Palmas;Hypermarket;Modern Trade;CNT-006;REG-011;CIT-031;WH-012;Gold;199200;Net 30;COP;2009-07-03;Active
+CUS-0078;Supermercados La Esperanza;Supermarket;Modern Trade;CNT-006;REG-011;CIT-031;WH-012;Silver;45900;Net 30;COP;2008-01-03;Active
+CUS-0079;Supermercados Sierra Verde;Supermarket;Modern Trade;CNT-006;REG-011;CIT-031;WH-012;Silver;29900;Net 15;COP;2009-01-15;Active
+CUS-0080;Supermercados El Puente;Supermarket;Modern Trade;CNT-006;REG-011;CIT-031;WH-012;Silver;33300;Net 30;COP;2014-01-23;Active
+CUS-0081;Minimarket El Puente;Convenience Store;Modern Trade;CNT-006;REG-011;CIT-032;WH-012;Bronze;7900;Net 15;COP;2024-10-03;Active
+CUS-0082;Minimarket Sierra Verde;Convenience Store;Modern Trade;CNT-006;REG-012;CIT-035;WH-012;Silver;17000;Net 30;COP;2020-11-22;Active
+CUS-0083;Abarrotes El Sol;Traditional Grocery;Traditional Trade;CNT-006;REG-012;CIT-036;WH-012;Bronze;8900;Net 7;COP;2013-05-26;Active
+CUS-0084;Abarrotes Rio Grande;Traditional Grocery;Traditional Trade;CNT-006;REG-011;CIT-033;WH-012;Bronze;6000;Net 7;COP;2020-01-03;Inactive
+CUS-0085;Abarrotes La Central;Traditional Grocery;Traditional Trade;CNT-006;REG-012;CIT-034;WH-012;Bronze;8800;Net 15;COP;2009-12-14;On Credit Hold
+CUS-0086;Distribuidora Don Pepe;Wholesaler / Distributor;Wholesale;CNT-006;REG-012;CIT-034;WH-011;Gold;158000;Net 30;COP;2016-10-24;Active
+CUS-0087;Distribuidora La Central;Wholesaler / Distributor;Wholesale;CNT-006;REG-011;CIT-033;WH-012;Gold;181200;Net 30;COP;2007-07-02;Active
+CUS-0088;Restaurantes Dona Rosa;Foodservice;Foodservice;CNT-006;REG-012;CIT-036;WH-012;Bronze;13400;Net 7;COP;2019-08-26;Active
+CUS-0089;Restaurantes Las Palmas;Foodservice;Foodservice;CNT-006;REG-012;CIT-034;WH-012;Silver;33800;Net 15;COP;2017-02-27;Active
+CUS-0090;Tienda Online Las Palmas;E-commerce;E-commerce;CNT-006;REG-012;CIT-036;WH-012;Silver;32600;Net 15;COP;2016-09-28;Active
+CUS-0091;Westfield Hypermarket;Hypermarket;Modern Trade;CNT-007;REG-014;CIT-041;WH-014;Gold;257200;Net 30;GBP;2012-04-10;On Credit Hold
+CUS-0092;Pioneer Hypermarket;Hypermarket;Modern Trade;CNT-007;REG-013;CIT-039;WH-014;Platinum;432100;Net 60;GBP;2017-06-25;Active
+CUS-0093;Lakeside Supermarket;Supermarket;Modern Trade;CNT-007;REG-014;CIT-042;WH-014;Silver;69200;Net 15;GBP;2006-06-17;Active
+CUS-0094;Prairie Supermarket;Supermarket;Modern Trade;CNT-007;REG-014;CIT-042;WH-014;Silver;73600;Net 30;GBP;2011-08-07;Active
+CUS-0095;Sunrise Supermarket;Supermarket;Modern Trade;CNT-007;REG-014;CIT-040;WH-014;Silver;36900;Net 15;GBP;2010-02-08;Active
+CUS-0096;Westfield Convenience Stores;Convenience Store;Modern Trade;CNT-007;REG-014;CIT-041;WH-014;Bronze;5600;Net 15;GBP;2005-11-02;Active
+CUS-0097;Lakeside Convenience Stores;Convenience Store;Modern Trade;CNT-007;REG-014;CIT-042;WH-014;Silver;27100;Net 30;GBP;2019-10-28;Active
+CUS-0098;Westfield Grocery;Traditional Grocery;Traditional Trade;CNT-007;REG-013;CIT-039;WH-014;Bronze;6300;Net 15;GBP;2005-04-18;Active
+CUS-0099;Maple Leaf Grocery;Traditional Grocery;Traditional Trade;CNT-007;REG-013;CIT-038;WH-014;Silver;42800;Net 30;GBP;2005-12-08;Active
+CUS-0100;Harbour Grocery;Traditional Grocery;Traditional Trade;CNT-007;REG-013;CIT-038;WH-014;Silver;41700;Net 30;GBP;2015-03-14;Active
+CUS-0101;Riverside Wholesale & Distribution;Wholesaler / Distributor;Wholesale;CNT-007;REG-013;CIT-039;WH-014;Platinum;1453000;Net 45;GBP;2019-05-31;Active
+CUS-0102;Pioneer Wholesale & Distribution;Wholesaler / Distributor;Wholesale;CNT-007;REG-014;CIT-041;WH-014;Gold;142800;Net 45;GBP;2016-12-23;Active
+CUS-0103;Maple Leaf Foodservice Group;Foodservice;Foodservice;CNT-007;REG-013;CIT-037;WH-014;Silver;61800;Net 15;GBP;2006-03-04;Active
+CUS-0104;Prairie Foodservice Group;Foodservice;Foodservice;CNT-007;REG-014;CIT-040;WH-014;Silver;71200;Net 30;GBP;2021-06-04;Active
+CUS-0105;Summit Online Grocery;E-commerce;E-commerce;CNT-007;REG-014;CIT-041;WH-014;Silver;58000;Net 30;GBP;2007-04-19;Active
+CUS-0106;De Tulp Hypermarkt;Hypermarket;Modern Trade;CNT-008;REG-015;CIT-044;WH-016;Gold;124700;Net 45;EUR;2010-03-03;Active
+CUS-0107;Oranje Hypermarkt;Hypermarket;Modern Trade;CNT-008;REG-015;CIT-043;WH-016;Gold;216300;Net 45;EUR;2005-01-01;Active
+CUS-0108;Polderweg Supermarkt;Supermarket;Modern Trade;CNT-008;REG-016;CIT-047;WH-016;Gold;202500;Net 30;EUR;2019-09-11;Active
+CUS-0109;Oranje Supermarkt;Supermarket;Modern Trade;CNT-008;REG-016;CIT-048;WH-016;Silver;71200;Net 30;EUR;2013-02-27;Inactive
+CUS-0110;Windkracht Supermarkt;Supermarket;Modern Trade;CNT-008;REG-016;CIT-047;WH-016;Silver;52500;Net 15;EUR;2015-01-24;Active
+CUS-0111;Zonnebloem Buurtwinkel;Convenience Store;Modern Trade;CNT-008;REG-016;CIT-047;WH-016;Bronze;19200;Cash on Delivery;EUR;2005-12-25;Active
+CUS-0112;Het Hof Buurtwinkel;Convenience Store;Modern Trade;CNT-008;REG-016;CIT-047;WH-016;Silver;26900;Net 15;EUR;2011-10-30;Active
+CUS-0113;Polderweg Kruidenier;Traditional Grocery;Traditional Trade;CNT-008;REG-016;CIT-048;WH-016;Bronze;19400;Cash on Delivery;EUR;2012-06-29;Active
+CUS-0114;De Brug Kruidenier;Traditional Grocery;Traditional Trade;CNT-008;REG-016;CIT-046;WH-016;Silver;49000;Net 30;EUR;2023-12-26;Active
+CUS-0115;Zonnebloem Kruidenier;Traditional Grocery;Traditional Trade;CNT-008;REG-016;CIT-047;WH-016;Bronze;10800;Cash on Delivery;EUR;2011-01-29;Active
+CUS-0116;Het Anker Groothandel;Wholesaler / Distributor;Wholesale;CNT-008;REG-015;CIT-045;WH-015;Platinum;818000;Net 45;EUR;2017-01-05;Active
+CUS-0117;Oranje Groothandel;Wholesaler / Distributor;Wholesale;CNT-008;REG-015;CIT-044;WH-015;Platinum;808000;Net 60;EUR;2015-06-03;Active
+CUS-0118;Gouden Leeuw Horeca Groep;Foodservice;Foodservice;CNT-008;REG-016;CIT-047;WH-016;Silver;59500;Net 15;EUR;2015-06-29;Active
+CUS-0119;Noorderlicht Horeca Groep;Foodservice;Foodservice;CNT-008;REG-015;CIT-045;WH-016;Silver;45000;Net 30;EUR;2017-04-17;Active
+CUS-0120;Zonnebloem Online Boodschappen;E-commerce;E-commerce;CNT-008;REG-016;CIT-046;WH-016;Silver;28500;Net 30;EUR;2018-05-19;Active
+CUS-0121;Hipermercados Los Andes;Hypermarket;Modern Trade;CNT-009;REG-018;CIT-053;WH-018;Gold;88900;Net 45;EUR;2014-10-13;Active
+CUS-0122;Hipermercados Dona Rosa;Hypermarket;Modern Trade;CNT-009;REG-017;CIT-049;WH-018;Gold;247400;Net 30;EUR;2008-10-08;Inactive
+CUS-0123;Supermercados La Central;Supermarket;Modern Trade;CNT-009;REG-017;CIT-050;WH-018;Silver;44600;Net 15;EUR;2006-11-02;Active
+CUS-0124;Supermercados Rio Grande;Supermarket;Modern Trade;CNT-009;REG-018;CIT-052;WH-018;Silver;40400;Net 15;EUR;2021-08-20;Active
+CUS-0125;Supermercados San Miguel;Supermarket;Modern Trade;CNT-009;REG-017;CIT-049;WH-018;Gold;123600;Net 45;EUR;2016-03-08;Active
+CUS-0126;Minimarket Don Pepe;Convenience Store;Modern Trade;CNT-009;REG-018;CIT-052;WH-018;Silver;45800;Net 15;EUR;2009-10-29;Active
+CUS-0127;Minimarket El Sol;Convenience Store;Modern Trade;CNT-009;REG-017;CIT-049;WH-018;Bronze;4500;Net 15;EUR;2015-12-31;Active
+CUS-0128;Abarrotes La Estrella;Traditional Grocery;Traditional Trade;CNT-009;REG-017;CIT-049;WH-018;Bronze;8600;Net 7;EUR;2016-06-22;Active
+CUS-0129;Abarrotes Los Andes;Traditional Grocery;Traditional Trade;CNT-009;REG-017;CIT-050;WH-018;Silver;27100;Net 30;EUR;2007-10-02;Active
+CUS-0130;Abarrotes Dona Rosa;Traditional Grocery;Traditional Trade;CNT-009;REG-017;CIT-050;WH-018;Silver;36300;Net 30;EUR;2006-01-09;Active
+CUS-0131;Distribuidora Los Andes;Wholesaler / Distributor;Wholesale;CNT-009;REG-017;CIT-049;WH-017;Gold;181700;Net 45;EUR;2018-04-03;Active
+CUS-0132;Distribuidora Santa Fe;Wholesaler / Distributor;Wholesale;CNT-009;REG-017;CIT-050;WH-018;Platinum;605500;Net 60;EUR;2021-06-13;Active
+CUS-0133;Restaurantes El Puente;Foodservice;Foodservice;CNT-009;REG-017;CIT-051;WH-018;Bronze;16800;Net 7;EUR;2013-09-09;Active
+CUS-0134;Restaurantes Las Palmas;Foodservice;Foodservice;CNT-009;REG-017;CIT-051;WH-018;Silver;58400;Net 30;EUR;2016-02-22;Active
+CUS-0135;Tienda Online El Sol;E-commerce;E-commerce;CNT-009;REG-017;CIT-049;WH-018;Silver;67200;Net 15;EUR;2015-03-16;Active
+CUS-0136;Hipermarket Polana;Hypermarket;Modern Trade;CNT-010;REG-019;CIT-057;WH-020;Gold;73900;Net 45;PLN;2018-02-04;Active
+CUS-0137;Hipermarket Sezam;Hypermarket;Modern Trade;CNT-010;REG-019;CIT-055;WH-020;Gold;185000;Net 45;PLN;2019-02-06;Active
+CUS-0138;Supermarket Pod Lipa;Supermarket;Modern Trade;CNT-010;REG-019;CIT-055;WH-020;Gold;149200;Net 45;PLN;2019-08-31;Active
+CUS-0139;Supermarket Promyk;Supermarket;Modern Trade;CNT-010;REG-019;CIT-056;WH-020;Silver;58800;Net 30;PLN;2016-05-07;Active
+CUS-0140;Supermarket Wisla;Supermarket;Modern Trade;CNT-010;REG-020;CIT-058;WH-020;Silver;21900;Net 30;PLN;2024-04-22;Active
+CUS-0141;Sklep Osiedlowy Kasztan;Convenience Store;Modern Trade;CNT-010;REG-020;CIT-058;WH-020;Silver;39900;Net 15;PLN;2016-11-12;Active
+CUS-0142;Sklep Osiedlowy Jantar;Convenience Store;Modern Trade;CNT-010;REG-020;CIT-060;WH-020;Bronze;14300;Cash on Delivery;PLN;2006-11-14;Active
+CUS-0143;Delikatesy Pod Lipa;Traditional Grocery;Traditional Trade;CNT-010;REG-020;CIT-058;WH-020;Silver;28800;Net 15;PLN;2007-03-25;Active
+CUS-0144;Delikatesy Polana;Traditional Grocery;Traditional Trade;CNT-010;REG-020;CIT-058;WH-020;Silver;34100;Net 30;PLN;2022-04-22;Active
+CUS-0145;Delikatesy Bialy Orzel;Traditional Grocery;Traditional Trade;CNT-010;REG-019;CIT-055;WH-020;Bronze;5500;Cash on Delivery;PLN;2018-11-17;Active
+CUS-0146;Hurtownia Kasztan;Wholesaler / Distributor;Wholesale;CNT-010;REG-019;CIT-055;WH-019;Gold;84300;Net 30;PLN;2015-02-27;Active
+CUS-0147;Hurtownia Polana;Wholesaler / Distributor;Wholesale;CNT-010;REG-019;CIT-055;WH-019;Platinum;684400;Net 45;PLN;2011-07-10;Active
+CUS-0148;Gastronomia Promyk;Foodservice;Foodservice;CNT-010;REG-020;CIT-058;WH-020;Bronze;14500;Net 7;PLN;2023-12-17;Active
+CUS-0149;Gastronomia Kasztan;Foodservice;Foodservice;CNT-010;REG-020;CIT-058;WH-020;Bronze;7900;Net 7;PLN;2022-12-16;Active
+CUS-0150;Sklep Internetowy Wisla;E-commerce;E-commerce;CNT-010;REG-020;CIT-058;WH-020;Gold;214800;Net 45;PLN;2020-10-17;Active
+CUS-0151;Gunes Hipermarket;Hypermarket;Modern Trade;CNT-011;REG-021;CIT-061;WH-022;Gold;154200;Net 45;TRY;2011-09-10;Active
+CUS-0152;Pinar Hipermarket;Hypermarket;Modern Trade;CNT-011;REG-021;CIT-062;WH-022;Platinum;842100;Net 45;TRY;2005-01-28;Active
+CUS-0153;Gunes Supermarket;Supermarket;Modern Trade;CNT-011;REG-022;CIT-064;WH-022;Gold;162200;Net 30;TRY;2022-10-24;Active
+CUS-0154;Pinar Supermarket;Supermarket;Modern Trade;CNT-011;REG-022;CIT-064;WH-022;Silver;24100;Net 15;TRY;2023-11-22;Active
+CUS-0155;Lale Supermarket;Supermarket;Modern Trade;CNT-011;REG-022;CIT-064;WH-022;Silver;25600;Net 30;TRY;2017-09-16;Active
+CUS-0156;Kardelen Market;Convenience Store;Modern Trade;CNT-011;REG-022;CIT-066;WH-022;Bronze;4000;Net 7;TRY;2017-11-27;Active
+CUS-0157;Lale Market;Convenience Store;Modern Trade;CNT-011;REG-021;CIT-062;WH-022;Silver;34200;Net 30;TRY;2009-11-09;Active
+CUS-0158;Bogazici Bakkal;Traditional Grocery;Traditional Trade;CNT-011;REG-021;CIT-061;WH-022;Bronze;3600;Net 15;TRY;2006-10-11;Active
+CUS-0159;Lale Bakkal;Traditional Grocery;Traditional Trade;CNT-011;REG-022;CIT-064;WH-022;Silver;16500;Net 30;TRY;2015-02-20;Active
+CUS-0160;Ege Bakkal;Traditional Grocery;Traditional Trade;CNT-011;REG-021;CIT-063;WH-022;Silver;19700;Net 30;TRY;2006-06-10;Active
+CUS-0161;Kardelen Toptan Gida;Wholesaler / Distributor;Wholesale;CNT-011;REG-021;CIT-061;WH-021;Platinum;651000;Net 45;TRY;2013-09-04;Active
+CUS-0162;Cinar Toptan Gida;Wholesaler / Distributor;Wholesale;CNT-011;REG-021;CIT-063;WH-022;Platinum;363900;Net 60;TRY;2013-09-23;Active
+CUS-0163;Anadolu Restoran Grubu;Foodservice;Foodservice;CNT-011;REG-021;CIT-061;WH-022;Bronze;3500;Net 15;TRY;2013-03-21;Active
+CUS-0164;Kardelen Restoran Grubu;Foodservice;Foodservice;CNT-011;REG-021;CIT-062;WH-022;Silver;17100;Net 30;TRY;2017-06-09;Active
+CUS-0165;Anadolu Online Market;E-commerce;E-commerce;CNT-011;REG-022;CIT-065;WH-022;Silver;16800;Net 30;TRY;2011-05-31;Active
+CUS-0166;Al Hayat Hypermarket;Hypermarket;Modern Trade;CNT-012;REG-024;CIT-070;WH-024;Platinum;419500;Net 45;EGP;2014-12-24;Active
+CUS-0167;Al Salam Hypermarket;Hypermarket;Modern Trade;CNT-012;REG-023;CIT-068;WH-024;Platinum;608400;Net 45;EGP;2021-12-26;Active
+CUS-0168;Al Safwa Supermarket;Supermarket;Modern Trade;CNT-012;REG-023;CIT-069;WH-024;Gold;129600;Net 30;EGP;2018-03-25;Active
+CUS-0169;Al Amal Supermarket;Supermarket;Modern Trade;CNT-012;REG-024;CIT-070;WH-024;Gold;87200;Net 30;EGP;2013-11-26;Active
+CUS-0170;Nile Valley Supermarket;Supermarket;Modern Trade;CNT-012;REG-024;CIT-070;WH-024;Silver;21700;Net 15;EGP;2007-08-23;Active
+CUS-0171;Nile Valley Mini Market;Convenience Store;Modern Trade;CNT-012;REG-024;CIT-070;WH-024;Bronze;8000;Net 7;EGP;2009-04-06;Active
+CUS-0172;Al Safwa Mini Market;Convenience Store;Modern Trade;CNT-012;REG-023;CIT-069;WH-024;Silver;27600;Net 30;EGP;2011-01-14;Active
+CUS-0173;Al Baraka Grocery;Traditional Grocery;Traditional Trade;CNT-012;REG-024;CIT-070;WH-024;Silver;39000;Net 15;EGP;2012-03-08;Active
+CUS-0174;Al Nour Grocery;Traditional Grocery;Traditional Trade;CNT-012;REG-023;CIT-069;WH-024;Silver;38900;Net 15;EGP;2007-04-10;Active
+CUS-0175;Al Salam Grocery;Traditional Grocery;Traditional Trade;CNT-012;REG-023;CIT-069;WH-024;Silver;24000;Net 15;EGP;2021-10-22;Active
+CUS-0176;Nile Valley Trading & Distribution;Wholesaler / Distributor;Wholesale;CNT-012;REG-024;CIT-071;WH-023;Platinum;737100;Net 45;EGP;2010-04-22;Active
+CUS-0177;Al Salam Trading & Distribution;Wholesaler / Distributor;Wholesale;CNT-012;REG-023;CIT-069;WH-023;Platinum;390900;Net 45;EGP;2011-08-14;Active
+CUS-0178;Al Baraka Catering Group;Foodservice;Foodservice;CNT-012;REG-023;CIT-067;WH-024;Bronze;11500;Net 15;EGP;2019-06-27;Active
+CUS-0179;Delta Catering Group;Foodservice;Foodservice;CNT-012;REG-023;CIT-068;WH-024;Bronze;10600;Net 7;EGP;2012-03-18;Active
+CUS-0180;Al Amal Online Store;E-commerce;E-commerce;CNT-012;REG-023;CIT-068;WH-024;Silver;18200;Net 15;EGP;2008-11-29;Active
+CUS-0181;Al Yasmeen Hypermarket;Hypermarket;Modern Trade;CNT-013;REG-025;CIT-074;WH-026;Gold;104200;Net 45;SAR;2011-12-29;Active
+CUS-0182;Al Hayat Hypermarket;Hypermarket;Modern Trade;CNT-013;REG-026;CIT-076;WH-026;Platinum;1201100;Net 60;SAR;2014-09-20;Active
+CUS-0183;Nile Valley Supermarket;Supermarket;Modern Trade;CNT-013;REG-025;CIT-073;WH-026;Gold;217400;Net 30;SAR;2007-05-17;Active
+CUS-0184;Al Nour Supermarket;Supermarket;Modern Trade;CNT-013;REG-026;CIT-076;WH-026;Silver;27400;Net 30;SAR;2013-09-15;Active
+CUS-0185;Al Manar Supermarket;Supermarket;Modern Trade;CNT-013;REG-026;CIT-077;WH-026;Silver;60400;Net 30;SAR;2020-05-06;Active
+CUS-0186;Al Waha Mini Market;Convenience Store;Modern Trade;CNT-013;REG-026;CIT-077;WH-026;Bronze;6300;Cash on Delivery;SAR;2011-12-28;Active
+CUS-0187;Al Fajr Mini Market;Convenience Store;Modern Trade;CNT-013;REG-026;CIT-077;WH-026;Bronze;11400;Cash on Delivery;SAR;2014-08-12;Active
+CUS-0188;Al Yasmeen Grocery;Traditional Grocery;Traditional Trade;CNT-013;REG-025;CIT-074;WH-026;Bronze;3700;Net 7;SAR;2009-07-17;Active
+CUS-0189;Al Rawabi Grocery;Traditional Grocery;Traditional Trade;CNT-013;REG-026;CIT-077;WH-026;Bronze;17000;Net 7;SAR;2023-04-14;Active
+CUS-0190;Al Manar Grocery;Traditional Grocery;Traditional Trade;CNT-013;REG-025;CIT-073;WH-026;Silver;33900;Net 30;SAR;2024-07-08;Active
+CUS-0191;Delta Trading & Distribution;Wholesaler / Distributor;Wholesale;CNT-013;REG-026;CIT-077;WH-025;Gold;222900;Net 30;SAR;2015-07-05;Active
+CUS-0192;Al Nour Trading & Distribution;Wholesaler / Distributor;Wholesale;CNT-013;REG-026;CIT-078;WH-026;Platinum;520400;Net 45;SAR;2011-08-18;Active
+CUS-0193;Al Hayat Catering Group;Foodservice;Foodservice;CNT-013;REG-026;CIT-078;WH-026;Bronze;14800;Net 7;SAR;2019-08-12;Active
+CUS-0194;Al Yasmeen Catering Group;Foodservice;Foodservice;CNT-013;REG-025;CIT-074;WH-026;Silver;70200;Net 30;SAR;2022-02-22;Active
+CUS-0195;Al Hayat Online Store;E-commerce;E-commerce;CNT-013;REG-026;CIT-076;WH-026;Silver;59500;Net 30;SAR;2013-04-19;Active
+CUS-0196;Al Yasmeen Hypermarket;Hypermarket;Modern Trade;CNT-014;REG-027;CIT-080;WH-028;Platinum;1190700;Net 45;AED;2020-01-07;Active
+CUS-0197;Al Fajr Hypermarket;Hypermarket;Modern Trade;CNT-014;REG-028;CIT-082;WH-028;Platinum;460700;Net 45;AED;2015-08-30;Active
+CUS-0198;Delta Supermarket;Supermarket;Modern Trade;CNT-014;REG-027;CIT-080;WH-028;Silver;53700;Net 15;AED;2013-04-27;Active
+CUS-0199;Al Rawabi Supermarket;Supermarket;Modern Trade;CNT-014;REG-027;CIT-080;WH-028;Silver;48200;Net 30;AED;2014-02-05;Active
+CUS-0200;Al Salam Supermarket;Supermarket;Modern Trade;CNT-014;REG-027;CIT-079;WH-028;Silver;51600;Net 15;AED;2008-06-14;Active
+CUS-0201;Al Amal Mini Market;Convenience Store;Modern Trade;CNT-014;REG-028;CIT-082;WH-028;Bronze;11300;Net 7;AED;2013-09-02;Active
+CUS-0202;Al Safwa Mini Market;Convenience Store;Modern Trade;CNT-014;REG-027;CIT-080;WH-028;Bronze;14500;Net 15;AED;2020-03-12;Active
+CUS-0203;Al Safwa Grocery;Traditional Grocery;Traditional Trade;CNT-014;REG-028;CIT-084;WH-028;Bronze;14900;Net 15;AED;2009-01-04;Active
+CUS-0204;Al Rawabi Grocery;Traditional Grocery;Traditional Trade;CNT-014;REG-027;CIT-079;WH-028;Silver;35800;Net 15;AED;2024-04-09;Active
+CUS-0205;Al Waha Grocery;Traditional Grocery;Traditional Trade;CNT-014;REG-028;CIT-083;WH-028;Bronze;3900;Net 7;AED;2015-01-16;Active
+CUS-0206;Al Rawabi Trading & Distribution;Wholesaler / Distributor;Wholesale;CNT-014;REG-027;CIT-079;WH-028;Gold;144700;Net 30;AED;2008-07-03;Active
+CUS-0207;Al Nour Trading & Distribution;Wholesaler / Distributor;Wholesale;CNT-014;REG-028;CIT-082;WH-028;Platinum;1186900;Net 45;AED;2010-02-16;Active
+CUS-0208;Nile Valley Catering Group;Foodservice;Foodservice;CNT-014;REG-028;CIT-084;WH-028;Bronze;11000;Cash on Delivery;AED;2010-04-28;Active
+CUS-0209;Al Fajr Catering Group;Foodservice;Foodservice;CNT-014;REG-028;CIT-083;WH-028;Bronze;5300;Net 7;AED;2005-09-13;Active
+CUS-0210;Al Fajr Online Store;E-commerce;E-commerce;CNT-014;REG-027;CIT-079;WH-028;Silver;20000;Net 15;AED;2013-08-14;Active
+CUS-0211;Sagar Hypermarket;Hypermarket;Modern Trade;CNT-015;REG-029;CIT-087;WH-030;Platinum;642800;Net 60;INR;2005-10-25;Active
+CUS-0212;Annapurna Hypermarket;Hypermarket;Modern Trade;CNT-015;REG-029;CIT-087;WH-030;Platinum;727900;Net 60;INR;2005-07-22;Active
+CUS-0213;Sahyadri Supermarket;Supermarket;Modern Trade;CNT-015;REG-030;CIT-089;WH-030;Silver;13600;Net 15;INR;2015-03-03;On Credit Hold
+CUS-0214;Om Sai Supermarket;Supermarket;Modern Trade;CNT-015;REG-030;CIT-089;WH-030;Gold;120800;Net 45;INR;2014-08-12;Active
+CUS-0215;Laxmi Supermarket;Supermarket;Modern Trade;CNT-015;REG-029;CIT-085;WH-030;Silver;12600;Net 30;INR;2024-07-08;Active
+CUS-0216;Balaji Mini Market;Convenience Store;Modern Trade;CNT-015;REG-030;CIT-090;WH-030;Bronze;9500;Net 15;INR;2022-01-05;Active
+CUS-0217;Krishna Mini Market;Convenience Store;Modern Trade;CNT-015;REG-029;CIT-086;WH-030;Bronze;4100;Net 15;INR;2013-04-30;Active
+CUS-0218;Annapurna Grocery;Traditional Grocery;Traditional Trade;CNT-015;REG-030;CIT-088;WH-030;Bronze;2000;Cash on Delivery;INR;2019-05-04;Active
+CUS-0219;Shiv Shakti Grocery;Traditional Grocery;Traditional Trade;CNT-015;REG-029;CIT-085;WH-030;Bronze;10200;Net 15;INR;2016-07-17;Active
+CUS-0220;Krishna Grocery;Traditional Grocery;Traditional Trade;CNT-015;REG-030;CIT-089;WH-030;Silver;18300;Net 30;INR;2017-12-11;Active
+CUS-0221;Laxmi Trading & Distribution;Wholesaler / Distributor;Wholesale;CNT-015;REG-030;CIT-088;WH-029;Gold;63700;Net 30;INR;2005-06-28;Active
+CUS-0222;Sagar Trading & Distribution;Wholesaler / Distributor;Wholesale;CNT-015;REG-030;CIT-090;WH-030;Platinum;569100;Net 60;INR;2005-10-23;Active
+CUS-0223;Balaji Catering Group;Foodservice;Foodservice;CNT-015;REG-030;CIT-088;WH-030;Silver;35600;Net 30;INR;2009-09-16;Active
+CUS-0224;Ganga Catering Group;Foodservice;Foodservice;CNT-015;REG-029;CIT-086;WH-030;Bronze;10900;Net 7;INR;2013-12-08;Active
+CUS-0225;Royal Online Store;E-commerce;E-commerce;CNT-015;REG-030;CIT-088;WH-030;Silver;14300;Net 30;INR;2010-12-22;Active
+CUS-0226;Al Fateh Hypermarket;Hypermarket;Modern Trade;CNT-016;REG-031;CIT-091;WH-032;Platinum;348700;Net 45;PKR;2020-01-24;Active
+CUS-0227;Faisal Hypermarket;Hypermarket;Modern Trade;CNT-016;REG-032;CIT-096;WH-032;Gold;143200;Net 30;PKR;2015-10-03;Active
+CUS-0228;Imtiaz Supermarket;Supermarket;Modern Trade;CNT-016;REG-031;CIT-091;WH-032;Gold;122000;Net 45;PKR;2016-11-15;Active
+CUS-0229;Rehmat Supermarket;Supermarket;Modern Trade;CNT-016;REG-032;CIT-094;WH-032;Silver;44500;Net 30;PKR;2023-05-28;Active
+CUS-0230;Zam Zam Supermarket;Supermarket;Modern Trade;CNT-016;REG-031;CIT-091;WH-032;Silver;14300;Net 15;PKR;2009-09-09;Active
+CUS-0231;Rehmat Mini Market;Convenience Store;Modern Trade;CNT-016;REG-032;CIT-094;WH-032;Silver;18100;Net 30;PKR;2007-09-22;Active
+CUS-0232;Crescent Mini Market;Convenience Store;Modern Trade;CNT-016;REG-031;CIT-091;WH-032;Bronze;5100;Net 15;PKR;2010-11-26;Active
+CUS-0233;Al Rehman Grocery;Traditional Grocery;Traditional Trade;CNT-016;REG-032;CIT-094;WH-032;Silver;39200;Net 15;PKR;2007-11-14;Active
+CUS-0234;Ravi Grocery;Traditional Grocery;Traditional Trade;CNT-016;REG-031;CIT-092;WH-032;Silver;37800;Net 30;PKR;2014-11-02;Active
+CUS-0235;Shaheen Grocery;Traditional Grocery;Traditional Trade;CNT-016;REG-032;CIT-094;WH-032;Bronze;8900;Net 7;PKR;2010-03-09;Active
+CUS-0236;Al Rehman Trading & Distribution;Wholesaler / Distributor;Wholesale;CNT-016;REG-031;CIT-092;WH-032;Gold;86300;Net 30;PKR;2009-02-02;Active
+CUS-0237;Al Fateh Trading & Distribution;Wholesaler / Distributor;Wholesale;CNT-016;REG-032;CIT-094;WH-031;Platinum;605100;Net 45;PKR;2022-02-10;Active
+CUS-0238;Margalla Catering Group;Foodservice;Foodservice;CNT-016;REG-032;CIT-094;WH-032;Bronze;2700;Net 7;PKR;2010-11-25;Active
+CUS-0239;Madina Catering Group;Foodservice;Foodservice;CNT-016;REG-032;CIT-094;WH-032;Bronze;8500;Net 7;PKR;2011-12-30;Active
+CUS-0240;Madina Online Store;E-commerce;E-commerce;CNT-016;REG-031;CIT-093;WH-032;Silver;36800;Net 30;PKR;2024-03-08;Active
+CUS-0241;Jinxing Hypermarket;Hypermarket;Modern Trade;CNT-017;REG-034;CIT-101;WH-034;Platinum;996000;Net 45;CNY;2013-06-28;Active
+CUS-0242;Longfeng Hypermarket;Hypermarket;Modern Trade;CNT-017;REG-033;CIT-099;WH-034;Gold;63500;Net 30;CNY;2012-08-09;Active
+CUS-0243;Huaxing Supermarket;Supermarket;Modern Trade;CNT-017;REG-033;CIT-097;WH-034;Gold;104400;Net 30;CNY;2010-08-22;Active
+CUS-0244;Yangtze Supermarket;Supermarket;Modern Trade;CNT-017;REG-033;CIT-098;WH-034;Silver;30600;Net 30;CNY;2021-07-25;Active
+CUS-0245;Dongfang Supermarket;Supermarket;Modern Trade;CNT-017;REG-033;CIT-099;WH-034;Silver;58100;Net 30;CNY;2007-03-28;Active
+CUS-0246;Dongfang Mini Market;Convenience Store;Modern Trade;CNT-017;REG-034;CIT-101;WH-034;Silver;48600;Net 30;CNY;2017-09-30;Active
+CUS-0247;Longfeng Mini Market;Convenience Store;Modern Trade;CNT-017;REG-033;CIT-098;WH-034;Silver;57700;Net 30;CNY;2013-04-27;Active
+CUS-0248;Hongfu Grocery;Traditional Grocery;Traditional Trade;CNT-017;REG-034;CIT-101;WH-034;Silver;41300;Net 30;CNY;2024-01-30;Active
+CUS-0249;Tianhe Grocery;Traditional Grocery;Traditional Trade;CNT-017;REG-034;CIT-101;WH-034;Silver;38300;Net 30;CNY;2022-11-03;Active
+CUS-0250;Longfeng Grocery;Traditional Grocery;Traditional Trade;CNT-017;REG-034;CIT-100;WH-034;Bronze;10100;Net 7;CNY;2019-11-29;Active
+CUS-0251;Yangtze Trading & Distribution;Wholesaler / Distributor;Wholesale;CNT-017;REG-034;CIT-101;WH-033;Platinum;967100;Net 45;CNY;2010-03-27;Active
+CUS-0252;Baisheng Trading & Distribution;Wholesaler / Distributor;Wholesale;CNT-017;REG-033;CIT-097;WH-033;Platinum;526300;Net 60;CNY;2008-06-01;Active
+CUS-0253;Huaxing Catering Group;Foodservice;Foodservice;CNT-017;REG-033;CIT-097;WH-034;Bronze;13500;Cash on Delivery;CNY;2023-06-21;Active
+CUS-0254;Xinhua Catering Group;Foodservice;Foodservice;CNT-017;REG-034;CIT-100;WH-034;Silver;32300;Net 15;CNY;2013-12-19;Active
+CUS-0255;Huamei Online Store;E-commerce;E-commerce;CNT-017;REG-034;CIT-102;WH-034;Gold;175400;Net 45;CNY;2018-10-18;Active
+CUS-0256;Chokdee Hypermarket;Hypermarket;Modern Trade;CNT-018;REG-036;CIT-106;WH-036;Platinum;638700;Net 60;THB;2019-07-05;Active
+CUS-0257;Chao Phraya Hypermarket;Hypermarket;Modern Trade;CNT-018;REG-036;CIT-108;WH-036;Gold;158000;Net 45;THB;2007-02-23;Active
+CUS-0258;Sukjai Supermarket;Supermarket;Modern Trade;CNT-018;REG-036;CIT-106;WH-036;Silver;43600;Net 15;THB;2009-04-19;Active
+CUS-0259;Mitr Thai Supermarket;Supermarket;Modern Trade;CNT-018;REG-036;CIT-108;WH-036;Gold;86300;Net 30;THB;2020-03-21;Active
+CUS-0260;Chokdee Supermarket;Supermarket;Modern Trade;CNT-018;REG-036;CIT-106;WH-036;Gold;174300;Net 30;THB;2006-05-12;Active
+CUS-0261;Rattana Mini Market;Convenience Store;Modern Trade;CNT-018;REG-036;CIT-106;WH-036;Bronze;7600;Cash on Delivery;THB;2009-12-10;Active
+CUS-0262;Siam Mini Market;Convenience Store;Modern Trade;CNT-018;REG-035;CIT-104;WH-036;Bronze;6200;Net 15;THB;2006-12-28;Active
+CUS-0263;Srisuk Grocery;Traditional Grocery;Traditional Trade;CNT-018;REG-035;CIT-105;WH-036;Silver;48200;Net 30;THB;2020-09-14;Inactive
+CUS-0264;Mitr Thai Grocery;Traditional Grocery;Traditional Trade;CNT-018;REG-036;CIT-108;WH-036;Bronze;10600;Net 15;THB;2016-02-04;Active
+CUS-0265;Thong Lor Grocery;Traditional Grocery;Traditional Trade;CNT-018;REG-036;CIT-108;WH-036;Bronze;4500;Net 7;THB;2007-05-17;Active
+CUS-0266;Thai Charoen Trading & Distribution;Wholesaler / Distributor;Wholesale;CNT-018;REG-035;CIT-105;WH-035;Platinum;556000;Net 45;THB;2012-11-13;Active
+CUS-0267;Lanna Trading & Distribution;Wholesaler / Distributor;Wholesale;CNT-018;REG-036;CIT-107;WH-035;Gold;194600;Net 30;THB;2011-10-29;Active
+CUS-0268;Thai Charoen Catering Group;Foodservice;Foodservice;CNT-018;REG-035;CIT-104;WH-036;Bronze;5500;Net 15;THB;2017-07-15;Active
+CUS-0269;Siam Catering Group;Foodservice;Foodservice;CNT-018;REG-036;CIT-106;WH-036;Silver;40800;Net 15;THB;2010-12-12;Active
+CUS-0270;Mitr Thai Online Store;E-commerce;E-commerce;CNT-018;REG-036;CIT-108;WH-036;Silver;36000;Net 15;THB;2008-02-26;Active
+CUS-0271;Pioneer Hypermarket;Hypermarket;Modern Trade;CNT-019;REG-037;CIT-110;WH-038;Platinum;1306500;Net 45;AUD;2009-06-22;Active
+CUS-0272;Lakeside Hypermarket;Hypermarket;Modern Trade;CNT-019;REG-037;CIT-109;WH-038;Platinum;460200;Net 45;AUD;2021-11-26;Active
+CUS-0273;Hilltop Supermarket;Supermarket;Modern Trade;CNT-019;REG-038;CIT-112;WH-038;Silver;73400;Net 30;AUD;2023-12-19;Active
+CUS-0274;Evergreen Supermarket;Supermarket;Modern Trade;CNT-019;REG-038;CIT-112;WH-038;Silver;29100;Net 30;AUD;2014-12-15;Active
+CUS-0275;Lakeside Supermarket;Supermarket;Modern Trade;CNT-019;REG-037;CIT-109;WH-038;Silver;64900;Net 30;AUD;2024-09-30;Active
+CUS-0276;Northgate Convenience Stores;Convenience Store;Modern Trade;CNT-019;REG-037;CIT-109;WH-038;Bronze;10800;Net 7;AUD;2018-06-18;On Credit Hold
+CUS-0277;Summit Convenience Stores;Convenience Store;Modern Trade;CNT-019;REG-038;CIT-114;WH-038;Silver;47000;Net 15;AUD;2021-10-28;Active
+CUS-0278;Kingsway Grocery;Traditional Grocery;Traditional Trade;CNT-019;REG-038;CIT-112;WH-038;Bronze;18900;Net 7;AUD;2016-10-31;Active
+CUS-0279;Maple Leaf Grocery;Traditional Grocery;Traditional Trade;CNT-019;REG-038;CIT-112;WH-038;Silver;49300;Net 30;AUD;2015-11-12;Active
+CUS-0280;Summit Grocery;Traditional Grocery;Traditional Trade;CNT-019;REG-037;CIT-109;WH-038;Silver;63000;Net 30;AUD;2024-08-22;Active
+CUS-0281;Greenway Wholesale & Distribution;Wholesaler / Distributor;Wholesale;CNT-019;REG-037;CIT-109;WH-037;Gold;271200;Net 30;AUD;2014-09-03;Active
+CUS-0282;Oakwood Wholesale & Distribution;Wholesaler / Distributor;Wholesale;CNT-019;REG-037;CIT-110;WH-038;Gold;148700;Net 30;AUD;2010-11-09;Active
+CUS-0283;Brookfield Foodservice Group;Foodservice;Foodservice;CNT-019;REG-038;CIT-112;WH-038;Bronze;10100;Cash on Delivery;AUD;2010-11-29;Active
+CUS-0284;Greenway Foodservice Group;Foodservice;Foodservice;CNT-019;REG-037;CIT-111;WH-038;Silver;54300;Net 15;AUD;2018-02-22;Active
+CUS-0285;Prairie Online Grocery;E-commerce;E-commerce;CNT-019;REG-037;CIT-109;WH-038;Silver;81800;Net 30;AUD;2012-03-18;Active
+CUS-0286;Highveld Hypermarket;Hypermarket;Modern Trade;CNT-020;REG-040;CIT-120;WH-040;Platinum;535000;Net 60;ZAR;2011-11-19;Active
+CUS-0287;Umoja Hypermarket;Hypermarket;Modern Trade;CNT-020;REG-040;CIT-119;WH-040;Platinum;609600;Net 45;ZAR;2006-03-21;Active
+CUS-0288;Umoja Supermarket;Supermarket;Modern Trade;CNT-020;REG-040;CIT-120;WH-040;Silver;39500;Net 15;ZAR;2010-09-01;Active
+CUS-0289;Kalahari Supermarket;Supermarket;Modern Trade;CNT-020;REG-039;CIT-115;WH-040;Silver;26000;Net 15;ZAR;2012-02-18;Active
+CUS-0290;Protea Supermarket;Supermarket;Modern Trade;CNT-020;REG-039;CIT-116;WH-040;Gold;72000;Net 45;ZAR;2012-11-10;Active
+CUS-0291;Limpopo Mini Market;Convenience Store;Modern Trade;CNT-020;REG-039;CIT-116;WH-040;Bronze;13600;Net 7;ZAR;2017-11-16;Active
+CUS-0292;Baobab Mini Market;Convenience Store;Modern Trade;CNT-020;REG-039;CIT-116;WH-040;Bronze;13000;Cash on Delivery;ZAR;2022-06-19;Active
+CUS-0293;Springbok Grocery;Traditional Grocery;Traditional Trade;CNT-020;REG-040;CIT-118;WH-040;Bronze;10200;Net 15;ZAR;2006-12-29;Active
+CUS-0294;Drakensberg Grocery;Traditional Grocery;Traditional Trade;CNT-020;REG-039;CIT-116;WH-040;Bronze;3400;Net 15;ZAR;2008-08-16;Active
+CUS-0295;Karoo Grocery;Traditional Grocery;Traditional Trade;CNT-020;REG-039;CIT-117;WH-040;Bronze;2300;Cash on Delivery;ZAR;2020-05-27;Active
+CUS-0296;Kalahari Trading & Distribution;Wholesaler / Distributor;Wholesale;CNT-020;REG-040;CIT-119;WH-040;Platinum;537300;Net 60;ZAR;2010-01-08;Active
+CUS-0297;Baobab Trading & Distribution;Wholesaler / Distributor;Wholesale;CNT-020;REG-039;CIT-116;WH-039;Platinum;851700;Net 60;ZAR;2024-08-30;Active
+CUS-0298;Karoo Catering Group;Foodservice;Foodservice;CNT-020;REG-039;CIT-116;WH-040;Bronze;9600;Net 15;ZAR;2023-03-22;Active
+CUS-0299;Drakensberg Catering Group;Foodservice;Foodservice;CNT-020;REG-039;CIT-117;WH-040;Bronze;6500;Net 15;ZAR;2018-09-28;Active
+CUS-0300;Umoja Online Store;E-commerce;E-commerce;CNT-020;REG-040;CIT-118;WH-040;Silver;54300;Net 15;ZAR;2014-05-23;Active

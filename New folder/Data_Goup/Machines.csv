@@ -1,0 +1,201 @@
+Machine_ID;Production_Line_ID;Factory_ID;Machine_Name;Machine_Type;Manufacturer;Model_Number;Serial_Number;Installation_Date;Rated_Capacity_per_Hour;Power_kW;Criticality;Maintenance_Strategy;PM_Interval_Days;Machine_Status
+MCH-0001;LIN-001;FAC-001;Potato Washer & Peeler #1;Potato Washer & Peeler;Alpina Packaging Machinery;AP-517;SN67268961;2010-08-10;26600;16.8;B;Preventive;60;Operational
+MCH-0002;LIN-001;FAC-001;VFFS Bagger #2;VFFS Bagger;Meridian Food Tech;HX-483Pro;SN10588612;2012-09-18;24500;185.1;A;Preventive + Predictive;30;Operational
+MCH-0003;LIN-001;FAC-001;Palletizer #3;Palletizer;Polaris Weighing Systems;ST-134;SN18474014;2016-01-08;28500;41.1;B;Preventive;60;Operational
+MCH-0004;LIN-002;FAC-001;Toaster Oven #1;Toaster Oven;Atlas Palletizing;VX-403X;SN24975799;2017-02-01;15900;271.8;A;Preventive;30;Operational
+MCH-0005;LIN-002;FAC-001;Seasoning Tumbler #2;Seasoning Tumbler;Atlas Palletizing;AT-522Pro;SN16291344;2012-02-01;15900;28.8;B;Run-to-Failure;60;Operational
+MCH-0006;LIN-002;FAC-001;VFFS Bagger #3;VFFS Bagger;Alpina Packaging Machinery;HX-137;SN77294493;2012-10-15;16900;114.0;A;Preventive + Predictive;30;Operational
+MCH-0007;LIN-002;FAC-001;Case Packer #4;Case Packer;Orion Fill Systems;KA-981S;SN54775692;2012-02-14;16600;27.4;B;Run-to-Failure;60;Operational
+MCH-0008;LIN-003;FAC-001;Hot-Fill Filler-Capper #1;Hot-Fill Filler-Capper;Atlas Palletizing;AT-154;SN52321662;2019-08-02;21700;122.6;A;Preventive;30;Operational
+MCH-0009;LIN-003;FAC-001;Bottle Cooling Tunnel #2;Bottle Cooling Tunnel;Sierra Thermal Engineering;ST-816S;SN33815245;2023-10-05;23500;20.0;B;Preventive;60;Operational
+MCH-0010;LIN-003;FAC-001;Sleeve Labeller #3;Sleeve Labeller;Vertex Process Systems;MF-183;SN22774983;2020-08-27;19100;13.5;B;Preventive;60;Operational
+MCH-0011;LIN-004;FAC-002;Flaking Mill #1;Flaking Mill;Nordwerk Anlagenbau;ST-388;SN17394894;2023-03-06;9500;377.9;A;Preventive;30;Operational
+MCH-0012;LIN-004;FAC-002;Multi-Head Weigher #2;Multi-Head Weigher;Helix Extrusion Co.;AP-865Pro;SN38182926;2023-06-24;7900;16.2;B;Preventive;60;Operational
+MCH-0013;LIN-004;FAC-002;Carton / Canister Filler #3;Carton / Canister Filler;Polaris Weighing Systems;ST-241X;SN85446953;2018-06-09;9500;33.2;C;Preventive;90;Operational
+MCH-0014;LIN-005;FAC-002;Cooking Extruder #1;Cooking Extruder;Orion Fill Systems;AT-770;SN30226509;2017-10-20;7400;404.7;A;Preventive;30;Operational
+MCH-0015;LIN-005;FAC-002;Dryer #2;Dryer;Nordwerk Anlagenbau;VX-899;SN96679705;2019-04-21;6400;40.0;B;Run-to-Failure;60;Operational
+MCH-0016;LIN-005;FAC-002;Coating Drum #3;Coating Drum;Kestrel Automation;AT-685S;SN62904781;2015-01-24;7200;23.5;B;Preventive;60;Operational
+MCH-0017;LIN-005;FAC-002;Case Packer #4;Case Packer;Alpina Packaging Machinery;AP-834X;SN46940113;2018-03-27;7000;16.6;B;Preventive;60;Operational
+MCH-0018;LIN-006;FAC-002;Checkweigher & Metal Detector #1;Checkweigher & Metal Detector;Vertex Process Systems;PW-285S;SN64442099;2021-12-23;24400;7.0;C;Preventive;90;Operational
+MCH-0019;LIN-006;FAC-002;Robotic Case Packer #2;Robotic Case Packer;Meridian Food Tech;ST-984;SN65851952;2021-06-01;21800;40.7;B;Preventive;60;Operational
+MCH-0020;LIN-006;FAC-002;Palletizer #3;Palletizer;Alpina Packaging Machinery;MF-843;SN23980232;2018-01-15;26000;16.3;C;Preventive;90;Operational
+MCH-0021;LIN-007;FAC-003;Continuous Fryer #1;Continuous Fryer;Atlas Palletizing;OF-920;SN70796954;2024-08-12;26000;131.9;A;Preventive;30;Operational
+MCH-0022;LIN-007;FAC-003;Seasoning Tumbler #2;Seasoning Tumbler;Helix Extrusion Co.;NW-950X;SN18902308;2024-09-01;23700;15.6;B;Preventive;60;Operational
+MCH-0023;LIN-007;FAC-003;VFFS Bagger #3;VFFS Bagger;Alpina Packaging Machinery;ST-988S;SN12430203;2023-01-31;24300;165.2;A;Preventive;30;Operational
+MCH-0024;LIN-007;FAC-003;Checkweigher & Metal Detector #4;Checkweigher & Metal Detector;Meridian Food Tech;AP-862S;SN26593456;2023-01-12;27200;41.2;C;Preventive;90;Operational
+MCH-0025;LIN-008;FAC-003;Stone Mill #1;Stone Mill;Helix Extrusion Co.;HX-846S;SN58383704;2010-08-22;15600;30.5;C;Preventive;90;Operational
+MCH-0026;LIN-008;FAC-003;Sheeter & Cutter #2;Sheeter & Cutter;Meridian Food Tech;NW-109X;SN19855177;2016-10-06;14800;27.7;C;Preventive;90;Operational
+MCH-0027;LIN-008;FAC-003;Toaster Oven #3;Toaster Oven;Nordwerk Anlagenbau;ST-598Pro;SN97273390;2019-04-04;14500;261.0;A;Predictive;30;Operational
+MCH-0028;LIN-009;FAC-003;Raw Material Conditioner #1;Raw Material Conditioner;Nordwerk Anlagenbau;VX-525S;SN27687824;2012-05-04;18300;30.3;C;Preventive;90;Operational
+MCH-0029;LIN-009;FAC-003;Dryer / Fryer #2;Dryer / Fryer;Kestrel Automation;MF-945S;SN68892456;2017-12-13;19300;40.1;C;Run-to-Failure;90;Operational
+MCH-0030;LIN-009;FAC-003;Seasoning Drum #3;Seasoning Drum;Orion Fill Systems;HX-796;SN82331385;2020-06-17;17700;17.6;C;Preventive;90;Operational
+MCH-0031;LIN-009;FAC-003;Checkweigher & Metal Detector #4;Checkweigher & Metal Detector;Sierra Thermal Engineering;KA-409Pro;SN68193060;2019-08-30;18300;30.8;B;Preventive;60;Operational
+MCH-0032;LIN-010;FAC-004;Potato Washer & Peeler #1;Potato Washer & Peeler;Nordwerk Anlagenbau;AT-187;SN16889420;2023-09-24;27100;14.2;C;Preventive;90;Operational
+MCH-0033;LIN-010;FAC-004;Checkweigher & Metal Detector #2;Checkweigher & Metal Detector;Atlas Palletizing;VX-615Pro;SN14824917;2020-07-13;27900;24.5;C;Preventive;90;Operational
+MCH-0034;LIN-010;FAC-004;Robotic Case Packer #3;Robotic Case Packer;Vertex Process Systems;AP-384X;SN18934524;2018-09-18;25000;16.6;B;Preventive;60;Operational
+MCH-0035;LIN-011;FAC-004;Raw Material Conditioner #1;Raw Material Conditioner;Meridian Food Tech;PW-240X;SN65194959;2020-07-29;13300;13.2;B;Preventive;60;Operational
+MCH-0036;LIN-011;FAC-004;Twin-Screw Extruder #2;Twin-Screw Extruder;Orion Fill Systems;AP-519;SN18920069;2024-07-02;11600;369.0;A;Preventive;30;Operational
+MCH-0037;LIN-011;FAC-004;VFFS Bagger #3;VFFS Bagger;Sierra Thermal Engineering;MF-559X;SN33692607;2022-02-01;12600;97.6;A;Predictive;30;Operational
+MCH-0038;LIN-012;FAC-004;Oat Dehuller #1;Oat Dehuller;Atlas Palletizing;AP-400X;SN30256792;2024-01-13;7500;20.6;B;Preventive;60;Operational
+MCH-0039;LIN-012;FAC-004;Kiln / Steamer #2;Kiln / Steamer;Kestrel Automation;AP-840X;SN47596318;2023-12-16;6300;27.4;B;Run-to-Failure;60;Operational
+MCH-0040;LIN-012;FAC-004;Case Packer #3;Case Packer;Meridian Food Tech;HX-223;SN77984782;2024-08-07;7000;43.4;B;Preventive;60;Operational
+MCH-0041;LIN-013;FAC-005;Stretch Blow Moulder #1;Stretch Blow Moulder;Alpina Packaging Machinery;KA-216X;SN44793121;2019-07-31;34600;349.2;A;Preventive;30;Operational
+MCH-0042;LIN-013;FAC-005;Rotary Filler-Capper #2;Rotary Filler-Capper;Vertex Process Systems;AT-806X;SN88224602;2016-09-18;38500;186.7;A;Preventive;30;Operational
+MCH-0043;LIN-013;FAC-005;Wrap-Around Labeller #3;Wrap-Around Labeller;Nordwerk Anlagenbau;VX-304;SN97246453;2021-05-13;34500;38.0;C;Run-to-Failure;90;Operational
+MCH-0044;LIN-013;FAC-005;Palletizer #4;Palletizer;Polaris Weighing Systems;PW-785X;SN16932555;2024-04-11;35200;20.3;B;Preventive;60;Operational
+MCH-0045;LIN-014;FAC-005;Potato Washer & Peeler #1;Potato Washer & Peeler;Kestrel Automation;NW-778Pro;SN91896516;2019-09-21;15500;32.8;C;Preventive;90;Operational
+MCH-0046;LIN-014;FAC-005;Robotic Case Packer #2;Robotic Case Packer;Nordwerk Anlagenbau;NW-968S;SN43453687;2018-05-17;15100;32.0;B;Preventive;60;Operational
+MCH-0047;LIN-014;FAC-005;Palletizer #3;Palletizer;Meridian Food Tech;AT-557X;SN72219559;2016-03-15;14800;38.3;B;Preventive;60;Operational
+MCH-0048;LIN-015;FAC-005;UHT Heat Exchanger #1;UHT Heat Exchanger;Vertex Process Systems;OF-139X;SN90365710;2021-01-29;23700;231.0;A;Preventive + Predictive;30;Operational
+MCH-0049;LIN-015;FAC-005;Hot-Fill Filler-Capper #2;Hot-Fill Filler-Capper;Orion Fill Systems;ST-905S;SN22760215;2020-07-10;26800;82.2;A;Preventive;30;Operational
+MCH-0050;LIN-015;FAC-005;Bottle Cooling Tunnel #3;Bottle Cooling Tunnel;Polaris Weighing Systems;AT-424Pro;SN11485261;2021-03-07;28400;9.1;B;Preventive;60;Operational
+MCH-0051;LIN-016;FAC-006;VFFS Bagger #1;VFFS Bagger;Atlas Palletizing;KA-671S;SN81813656;2018-04-06;18200;71.8;A;Preventive;30;Operational
+MCH-0052;LIN-016;FAC-006;Robotic Case Packer #2;Robotic Case Packer;Meridian Food Tech;NW-721S;SN70886035;2020-01-11;17200;5.8;C;Run-to-Failure;90;Operational
+MCH-0053;LIN-016;FAC-006;Palletizer #3;Palletizer;Atlas Palletizing;NW-558Pro;SN28905256;2018-01-11;16700;26.5;B;Preventive;60;Under Maintenance
+MCH-0054;LIN-017;FAC-006;Corn Cooker & Steep Tank #1;Corn Cooker & Steep Tank;Nordwerk Anlagenbau;NW-500S;SN28811830;2019-05-11;15700;26.9;B;Run-to-Failure;60;Operational
+MCH-0055;LIN-017;FAC-006;Seasoning Tumbler #2;Seasoning Tumbler;Atlas Palletizing;KA-485Pro;SN53444600;2018-11-15;18300;34.9;C;Preventive;90;Operational
+MCH-0056;LIN-017;FAC-006;Case Packer #3;Case Packer;Helix Extrusion Co.;AP-211;SN66505364;2009-08-31;16700;8.7;B;Preventive;60;Operational
+MCH-0057;LIN-018;FAC-006;Raw Material Conditioner #1;Raw Material Conditioner;Kestrel Automation;MF-176Pro;SN19212460;2022-01-07;13400;30.1;B;Preventive;60;Operational
+MCH-0058;LIN-018;FAC-006;Dryer / Fryer #2;Dryer / Fryer;Vertex Process Systems;VX-475Pro;SN95524241;2015-06-12;14400;15.9;B;Preventive;60;Operational
+MCH-0059;LIN-018;FAC-006;VFFS Bagger #3;VFFS Bagger;Meridian Food Tech;AP-179S;SN91649285;2017-08-28;13800;344.6;A;Preventive;30;Operational
+MCH-0060;LIN-018;FAC-006;Checkweigher & Metal Detector #4;Checkweigher & Metal Detector;Meridian Food Tech;MF-615;SN58628261;2015-09-11;12000;40.7;B;Preventive;60;Operational
+MCH-0061;LIN-019;FAC-007;Potato Washer & Peeler #1;Potato Washer & Peeler;Polaris Weighing Systems;ST-437Pro;SN51335794;2024-04-14;25900;6.7;B;Preventive;60;Operational
+MCH-0062;LIN-019;FAC-007;Seasoning Tumbler #2;Seasoning Tumbler;Orion Fill Systems;OF-363X;SN72729858;2023-03-21;25500;15.4;C;Preventive;90;Operational
+MCH-0063;LIN-019;FAC-007;VFFS Bagger #3;VFFS Bagger;Vertex Process Systems;MF-656X;SN19336661;2022-03-23;28600;83.5;A;Preventive;30;Operational
+MCH-0064;LIN-019;FAC-007;Robotic Case Packer #4;Robotic Case Packer;Sierra Thermal Engineering;ST-727;SN10241857;2022-12-09;29300;32.3;C;Run-to-Failure;90;Operational
+MCH-0065;LIN-020;FAC-007;Corn Cooker & Steep Tank #1;Corn Cooker & Steep Tank;Atlas Palletizing;KA-481;SN57319050;2019-10-17;17600;29.8;C;Preventive;90;Operational
+MCH-0066;LIN-020;FAC-007;Continuous Fryer #2;Continuous Fryer;Meridian Food Tech;PW-902S;SN33919590;2023-12-24;17800;314.2;A;Preventive;30;Operational
+MCH-0067;LIN-020;FAC-007;Seasoning Tumbler #3;Seasoning Tumbler;Polaris Weighing Systems;HX-904X;SN22924982;2023-02-18;18800;39.2;C;Preventive;90;Operational
+MCH-0068;LIN-021;FAC-007;Raw Material Conditioner #1;Raw Material Conditioner;Atlas Palletizing;MF-172Pro;SN39268058;2021-01-11;20100;33.8;B;Preventive;60;Operational
+MCH-0069;LIN-021;FAC-007;Twin-Screw Extruder #2;Twin-Screw Extruder;Polaris Weighing Systems;AP-814X;SN98865152;2022-04-10;17400;102.9;A;Predictive;30;Operational
+MCH-0070;LIN-021;FAC-007;Dryer / Fryer #3;Dryer / Fryer;Atlas Palletizing;AT-256S;SN28241702;2019-06-10;20200;25.0;B;Preventive;60;Operational
+MCH-0071;LIN-021;FAC-007;Case Packer #4;Case Packer;Nordwerk Anlagenbau;PW-270S;SN84235640;2023-10-20;17500;18.8;B;Preventive;60;Operational
+MCH-0072;LIN-022;FAC-008;Multi-Head Slicer #1;Multi-Head Slicer;Meridian Food Tech;NW-551S;SN86838345;2015-11-30;26000;38.0;B;Preventive;60;Operational
+MCH-0073;LIN-022;FAC-008;Seasoning Tumbler #2;Seasoning Tumbler;Alpina Packaging Machinery;OF-280Pro;SN41713776;2021-09-13;25500;28.0;B;Preventive;60;Operational
+MCH-0074;LIN-022;FAC-008;Robotic Case Packer #3;Robotic Case Packer;Nordwerk Anlagenbau;AP-285S;SN52812576;2014-09-10;27400;18.6;B;Preventive;60;Operational
+MCH-0075;LIN-023;FAC-008;Twin-Screw Extruder #1;Twin-Screw Extruder;Orion Fill Systems;ST-636S;SN76737726;2021-08-11;15000;413.8;A;Preventive + Predictive;30;Operational
+MCH-0076;LIN-023;FAC-008;Seasoning Drum #2;Seasoning Drum;Kestrel Automation;HX-797S;SN46773165;2018-10-16;14300;26.5;C;Run-to-Failure;90;Operational
+MCH-0077;LIN-023;FAC-008;VFFS Bagger #3;VFFS Bagger;Polaris Weighing Systems;NW-725S;SN26375351;2010-09-24;14200;286.1;A;Preventive;30;Operational
+MCH-0078;LIN-023;FAC-008;Checkweigher & Metal Detector #4;Checkweigher & Metal Detector;Meridian Food Tech;OF-507S;SN94862005;2017-11-28;14800;33.8;B;Run-to-Failure;60;Operational
+MCH-0079;LIN-024;FAC-008;Stone Mill #1;Stone Mill;Sierra Thermal Engineering;AP-562X;SN10505834;2015-05-06;12800;26.8;B;Preventive;60;Operational
+MCH-0080;LIN-024;FAC-008;Sheeter & Cutter #2;Sheeter & Cutter;Nordwerk Anlagenbau;NW-706Pro;SN45638389;2014-10-30;13500;17.1;C;Preventive;90;Operational
+MCH-0081;LIN-024;FAC-008;VFFS Bagger #3;VFFS Bagger;Sierra Thermal Engineering;KA-110S;SN82527061;2018-07-22;13200;71.9;A;Preventive + Predictive;30;Operational
+MCH-0082;LIN-025;FAC-009;Syrup Room Mixer #1;Syrup Room Mixer;Atlas Palletizing;MF-630X;SN56940278;2023-12-26;27600;21.6;B;Preventive;60;Operational
+MCH-0083;LIN-025;FAC-009;Carbo-Cooler #2;Carbo-Cooler;Orion Fill Systems;AT-856Pro;SN11930240;2022-03-25;30400;37.0;B;Preventive;60;Operational
+MCH-0084;LIN-025;FAC-009;Rotary Filler-Capper #3;Rotary Filler-Capper;Polaris Weighing Systems;NW-777;SN38144816;2023-08-10;29300;111.0;A;Preventive;30;Operational
+MCH-0085;LIN-026;FAC-009;Depalletizer #1;Depalletizer;Helix Extrusion Co.;ST-868;SN49841066;2023-05-06;66600;24.9;C;Preventive;90;Operational
+MCH-0086;LIN-026;FAC-009;Can Rinser #2;Can Rinser;Alpina Packaging Machinery;MF-377;SN69285512;2024-08-08;66400;29.1;B;Preventive;60;Operational
+MCH-0087;LIN-026;FAC-009;Tunnel Warmer #3;Tunnel Warmer;Alpina Packaging Machinery;OF-698;SN41280026;2024-11-01;68300;43.0;C;Preventive;90;Operational
+MCH-0088;LIN-026;FAC-009;Palletizer #4;Palletizer;Atlas Palletizing;HX-826X;SN63214412;2023-01-13;68300;27.1;B;Run-to-Failure;60;Operational
+MCH-0089;LIN-027;FAC-009;UHT Heat Exchanger #1;UHT Heat Exchanger;Helix Extrusion Co.;NW-559S;SN90686630;2012-07-26;27900;360.2;A;Predictive;30;Operational
+MCH-0090;LIN-027;FAC-009;Stretch Blow Moulder #2;Stretch Blow Moulder;Meridian Food Tech;ST-756S;SN12529666;2017-08-27;24800;309.3;A;Preventive;30;Operational
+MCH-0091;LIN-027;FAC-009;Sleeve Labeller #3;Sleeve Labeller;Vertex Process Systems;OF-669Pro;SN91735369;2017-04-30;26200;17.8;C;Run-to-Failure;90;Operational
+MCH-0092;LIN-028;FAC-010;Continuous Fryer #1;Continuous Fryer;Meridian Food Tech;VX-434;SN17951616;2021-06-11;13800;135.3;A;Predictive;30;Operational
+MCH-0093;LIN-028;FAC-010;Seasoning Tumbler #2;Seasoning Tumbler;Polaris Weighing Systems;VX-503Pro;SN91920071;2017-08-13;14700;36.0;B;Preventive;60;Operational
+MCH-0094;LIN-028;FAC-010;Robotic Case Packer #3;Robotic Case Packer;Sierra Thermal Engineering;OF-588X;SN91390582;2021-05-02;14800;9.7;C;Preventive;90;Operational
+MCH-0095;LIN-029;FAC-010;Seasoning Drum #1;Seasoning Drum;Polaris Weighing Systems;VX-927;SN57522519;2018-02-06;11400;17.0;B;Preventive;60;Operational
+MCH-0096;LIN-029;FAC-010;VFFS Bagger #2;VFFS Bagger;Sierra Thermal Engineering;AP-571S;SN32788246;2023-12-10;13400;67.3;A;Preventive;30;Operational
+MCH-0097;LIN-029;FAC-010;Checkweigher & Metal Detector #3;Checkweigher & Metal Detector;Vertex Process Systems;HX-269Pro;SN56821550;2017-09-18;11200;23.5;B;Preventive;60;Under Maintenance
+MCH-0098;LIN-030;FAC-010;Stretch Blow Moulder #1;Stretch Blow Moulder;Nordwerk Anlagenbau;NW-904Pro;SN41531579;2015-08-30;39900;30.8;A;Preventive;30;Operational
+MCH-0099;LIN-030;FAC-010;Syrup Room Mixer #2;Syrup Room Mixer;Polaris Weighing Systems;HX-599;SN79642290;2019-12-20;34000;5.1;C;Preventive;90;Operational
+MCH-0100;LIN-030;FAC-010;Shrink Wrapper #3;Shrink Wrapper;Vertex Process Systems;NW-631X;SN32471596;2018-04-28;40700;39.5;C;Preventive;90;Operational
+MCH-0101;LIN-030;FAC-010;Palletizer #4;Palletizer;Vertex Process Systems;AP-333S;SN37342101;2015-03-22;38400;15.0;C;Preventive;90;Operational
+MCH-0102;LIN-031;FAC-011;Syrup Room Mixer #1;Syrup Room Mixer;Polaris Weighing Systems;NW-745X;SN14116929;2023-08-28;43000;31.2;C;Preventive;90;Operational
+MCH-0103;LIN-031;FAC-011;Rotary Filler-Capper #2;Rotary Filler-Capper;Helix Extrusion Co.;MF-170Pro;SN47963910;2023-05-02;44400;200.6;A;Preventive;30;Operational
+MCH-0104;LIN-031;FAC-011;Wrap-Around Labeller #3;Wrap-Around Labeller;Alpina Packaging Machinery;VX-572S;SN49636941;2024-09-30;38800;28.9;B;Preventive;60;Operational
+MCH-0105;LIN-031;FAC-011;Shrink Wrapper #4;Shrink Wrapper;Helix Extrusion Co.;AT-641Pro;SN38931113;2023-01-11;37300;43.1;B;Preventive;60;Operational
+MCH-0106;LIN-032;FAC-011;Can Rinser #1;Can Rinser;Orion Fill Systems;HX-691Pro;SN10607989;2010-07-27;69400;10.0;C;Run-to-Failure;90;Operational
+MCH-0107;LIN-032;FAC-011;Can Filler #2;Can Filler;Polaris Weighing Systems;HX-120S;SN62157502;2018-12-12;67800;331.5;A;Preventive;30;Operational
+MCH-0108;LIN-032;FAC-011;Tray Shrink Packer #3;Tray Shrink Packer;Vertex Process Systems;OF-553S;SN18231033;2016-09-21;62000;27.8;B;Preventive;60;Operational
+MCH-0109;LIN-033;FAC-011;Continuous Fryer #1;Continuous Fryer;Orion Fill Systems;ST-104Pro;SN19831498;2024-11-29;18600;286.0;A;Preventive + Predictive;30;Operational
+MCH-0110;LIN-033;FAC-011;VFFS Bagger #2;VFFS Bagger;Nordwerk Anlagenbau;NW-346S;SN23167083;2023-09-11;18800;302.4;A;Preventive;30;Operational
+MCH-0111;LIN-033;FAC-011;Checkweigher & Metal Detector #3;Checkweigher & Metal Detector;Kestrel Automation;KA-658X;SN29580546;2021-07-31;16000;25.4;C;Preventive;90;Operational
+MCH-0112;LIN-034;FAC-012;Potato Washer & Peeler #1;Potato Washer & Peeler;Meridian Food Tech;NW-430X;SN24512349;2021-09-01;26400;6.4;B;Preventive;60;Operational
+MCH-0113;LIN-034;FAC-012;Multi-Head Slicer #2;Multi-Head Slicer;Helix Extrusion Co.;OF-664X;SN61240113;2020-07-18;22600;6.6;B;Preventive;60;Operational
+MCH-0114;LIN-034;FAC-012;VFFS Bagger #3;VFFS Bagger;Vertex Process Systems;PW-288;SN75175727;2019-10-26;26900;75.9;A;Preventive;30;Operational
+MCH-0115;LIN-034;FAC-012;Palletizer #4;Palletizer;Polaris Weighing Systems;AT-484X;SN59173582;2018-07-24;24600;23.7;B;Preventive;60;Operational
+MCH-0116;LIN-035;FAC-012;Dryer / Fryer #1;Dryer / Fryer;Kestrel Automation;KA-865S;SN75850160;2023-09-04;13400;44.0;C;Preventive;90;Operational
+MCH-0117;LIN-035;FAC-012;VFFS Bagger #2;VFFS Bagger;Sierra Thermal Engineering;VX-411S;SN98363754;2024-04-20;13100;239.8;A;Preventive + Predictive;30;Operational
+MCH-0118;LIN-035;FAC-012;Checkweigher & Metal Detector #3;Checkweigher & Metal Detector;Nordwerk Anlagenbau;ST-255X;SN83804662;2022-10-17;11400;31.0;B;Preventive;60;Operational
+MCH-0119;LIN-036;FAC-012;Syrup Room Mixer #1;Syrup Room Mixer;Atlas Palletizing;AT-418;SN45494251;2021-11-24;35500;35.6;B;Preventive;60;Operational
+MCH-0120;LIN-036;FAC-012;Wrap-Around Labeller #2;Wrap-Around Labeller;Meridian Food Tech;MF-568X;SN56421053;2024-08-22;35800;10.3;C;Preventive;90;Operational
+MCH-0121;LIN-036;FAC-012;Palletizer #3;Palletizer;Kestrel Automation;AT-671S;SN67763736;2024-05-03;33000;26.5;B;Preventive;60;Operational
+MCH-0122;LIN-037;FAC-013;Rotary Filler-Capper #1;Rotary Filler-Capper;Orion Fill Systems;VX-667S;SN48894770;2012-01-09;29300;187.2;A;Preventive;30;Operational
+MCH-0123;LIN-037;FAC-013;Wrap-Around Labeller #2;Wrap-Around Labeller;Orion Fill Systems;NW-961S;SN98369605;2011-05-16;34400;7.1;B;Preventive;60;Operational
+MCH-0124;LIN-037;FAC-013;Palletizer #3;Palletizer;Nordwerk Anlagenbau;VX-766Pro;SN57874651;2014-06-21;29000;41.6;B;Preventive;60;Operational
+MCH-0125;LIN-038;FAC-013;Can Rinser #1;Can Rinser;Kestrel Automation;VX-171S;SN31720208;2024-12-18;50700;41.9;B;Run-to-Failure;60;Operational
+MCH-0126;LIN-038;FAC-013;Tunnel Warmer #2;Tunnel Warmer;Orion Fill Systems;NW-825S;SN80169873;2021-11-13;43400;18.8;B;Preventive;60;Operational
+MCH-0127;LIN-038;FAC-013;Tray Shrink Packer #3;Tray Shrink Packer;Nordwerk Anlagenbau;NW-603X;SN41188775;2021-01-06;49200;19.7;B;Run-to-Failure;60;Operational
+MCH-0128;LIN-038;FAC-013;Palletizer #4;Palletizer;Kestrel Automation;AP-850S;SN50823925;2022-08-06;45300;8.3;B;Preventive;60;Operational
+MCH-0129;LIN-039;FAC-013;Reverse Osmosis Unit #1;Reverse Osmosis Unit;Helix Extrusion Co.;ST-923;SN70135881;2015-12-10;38800;30.3;B;Preventive;60;Operational
+MCH-0130;LIN-039;FAC-013;Ozonation System #2;Ozonation System;Orion Fill Systems;PW-187X;SN94765626;2013-09-11;41300;44.4;C;Preventive;90;Operational
+MCH-0131;LIN-039;FAC-013;Stretch Blow Moulder #3;Stretch Blow Moulder;Orion Fill Systems;AT-919Pro;SN64630366;2011-09-24;40400;346.0;A;Preventive + Predictive;30;Under Maintenance
+MCH-0132;LIN-040;FAC-014;Carbo-Cooler #1;Carbo-Cooler;Vertex Process Systems;KA-903;SN15275795;2022-09-17;40300;15.8;B;Preventive;60;Operational
+MCH-0133;LIN-040;FAC-014;Wrap-Around Labeller #2;Wrap-Around Labeller;Atlas Palletizing;PW-357;SN95894482;2021-03-16;37600;19.8;B;Preventive;60;Operational
+MCH-0134;LIN-040;FAC-014;Shrink Wrapper #3;Shrink Wrapper;Nordwerk Anlagenbau;NW-691Pro;SN67148808;2021-10-24;35000;17.4;C;Run-to-Failure;90;Operational
+MCH-0135;LIN-041;FAC-014;Reverse Osmosis Unit #1;Reverse Osmosis Unit;Vertex Process Systems;HX-519X;SN19764105;2015-08-13;37700;19.2;B;Run-to-Failure;60;Operational
+MCH-0136;LIN-041;FAC-014;Ozonation System #2;Ozonation System;Alpina Packaging Machinery;MF-568S;SN90407291;2018-10-24;44800;13.9;B;Preventive;60;Operational
+MCH-0137;LIN-041;FAC-014;Stretch Blow Moulder #3;Stretch Blow Moulder;Vertex Process Systems;PW-799;SN51912308;2024-05-16;38400;84.4;A;Preventive;30;Operational
+MCH-0138;LIN-041;FAC-014;Rinser-Filler-Capper #4;Rinser-Filler-Capper;Orion Fill Systems;MF-406X;SN31149588;2021-03-17;38500;252.6;A;Preventive + Predictive;30;Operational
+MCH-0139;LIN-042;FAC-014;Can Rinser #1;Can Rinser;Atlas Palletizing;KA-558Pro;SN73356163;2023-06-26;67700;11.6;B;Run-to-Failure;60;Operational
+MCH-0140;LIN-042;FAC-014;Can Filler #2;Can Filler;Meridian Food Tech;NW-519;SN29874464;2023-05-28;66900;396.3;A;Preventive;30;Operational
+MCH-0141;LIN-042;FAC-014;Tunnel Warmer #3;Tunnel Warmer;Vertex Process Systems;OF-871X;SN56699923;2024-01-21;69700;29.6;B;Preventive;60;Operational
+MCH-0142;LIN-043;FAC-015;Multi-Head Slicer #1;Multi-Head Slicer;Nordwerk Anlagenbau;AP-185;SN88641683;2013-05-05;22500;25.7;B;Preventive;60;Operational
+MCH-0143;LIN-043;FAC-015;Seasoning Tumbler #2;Seasoning Tumbler;Meridian Food Tech;MF-546Pro;SN45981309;2019-06-23;21700;7.9;B;Preventive;60;Operational
+MCH-0144;LIN-043;FAC-015;Checkweigher & Metal Detector #3;Checkweigher & Metal Detector;Nordwerk Anlagenbau;VX-942Pro;SN27884830;2011-09-07;23900;10.9;B;Preventive;60;Operational
+MCH-0145;LIN-043;FAC-015;Robotic Case Packer #4;Robotic Case Packer;Nordwerk Anlagenbau;VX-688Pro;SN64713930;2015-01-11;22600;32.7;B;Preventive;60;Operational
+MCH-0146;LIN-044;FAC-015;Twin-Screw Extruder #1;Twin-Screw Extruder;Vertex Process Systems;AT-502Pro;SN42471054;2023-09-05;20900;419.4;A;Preventive + Predictive;30;Operational
+MCH-0147;LIN-044;FAC-015;Dryer / Fryer #2;Dryer / Fryer;Alpina Packaging Machinery;NW-985S;SN63566871;2024-05-07;19700;37.1;B;Preventive;60;Operational
+MCH-0148;LIN-044;FAC-015;Seasoning Drum #3;Seasoning Drum;Nordwerk Anlagenbau;MF-101Pro;SN75156283;2024-11-25;21000;7.8;C;Preventive;90;Operational
+MCH-0149;LIN-045;FAC-015;Stretch Blow Moulder #1;Stretch Blow Moulder;Meridian Food Tech;PW-119X;SN66652247;2017-12-22;33300;55.1;A;Preventive + Predictive;30;Operational
+MCH-0150;LIN-045;FAC-015;Syrup Room Mixer #2;Syrup Room Mixer;Kestrel Automation;VX-509Pro;SN70113891;2023-11-05;32400;39.4;B;Preventive;60;Operational
+MCH-0151;LIN-045;FAC-015;Rotary Filler-Capper #3;Rotary Filler-Capper;Vertex Process Systems;AT-457X;SN63566079;2022-07-07;36000;218.5;A;Preventive + Predictive;30;Operational
+MCH-0152;LIN-045;FAC-015;Shrink Wrapper #4;Shrink Wrapper;Atlas Palletizing;AT-964X;SN53531887;2024-10-12;39600;12.2;B;Preventive;60;Operational
+MCH-0153;LIN-046;FAC-016;Potato Washer & Peeler #1;Potato Washer & Peeler;Helix Extrusion Co.;PW-661;SN53848377;2020-04-02;21200;22.4;C;Preventive;90;Operational
+MCH-0154;LIN-046;FAC-016;Multi-Head Slicer #2;Multi-Head Slicer;Helix Extrusion Co.;PW-858;SN40173360;2023-03-01;21800;39.3;C;Preventive;90;Operational
+MCH-0155;LIN-046;FAC-016;Seasoning Tumbler #3;Seasoning Tumbler;Nordwerk Anlagenbau;VX-459Pro;SN79164772;2020-12-03;23000;30.9;C;Preventive;90;Operational
+MCH-0156;LIN-046;FAC-016;Robotic Case Packer #4;Robotic Case Packer;Sierra Thermal Engineering;AT-984X;SN22399317;2020-09-02;23800;5.8;B;Run-to-Failure;60;Operational
+MCH-0157;LIN-047;FAC-016;Raw Material Conditioner #1;Raw Material Conditioner;Meridian Food Tech;HX-191Pro;SN13387019;2022-08-13;10900;15.4;C;Preventive;90;Operational
+MCH-0158;LIN-047;FAC-016;Twin-Screw Extruder #2;Twin-Screw Extruder;Helix Extrusion Co.;KA-523;SN31545071;2022-10-29;10500;354.1;A;Preventive;30;Operational
+MCH-0159;LIN-047;FAC-016;Seasoning Drum #3;Seasoning Drum;Polaris Weighing Systems;KA-710S;SN10490295;2018-02-12;12600;12.2;B;Preventive;60;Operational
+MCH-0160;LIN-048;FAC-016;Carbo-Cooler #1;Carbo-Cooler;Orion Fill Systems;VX-511X;SN68411261;2016-03-29;35900;9.3;B;Preventive;60;Operational
+MCH-0161;LIN-048;FAC-016;Wrap-Around Labeller #2;Wrap-Around Labeller;Polaris Weighing Systems;PW-139Pro;SN64533808;2024-12-11;37000;24.2;B;Preventive;60;Operational
+MCH-0162;LIN-048;FAC-016;Shrink Wrapper #3;Shrink Wrapper;Polaris Weighing Systems;ST-975S;SN60237712;2010-11-06;35600;31.5;C;Preventive;90;Operational
+MCH-0163;LIN-049;FAC-017;Continuous Fryer #1;Continuous Fryer;Alpina Packaging Machinery;AT-728;SN97681812;2021-07-06;23300;71.5;A;Preventive + Predictive;30;Operational
+MCH-0164;LIN-049;FAC-017;VFFS Bagger #2;VFFS Bagger;Kestrel Automation;AP-844X;SN24180025;2020-12-02;21500;190.7;A;Predictive;30;Operational
+MCH-0165;LIN-049;FAC-017;Palletizer #3;Palletizer;Sierra Thermal Engineering;HX-176S;SN48334214;2019-07-15;19900;42.7;B;Preventive;60;Operational
+MCH-0166;LIN-050;FAC-017;Raw Material Conditioner #1;Raw Material Conditioner;Helix Extrusion Co.;OF-141S;SN80751104;2018-07-14;17800;12.9;B;Preventive;60;Operational
+MCH-0167;LIN-050;FAC-017;Seasoning Drum #2;Seasoning Drum;Polaris Weighing Systems;AT-634S;SN32691390;2024-04-21;19900;29.7;B;Preventive;60;Operational
+MCH-0168;LIN-050;FAC-017;Checkweigher & Metal Detector #3;Checkweigher & Metal Detector;Atlas Palletizing;HX-534;SN13708961;2022-09-25;16900;36.9;B;Preventive;60;Operational
+MCH-0169;LIN-051;FAC-017;Rotary Filler-Capper #1;Rotary Filler-Capper;Meridian Food Tech;AT-231Pro;SN35202667;2021-09-24;22200;247.2;A;Preventive;30;Operational
+MCH-0170;LIN-051;FAC-017;Wrap-Around Labeller #2;Wrap-Around Labeller;Helix Extrusion Co.;MF-254X;SN21934939;2023-08-06;21300;16.3;C;Preventive;90;Operational
+MCH-0171;LIN-051;FAC-017;Shrink Wrapper #3;Shrink Wrapper;Atlas Palletizing;OF-978Pro;SN87993813;2022-04-28;22100;12.2;B;Preventive;60;Operational
+MCH-0172;LIN-052;FAC-018;Stretch Blow Moulder #1;Stretch Blow Moulder;Orion Fill Systems;NW-927;SN43192620;2020-10-01;30600;263.4;A;Preventive + Predictive;30;Operational
+MCH-0173;LIN-052;FAC-018;Rotary Filler-Capper #2;Rotary Filler-Capper;Vertex Process Systems;NW-411S;SN40965796;2019-12-20;25600;296.3;A;Preventive;30;Operational
+MCH-0174;LIN-052;FAC-018;Shrink Wrapper #3;Shrink Wrapper;Nordwerk Anlagenbau;AT-549Pro;SN18613915;2018-09-13;26700;6.0;B;Run-to-Failure;60;Operational
+MCH-0175;LIN-052;FAC-018;Palletizer #4;Palletizer;Helix Extrusion Co.;MF-923S;SN76224910;2018-12-30;28800;9.1;B;Preventive;60;Operational
+MCH-0176;LIN-053;FAC-018;Can Rinser #1;Can Rinser;Atlas Palletizing;MF-618S;SN16716914;2018-10-24;54400;23.3;C;Preventive;90;Operational
+MCH-0177;LIN-053;FAC-018;Can Seamer #2;Can Seamer;Vertex Process Systems;HX-887S;SN83339000;2017-09-25;58100;254.1;A;Preventive;30;Operational
+MCH-0178;LIN-053;FAC-018;Tray Shrink Packer #3;Tray Shrink Packer;Orion Fill Systems;PW-565;SN31257583;2017-09-01;56600;22.0;B;Preventive;60;Operational
+MCH-0179;LIN-054;FAC-018;Seasoning Tumbler #1;Seasoning Tumbler;Alpina Packaging Machinery;MF-681X;SN11572903;2022-01-12;16900;14.2;C;Preventive;90;Operational
+MCH-0180;LIN-054;FAC-018;Robotic Case Packer #2;Robotic Case Packer;Nordwerk Anlagenbau;MF-618S;SN63924062;2022-07-30;15300;9.5;B;Preventive;60;Operational
+MCH-0181;LIN-054;FAC-018;Palletizer #3;Palletizer;Orion Fill Systems;KA-139X;SN27997881;2022-01-19;15000;15.7;B;Run-to-Failure;60;Operational
+MCH-0182;LIN-055;FAC-019;Multi-Head Slicer #1;Multi-Head Slicer;Orion Fill Systems;AT-763X;SN51826684;2018-03-28;19900;19.3;B;Run-to-Failure;60;Operational
+MCH-0183;LIN-055;FAC-019;Continuous Fryer #2;Continuous Fryer;Alpina Packaging Machinery;PW-134Pro;SN79253855;2024-10-10;19900;70.6;A;Preventive;30;Operational
+MCH-0184;LIN-055;FAC-019;Checkweigher & Metal Detector #3;Checkweigher & Metal Detector;Polaris Weighing Systems;PW-738X;SN24356874;2024-11-02;17900;41.6;B;Preventive;60;Operational
+MCH-0185;LIN-056;FAC-019;Twin-Screw Extruder #1;Twin-Screw Extruder;Alpina Packaging Machinery;OF-323X;SN43291631;2023-12-04;18500;358.3;A;Preventive;30;Operational
+MCH-0186;LIN-056;FAC-019;Dryer / Fryer #2;Dryer / Fryer;Meridian Food Tech;OF-714S;SN96501196;2013-06-22;18600;14.6;C;Preventive;90;Operational
+MCH-0187;LIN-056;FAC-019;Case Packer #3;Case Packer;Vertex Process Systems;AT-176X;SN63385914;2018-03-04;20400;10.4;B;Preventive;60;Operational
+MCH-0188;LIN-057;FAC-019;Corn Cooker & Steep Tank #1;Corn Cooker & Steep Tank;Sierra Thermal Engineering;AT-796Pro;SN63363818;2023-08-17;21000;10.9;B;Preventive;60;Operational
+MCH-0189;LIN-057;FAC-019;Stone Mill #2;Stone Mill;Sierra Thermal Engineering;OF-728X;SN85936472;2023-09-15;20400;7.3;B;Preventive;60;Operational
+MCH-0190;LIN-057;FAC-019;VFFS Bagger #3;VFFS Bagger;Orion Fill Systems;VX-658X;SN13383655;2023-10-08;19100;315.2;A;Preventive + Predictive;30;Operational
+MCH-0191;LIN-057;FAC-019;Case Packer #4;Case Packer;Sierra Thermal Engineering;ST-336S;SN69503307;2024-01-07;20700;37.2;B;Preventive;60;Operational
+MCH-0192;LIN-058;FAC-020;Multi-Head Slicer #1;Multi-Head Slicer;Atlas Palletizing;NW-291Pro;SN51687278;2019-08-15;15700;12.7;B;Preventive;60;Operational
+MCH-0193;LIN-058;FAC-020;Continuous Fryer #2;Continuous Fryer;Nordwerk Anlagenbau;AT-198;SN59411502;2021-08-15;16700;201.8;A;Preventive + Predictive;30;Operational
+MCH-0194;LIN-058;FAC-020;Seasoning Tumbler #3;Seasoning Tumbler;Nordwerk Anlagenbau;NW-250S;SN79923250;2018-07-29;17500;38.7;C;Preventive;90;Operational
+MCH-0195;LIN-059;FAC-020;Twin-Screw Extruder #1;Twin-Screw Extruder;Alpina Packaging Machinery;NW-170S;SN23769056;2012-09-22;14700;223.1;A;Preventive + Predictive;30;Operational
+MCH-0196;LIN-059;FAC-020;Dryer / Fryer #2;Dryer / Fryer;Vertex Process Systems;ST-275Pro;SN74869384;2019-03-06;16600;15.9;B;Preventive;60;Operational
+MCH-0197;LIN-059;FAC-020;VFFS Bagger #3;VFFS Bagger;Meridian Food Tech;ST-101Pro;SN55984266;2015-01-14;17800;267.5;A;Preventive;30;Operational
+MCH-0198;LIN-060;FAC-020;Corn Cooker & Steep Tank #1;Corn Cooker & Steep Tank;Atlas Palletizing;PW-334Pro;SN70742703;2024-09-20;20100;27.6;C;Preventive;90;Operational
+MCH-0199;LIN-060;FAC-020;Continuous Fryer #2;Continuous Fryer;Sierra Thermal Engineering;AP-717Pro;SN33498966;2023-07-24;20900;112.9;A;Predictive;30;Operational
+MCH-0200;LIN-060;FAC-020;Seasoning Tumbler #3;Seasoning Tumbler;Alpina Packaging Machinery;VX-819S;SN27603633;2019-06-04;19800;30.4;B;Run-to-Failure;60;Operational

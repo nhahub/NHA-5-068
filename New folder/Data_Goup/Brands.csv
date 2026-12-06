@@ -1,0 +1,31 @@
+Brand_ID;Brand_Name;Business_Category;Primary_Sub_Category;Product_Family;Brand_Scope;Brand_Positioning;Price_Tier;Has_Zero_or_Low_Sugar_Variant;Markets_Covered;Simulated_Market_Coverage;Number_of_SKUs;Brand_Status
+BRD-001;Pepsi;Beverages;Carbonated Soft Drink;Cola;Global;Flagship cola brand;Mainstream;N;20;USA, CAN, MEX, BRA, ARG, COL, GBR, NLD, ESP, POL, TUR, EGY, SAU, ARE, IND, PAK, CHN, THA, AUS, ZAF;21;Active
+BRD-002;Pepsi Max;Beverages;Carbonated Soft Drink;Cola;Global;Zero-sugar maximum-taste cola;Mainstream;Y;10;GBR, NLD, ESP, POL, TUR, SAU, ARE, THA, AUS, ZAF;27;Active
+BRD-003;7UP;Beverages;Carbonated Soft Drink;Lemon-Lime;Global (ex-US/Canada);Clear lemon-lime refreshment;Mainstream;Y;18;MEX, BRA, ARG, COL, GBR, NLD, ESP, POL, TUR, EGY, SAU, ARE, IND, PAK, CHN, THA, AUS, ZAF;20;Active
+BRD-004;Mountain Dew;Beverages;Carbonated Soft Drink;Citrus;Global;High-energy citrus soda;Mainstream;Y;11;USA, CAN, POL, TUR, EGY, SAU, ARE, IND, PAK, CHN, THA;29;Active
+BRD-005;Mirinda;Beverages;Carbonated Soft Drink;Fruit Flavored;Regional;Fun fruit-flavored soda;Value;N;10;ARG, ESP, POL, EGY, SAU, ARE, IND, PAK, CHN, THA;28;Active
+BRD-006;Starry;Beverages;Carbonated Soft Drink;Lemon-Lime;Local;Lemon-lime soda for younger consumers;Mainstream;Y;1;USA;12;Active
+BRD-007;Sting;Beverages;Energy Drink;Energy;Regional;Affordable energy drink;Value;N;6;EGY, SAU, ARE, IND, PAK, THA;6;Active
+BRD-008;Rockstar Energy;Beverages;Energy Drink;Energy;Regional;Performance energy drink;Premium;Y;8;USA, CAN, GBR, NLD, ESP, POL, SAU, ARE;9;Active
+BRD-009;bubly;Beverages;Sparkling Water;Flavored Sparkling Water;Local;Unsweetened flavored sparkling water;Premium;N;2;USA, CAN;4;Active
+BRD-010;Gatorade;Beverages;Sports Drink;Isotonic;Global;Sports hydration and electrolyte replenishment;Premium;Y;13;USA, CAN, MEX, BRA, ARG, COL, ESP, EGY, SAU, ARE, IND, CHN, AUS;18;Active
+BRD-011;Aquafina;Beverages;Bottled Water;Purified Water;Regional;Purified bottled water;Mainstream;N;7;USA, CAN, EGY, SAU, ARE, IND, PAK;4;Active
+BRD-012;Lay's;Convenient Foods;Potato Chips;Salty Snacks;Global;World's leading potato chip brand;Mainstream;Not a Drink;16;USA, CAN, BRA, ARG, COL, NLD, ESP, POL, TUR, SAU, ARE, IND, PAK, CHN, THA, ZAF;57;Active
+BRD-013;Doritos;Convenient Foods;Tortilla Chips;Salty Snacks;Global;Bold-flavored tortilla chips;Mainstream;Not a Drink;17;USA, CAN, MEX, BRA, ARG, COL, GBR, NLD, ESP, POL, TUR, EGY, SAU, ARE, IND, AUS, ZAF;21;Active
+BRD-014;Cheetos;Convenient Foods;Extruded Snacks;Salty Snacks;Global;Playful cheese-flavored corn snacks;Mainstream;Not a Drink;19;USA, CAN, MEX, BRA, ARG, COL, NLD, ESP, POL, TUR, EGY, SAU, ARE, IND, PAK, CHN, THA, AUS, ZAF;17;Active
+BRD-015;Ruffles;Convenient Foods;Potato Chips;Salty Snacks;Global;Ridged potato chips built for dipping;Mainstream;Not a Drink;10;USA, CAN, MEX, BRA, ARG, COL, ESP, TUR, SAU, ARE;21;Active
+BRD-016;Tostitos;Convenient Foods;Tortilla Chips;Salty Snacks;Regional;Restaurant-style tortilla chips for sharing;Mainstream;Not a Drink;3;USA, CAN, MEX;12;Active
+BRD-017;Fritos;Convenient Foods;Corn Chips;Salty Snacks;Regional;Classic corn chips;Value;Not a Drink;3;USA, CAN, MEX;13;Active
+BRD-018;SunChips;Convenient Foods;Multigrain Chips;Better-for-you Snacks;Local;Whole-grain multigrain chips;Premium;Not a Drink;2;USA, CAN;14;Active
+BRD-019;Smartfood;Convenient Foods;Popcorn & Popped Snacks;Better-for-you Snacks;Local;Ready-to-eat popcorn;Premium;Not a Drink;2;USA, CAN;8;Active
+BRD-020;PopCorners;Convenient Foods;Popcorn & Popped Snacks;Better-for-you Snacks;Regional;Air-popped, never fried chips;Premium;Not a Drink;3;USA, CAN, GBR;11;Active
+BRD-021;Walkers;Convenient Foods;Potato Chips;Salty Snacks;Local;UK's leading crisps brand;Mainstream;Not a Drink;1;GBR;30;Active
+BRD-022;Sabritas;Convenient Foods;Potato Chips;Salty Snacks;Local;Mexico's iconic potato chips;Mainstream;Not a Drink;1;MEX;21;Active
+BRD-023;Chipsy;Convenient Foods;Potato Chips;Salty Snacks;Local;Egypt's local-favorite potato chips;Value;Not a Drink;1;EGY;29;Active
+BRD-024;Kurkure;Convenient Foods;Extruded Snacks;Salty Snacks;Local;Spicy crunchy namkeen-style snack;Value;Not a Drink;2;IND, PAK;9;Active
+BRD-025;Smith's;Convenient Foods;Potato Chips;Salty Snacks;Local;Australia's heritage chip brand;Mainstream;Not a Drink;1;AUS;24;Active
+BRD-026;Simba;Convenient Foods;Potato Chips;Salty Snacks;Local;South Africa's favorite chips;Mainstream;Not a Drink;1;ZAF;17;Active
+BRD-027;Quaker;Convenient Foods;Oats;Breakfast & Grains;Global;Heart-healthy oats and grains;Mainstream;Not a Drink;11;USA, CAN, MEX, BRA, COL, GBR, EGY, SAU, ARE, IND, CHN;7;Active
+BRD-028;Cap'n Crunch;Convenient Foods;Ready-to-Eat Cereal;Breakfast & Grains;Local;Sweetened corn & oat cereal;Mainstream;Not a Drink;2;USA, CAN;5;Active
+BRD-029;Rice-A-Roni;Convenient Foods;Rice & Pasta Sides;Breakfast & Grains;Local;Rice and pasta side dishes;Value;Not a Drink;1;USA;3;Active
+BRD-030;Pearl Milling Company;Convenient Foods;Pancake Mix;Breakfast & Grains;Local;Pancake & waffle mixes;Mainstream;Not a Drink;1;USA;3;Active

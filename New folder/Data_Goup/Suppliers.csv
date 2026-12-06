@@ -1,0 +1,201 @@
+Supplier_ID;Supplier_Name;Supplier_Category;Supplier_Type;Country_ID;City_ID;Currency;Payment_Terms;Lead_Time_Days;Supplier_Tier;Certification;Contract_Start_Date;Contract_End_Date;Contract_Status
+SUP-0001;El Sol Grain Mills S.A. de C.V.;Agricultural Raw Materials;Processor / Miller;CNT-003;CIT-018;MXN;Net 45;5;Preferred;FSSC 22000;2023-02-11;2027-07-04;Active
+SUP-0002;La Estrella Growers Cooperative S.L.;Agricultural Raw Materials;Processor / Miller;CNT-009;CIT-052;USD;Net 30;5;Preferred;BRCGS Food Safety;2022-12-01;2028-01-29;Active
+SUP-0003;Protea Agri Produce (Pty) Ltd;Agricultural Raw Materials;Grower / Cooperative;CNT-020;CIT-116;USD;Net 30;3;Approved;BRCGS Food Safety;2021-01-12;2028-12-26;Active
+SUP-0004;Al Manar Grain Mills Co. Ltd.;Agricultural Raw Materials;Grower / Cooperative;CNT-013;CIT-078;SAR;Net 90;4;Approved;ISO 22000;2022-06-03;2028-06-28;Active
+SUP-0005;Al Fateh Growers Cooperative (Pvt.) Ltd.;Agricultural Raw Materials;Grower / Cooperative;CNT-016;CIT-095;USD;Net 30;10;Approved;FSSC 22000;2020-05-19;2028-11-07;Active
+SUP-0006;San Miguel Agro Industries S.R.L.;Agricultural Raw Materials;Processor / Miller;CNT-005;CIT-027;ARS;Net 30;10;Preferred;FSSC 22000;2020-06-21;2027-06-18;Active
+SUP-0007;La Esperanza Grain Mills S.A.S.;Agricultural Raw Materials;Grower / Cooperative;CNT-006;CIT-031;COP;Net 60;10;Approved;FSSC 22000;2024-12-20;2026-04-15;Active
+SUP-0008;Al Fajr Farms LLC;Agricultural Raw Materials;Processor / Miller;CNT-014;CIT-083;USD;Net 30;4;Approved;FSSC 22000;2024-02-02;2027-05-27;Active
+SUP-0009;Riverside Agri Produce Ltd;Agricultural Raw Materials;Processor / Miller;CNT-007;CIT-038;USD;Net 30;7;Preferred;BRCGS Food Safety;2022-11-02;2028-02-11;Active
+SUP-0010;Santa Fe Agri Produce S.L.;Agricultural Raw Materials;Processor / Miller;CNT-009;CIT-051;EUR;Net 30;4;Approved;ISO 22000;2024-03-22;2026-11-23;Active
+SUP-0011;Las Palmas Grain Mills S.A. de C.V.;Agricultural Raw Materials;Processor / Miller;CNT-003;CIT-014;MXN;Net 45;5;Approved;BRCGS Food Safety;2021-03-29;2028-07-31;Active
+SUP-0012;Pioneer Agri Produce Pty Ltd;Agricultural Raw Materials;Grower / Cooperative;CNT-019;CIT-111;USD;Net 30;6;Approved;ISO 22000;2020-04-06;2028-07-31;Active
+SUP-0013;Westfield Agri Produce Pty Ltd;Agricultural Raw Materials;Grower / Cooperative;CNT-019;CIT-111;AUD;Net 45;5;Preferred;ISO 22000;2019-07-17;2026-07-16;Active
+SUP-0014;Estrela Grain Mills Ltda.;Agricultural Raw Materials;Grower / Cooperative;CNT-004;CIT-019;BRL;Net 45;6;Preferred;ISO 22000;2024-05-24;2026-12-09;Active
+SUP-0015;Maple Leaf Grain Mills Inc.;Agricultural Raw Materials;Grower / Cooperative;CNT-001;CIT-004;USD;Net 30;3;Conditional;ISO 22000;2023-02-02;2027-08-14;Active
+SUP-0016;Jinxing Grain Mills Co., Ltd.;Agricultural Raw Materials;Grower / Cooperative;CNT-017;CIT-098;CNY;Net 45;9;Preferred;FSSC 22000;2024-11-13;2027-01-09;Active
+SUP-0017;Al Baraka Agro Industries S.A.E.;Agricultural Raw Materials;Grower / Cooperative;CNT-012;CIT-070;EGP;Net 45;5;Preferred;ISO 22000;2019-05-05;2028-10-14;Active
+SUP-0018;Crescent Farms (Pvt.) Ltd.;Agricultural Raw Materials;Processor / Miller;CNT-016;CIT-096;PKR;Net 60;10;Strategic;BRCGS Food Safety;2023-02-19;2028-07-02;Active
+SUP-0019;Zonnebloem Agro Industries B.V.;Agricultural Raw Materials;Grower / Cooperative;CNT-008;CIT-043;EUR;Net 30;3;Preferred;FSSC 22000;2022-11-02;2028-11-13;Active
+SUP-0020;Bluebell Grain Mills Ltd.;Agricultural Raw Materials;Processor / Miller;CNT-002;CIT-008;CAD;Net 45;7;Preferred;BRCGS Food Safety;2021-08-20;2027-08-04;Active
+SUP-0021;Huamei Agro Industries Co., Ltd.;Agricultural Raw Materials;Processor / Miller;CNT-017;CIT-100;CNY;Net 30;9;Strategic;ISO 22000;2019-11-11;2027-01-06;Active
+SUP-0022;Zloty Klos Farms Sp. z o.o.;Agricultural Raw Materials;Grower / Cooperative;CNT-010;CIT-056;PLN;Net 45;4;Preferred;ISO 22000;2022-05-06;2027-05-23;Active
+SUP-0023;Srisuk Grain Mills Co., Ltd.;Agricultural Raw Materials;Processor / Miller;CNT-018;CIT-105;THB;Net 45;3;Approved;BRCGS Food Safety;2020-07-18;2026-11-04;Active
+SUP-0024;Los Andes Grain Mills S.A. de C.V.;Agricultural Raw Materials;Processor / Miller;CNT-003;CIT-014;MXN;Net 45;6;Preferred;ISO 22000;2020-08-20;2027-10-03;Blocked
+SUP-0025;Jinxing Growers Cooperative Co., Ltd.;Agricultural Raw Materials;Processor / Miller;CNT-017;CIT-097;CNY;Net 90;5;Strategic;BRCGS Food Safety;2019-01-31;2028-02-17;Active
+SUP-0026;Laxmi Growers Cooperative Pvt. Ltd.;Agricultural Raw Materials;Processor / Miller;CNT-015;CIT-088;INR;Net 30;4;Preferred;FSSC 22000;2022-07-31;2028-05-07;Active
+SUP-0027;Thong Lor Agro Industries Co., Ltd.;Agricultural Raw Materials;Grower / Cooperative;CNT-018;CIT-105;THB;Net 30;5;Preferred;FSSC 22000;2023-01-09;2026-07-05;Under Review
+SUP-0028;Toros Farms A.S.;Agricultural Raw Materials;Processor / Miller;CNT-011;CIT-062;USD;Net 45;10;Strategic;ISO 22000;2023-04-19;2028-09-09;Active
+SUP-0029;Westfield Agro Industries Ltd;Agricultural Raw Materials;Grower / Cooperative;CNT-007;CIT-037;GBP;Net 60;10;Preferred;BRCGS Food Safety;2019-09-22;2028-04-01;Active
+SUP-0030;Pearl River Agri Produce Co., Ltd.;Agricultural Raw Materials;Grower / Cooperative;CNT-017;CIT-098;CNY;Net 60;6;Preferred;FSSC 22000;2020-09-18;2026-03-22;Active
+SUP-0031;Al Hayat Edible Oils S.A.E.;Edible Oils;Manufacturer;CNT-012;CIT-067;EGP;Net 30;16;Approved;ISO 22000;2023-08-06;2027-01-09;Active
+SUP-0032;Kardelen Vegetable Oils A.S.;Edible Oils;Manufacturer;CNT-011;CIT-061;TRY;Net 45;18;Approved;FSSC 22000;2022-12-14;2026-04-12;Active
+SUP-0033;Crescent Edible Oils (Pvt.) Ltd.;Edible Oils;Manufacturer;CNT-016;CIT-091;PKR;Net 45;10;Conditional;ISO 22000;2022-01-08;2028-12-20;Active
+SUP-0034;Marmara Vegetable Oils A.S.;Edible Oils;Manufacturer;CNT-011;CIT-065;TRY;Net 45;18;Strategic;ISO 22000;2023-11-22;2026-08-21;Active
+SUP-0035;La Estrella Oil Refinery S.A. de C.V.;Edible Oils;Manufacturer;CNT-003;CIT-018;MXN;Net 90;8;Conditional;BRCGS Food Safety;2022-01-24;2026-11-04;Under Review
+SUP-0036;Los Andes Oil Refinery S.A. de C.V.;Edible Oils;Manufacturer;CNT-003;CIT-015;USD;Net 60;7;Approved;FSSC 22000;2020-04-15;2026-12-27;Active
+SUP-0037;Chao Phraya Edible Oils Co., Ltd.;Edible Oils;Manufacturer;CNT-018;CIT-104;THB;Net 60;7;Preferred;BRCGS Food Safety;2020-02-10;2026-03-29;Active
+SUP-0038;Al Salam Vegetable Oils LLC;Edible Oils;Manufacturer;CNT-014;CIT-079;AED;Net 30;10;Approved;FSSC 22000;2023-05-23;2027-06-05;Active
+SUP-0039;Siam Vegetable Oils Co., Ltd.;Edible Oils;Manufacturer;CNT-018;CIT-107;THB;Net 60;8;Preferred;BRCGS Food Safety;2021-01-23;2027-07-17;Active
+SUP-0040;Oakwood Vegetable Oils Ltd.;Edible Oils;Distributor;CNT-002;CIT-011;CAD;Net 30;9;Strategic;FSSC 22000;2024-11-01;2026-01-25;Active
+SUP-0041;Sagar Vegetable Oils Pvt. Ltd.;Edible Oils;Manufacturer;CNT-015;CIT-090;INR;Net 45;8;Preferred;BRCGS Food Safety;2021-08-17;2027-12-28;Active
+SUP-0042;Protea Oil Refinery (Pty) Ltd;Edible Oils;Manufacturer;CNT-020;CIT-118;ZAR;Net 60;14;Preferred;BRCGS Food Safety;2023-04-19;2028-06-16;Active
+SUP-0043;El Molino Edible Oils S.A.S.;Edible Oils;Manufacturer;CNT-006;CIT-036;USD;Net 45;21;Approved;BRCGS Food Safety;2020-07-15;2027-06-18;Active
+SUP-0044;Don Pepe Vegetable Oils S.L.;Edible Oils;Manufacturer;CNT-009;CIT-050;EUR;Net 45;20;Approved;FSSC 22000;2021-06-01;2026-12-14;Active
+SUP-0045;Rio Grande Oil Refinery S.L.;Edible Oils;Manufacturer;CNT-009;CIT-051;EUR;Net 30;7;Preferred;BRCGS Food Safety;2021-11-29;2025-06-05;Expired
+SUP-0046;Al Safwa Sugar Company S.A.E.;Sweeteners & Sugar;Manufacturer;CNT-012;CIT-070;EGP;Net 45;10;Preferred;FSSC 22000;2020-04-29;2026-08-10;Active
+SUP-0047;Lakeside Sugar Refinery Ltd.;Sweeteners & Sugar;Manufacturer;CNT-002;CIT-008;CAD;Net 45;14;Approved;BRCGS Food Safety;2022-12-02;2028-12-04;Active
+SUP-0048;El Sol Sugar Company S.A. de C.V.;Sweeteners & Sugar;Manufacturer;CNT-003;CIT-018;USD;Net 45;7;Strategic;BRCGS Food Safety;2022-03-31;2027-03-06;Active
+SUP-0049;Don Pepe Sugar Company S.R.L.;Sweeteners & Sugar;Manufacturer;CNT-005;CIT-025;ARS;Net 60;9;Preferred;FSSC 22000;2021-08-18;2025-08-14;Expired
+SUP-0050;Al Fateh Sugar Company (Pvt.) Ltd.;Sweeteners & Sugar;Manufacturer;CNT-016;CIT-091;USD;Net 45;16;Preferred;ISO 22000;2022-05-24;2026-10-12;Active
+SUP-0051;Zam Zam Sweeteners (Pvt.) Ltd.;Sweeteners & Sugar;Manufacturer;CNT-016;CIT-095;PKR;Net 60;9;Strategic;BRCGS Food Safety;2022-11-02;2026-04-20;Active
+SUP-0052;Santa Fe Sugar Company S.A. de C.V.;Sweeteners & Sugar;Manufacturer;CNT-003;CIT-016;MXN;Net 45;15;Approved;ISO 22000;2024-11-04;2027-08-30;Active
+SUP-0053;Ayutthaya Gold Sugar Refinery Co., Ltd.;Sweeteners & Sugar;Manufacturer;CNT-018;CIT-108;THB;Net 90;12;Preferred;FSSC 22000;2020-07-10;2026-12-18;Active
+SUP-0054;Bialy Orzel Sugar Refinery Sp. z o.o.;Sweeteners & Sugar;Distributor;CNT-010;CIT-060;PLN;Net 90;12;Preferred;FSSC 22000;2023-03-23;2026-09-20;Active
+SUP-0055;Sagar Sugar Company Pvt. Ltd.;Sweeteners & Sugar;Manufacturer;CNT-015;CIT-086;USD;Net 30;11;Strategic;FSSC 22000;2023-01-22;2027-01-14;Active
+SUP-0056;Al Shorouk Sugar Company S.A.E.;Sweeteners & Sugar;Distributor;CNT-012;CIT-068;EGP;Net 60;16;Approved;FSSC 22000;2021-03-03;2028-08-03;Active
+SUP-0057;Estrela Sweeteners Ltda.;Sweeteners & Sugar;Manufacturer;CNT-004;CIT-023;USD;Net 45;15;Approved;BRCGS Food Safety;2024-12-07;2026-09-22;Active
+SUP-0058;Springbok Sugar Company (Pty) Ltd;Sweeteners & Sugar;Manufacturer;CNT-020;CIT-116;ZAR;Net 30;9;Approved;BRCGS Food Safety;2022-11-20;2026-04-27;Active
+SUP-0059;Al Rehman Sugar Company (Pvt.) Ltd.;Sweeteners & Sugar;Manufacturer;CNT-016;CIT-096;USD;Net 45;11;Preferred;ISO 22000;2019-11-03;2027-07-09;Active
+SUP-0060;Faisal Sweeteners (Pvt.) Ltd.;Sweeteners & Sugar;Manufacturer;CNT-016;CIT-092;PKR;Net 30;10;Approved;FSSC 22000;2021-07-08;2028-02-24;Active
+SUP-0061;PepsiCo Concentrate Supply - Americas (Simulated Internal);Concentrates & Beverage Bases;Internal Affiliate;CNT-001;CIT-002;USD;Intercompany Net 60;24;Strategic;ISO 22000;2024-05-22;2027-03-10;Active
+SUP-0062;PepsiCo Concentrate Supply - Europe (Simulated Internal);Concentrates & Beverage Bases;Internal Affiliate;CNT-008;CIT-046;USD;Intercompany Net 60;27;Strategic;FSSC 22000;2021-05-19;2026-03-01;Active
+SUP-0063;PepsiCo Concentrate Supply - AMESA (Simulated Internal);Concentrates & Beverage Bases;Internal Affiliate;CNT-014;CIT-080;USD;Intercompany Net 60;17;Strategic;FSSC 22000;2024-02-28;2026-01-07;Active
+SUP-0064;PepsiCo Concentrate Supply - APAC (Simulated Internal);Concentrates & Beverage Bases;Internal Affiliate;CNT-017;CIT-098;USD;Intercompany Net 60;19;Strategic;ISO 22000;2019-01-10;2026-10-20;Active
+SUP-0065;Noorderlicht Taste Solutions B.V.;Seasonings & Flavors;Manufacturer;CNT-008;CIT-044;EUR;Net 30;24;Conditional;BRCGS Food Safety;2020-11-01;2027-01-31;Active
+SUP-0066;El Molino Flavours & Seasonings S.A.S.;Seasonings & Flavors;Manufacturer;CNT-006;CIT-036;USD;Net 60;12;Preferred;FSSC 22000;2024-06-03;2028-02-02;Active
+SUP-0067;Al Yasmeen Flavours & Seasonings S.A.E.;Seasonings & Flavors;Manufacturer;CNT-012;CIT-072;EGP;Net 30;14;Approved;BRCGS Food Safety;2024-02-08;2027-07-20;Under Review
+SUP-0068;Al Manar Flavours & Seasonings Co. Ltd.;Seasonings & Flavors;Manufacturer;CNT-013;CIT-075;SAR;Net 30;10;Strategic;BRCGS Food Safety;2022-07-23;2026-11-27;Under Review
+SUP-0069;Dona Rosa Spice & Flavor House S.R.L.;Seasonings & Flavors;Manufacturer;CNT-005;CIT-026;USD;Net 30;17;Preferred;ISO 22000;2022-07-18;2027-01-20;Under Review
+SUP-0070;Hilltop Flavours & Seasonings Pty Ltd;Seasonings & Flavors;Manufacturer;CNT-019;CIT-109;AUD;Net 60;12;Strategic;BRCGS Food Safety;2021-07-07;2027-05-20;Active
+SUP-0071;Kalahari Taste Solutions (Pty) Ltd;Seasonings & Flavors;Manufacturer;CNT-020;CIT-117;ZAR;Net 30;14;Preferred;BRCGS Food Safety;2022-04-30;2028-09-19;Active
+SUP-0072;Yongan Spice & Flavor House Co., Ltd.;Seasonings & Flavors;Manufacturer;CNT-017;CIT-100;CNY;Net 60;18;Preferred;BRCGS Food Safety;2023-01-16;2025-07-07;Expired
+SUP-0073;Hilltop Taste Solutions Inc.;Seasonings & Flavors;Manufacturer;CNT-001;CIT-002;USD;Net 30;11;Preferred;BRCGS Food Safety;2020-04-28;2027-09-10;Active
+SUP-0074;Stokrotka Spice & Flavor House Sp. z o.o.;Seasonings & Flavors;Distributor;CNT-010;CIT-059;PLN;Net 60;13;Approved;FSSC 22000;2020-11-29;2026-03-04;Active
+SUP-0075;Toros Flavours & Seasonings A.S.;Seasonings & Flavors;Manufacturer;CNT-011;CIT-064;TRY;Net 45;25;Strategic;FSSC 22000;2019-02-03;2027-01-20;Active
+SUP-0076;Annapurna Spice & Flavor House Pvt. Ltd.;Seasonings & Flavors;Manufacturer;CNT-015;CIT-088;USD;Net 60;16;Approved;FSSC 22000;2021-03-31;2026-02-16;Active
+SUP-0077;Sol Nascente Flavours & Seasonings Ltda.;Seasonings & Flavors;Manufacturer;CNT-004;CIT-023;BRL;Net 30;19;Preferred;BRCGS Food Safety;2023-08-03;2028-08-06;Active
+SUP-0078;Zam Zam Spice & Flavor House (Pvt.) Ltd.;Seasonings & Flavors;Manufacturer;CNT-016;CIT-091;USD;Net 30;23;Preferred;FSSC 22000;2022-09-14;2028-04-05;Under Review
+SUP-0079;Rio Grande Flavours & Seasonings S.A. de C.V.;Seasonings & Flavors;Manufacturer;CNT-003;CIT-013;USD;Net 45;20;Preferred;FSSC 22000;2019-04-25;2028-03-02;Active
+SUP-0080;Harbour Spice & Flavor House Ltd.;Seasonings & Flavors;Manufacturer;CNT-002;CIT-008;CAD;Net 45;12;Approved;FSSC 22000;2019-02-04;2027-10-24;Active
+SUP-0081;Al Yasmeen Taste Solutions LLC;Seasonings & Flavors;Manufacturer;CNT-014;CIT-083;AED;Net 45;24;Conditional;FSSC 22000;2023-07-27;2027-07-15;Active
+SUP-0082;Prairie Flavours & Seasonings Ltd;Seasonings & Flavors;Manufacturer;CNT-007;CIT-041;GBP;Net 60;19;Strategic;FSSC 22000;2020-09-19;2026-02-01;Active
+SUP-0083;El Puente Flavours & Seasonings S.L.;Seasonings & Flavors;Manufacturer;CNT-009;CIT-052;EUR;Net 30;20;Preferred;BRCGS Food Safety;2023-09-04;2026-05-29;Active
+SUP-0084;Thai Charoen Taste Solutions Co., Ltd.;Seasonings & Flavors;Manufacturer;CNT-018;CIT-108;THB;Net 60;22;Approved;FSSC 22000;2023-07-10;2026-07-07;Active
+SUP-0085;La Esperanza Specialty Ingredients S.A. de C.V.;Food Additives & Ingredients;Manufacturer;CNT-003;CIT-015;MXN;Net 90;10;Conditional;BRCGS Food Safety;2024-06-15;2028-10-01;Active
+SUP-0086;Sierra Verde Food Ingredients S.A. de C.V.;Food Additives & Ingredients;Manufacturer;CNT-003;CIT-018;MXN;Net 90;21;Approved;FSSC 22000;2021-10-01;2026-11-28;Active
+SUP-0087;Brookfield Chemicals & Ingredients Ltd.;Food Additives & Ingredients;Manufacturer;CNT-002;CIT-009;CAD;Net 30;16;Approved;ISO 22000;2019-10-25;2027-01-24;Active
+SUP-0088;Summit Food Ingredients Ltd.;Food Additives & Ingredients;Manufacturer;CNT-002;CIT-012;CAD;Net 45;12;Approved;ISO 22000;2022-02-27;2028-10-03;Active
+SUP-0089;Deniz Specialty Ingredients A.S.;Food Additives & Ingredients;Manufacturer;CNT-011;CIT-064;TRY;Net 60;21;Approved;ISO 22000;2023-11-26;2026-06-15;Active
+SUP-0090;Lakeside Chemicals & Ingredients Pty Ltd;Food Additives & Ingredients;Distributor;CNT-019;CIT-111;AUD;Net 60;20;Preferred;ISO 22000;2024-03-18;2026-07-24;Active
+SUP-0091;Aurora Specialty Ingredients Ltda.;Food Additives & Ingredients;Manufacturer;CNT-004;CIT-019;BRL;Net 60;17;Strategic;BRCGS Food Safety;2023-12-09;2026-01-05;Active
+SUP-0092;Pioneer Chemicals & Ingredients Pty Ltd;Food Additives & Ingredients;Distributor;CNT-019;CIT-110;USD;Net 90;10;Preferred;FSSC 22000;2020-10-20;2028-08-26;Active
+SUP-0093;Pearl River Chemicals & Ingredients Co., Ltd.;Food Additives & Ingredients;Manufacturer;CNT-017;CIT-100;USD;Net 90;27;Approved;ISO 22000;2023-05-24;2026-09-15;Active
+SUP-0094;Kasztan Specialty Ingredients Sp. z o.o.;Food Additives & Ingredients;Manufacturer;CNT-010;CIT-059;USD;Net 45;11;Conditional;BRCGS Food Safety;2024-04-05;2026-04-14;Active
+SUP-0095;Al Baraka Chemicals & Ingredients Co. Ltd.;Food Additives & Ingredients;Manufacturer;CNT-013;CIT-073;SAR;Net 60;27;Strategic;ISO 22000;2019-10-31;2028-05-19;Active
+SUP-0096;Delta Food Ingredients S.A.E.;Food Additives & Ingredients;Distributor;CNT-012;CIT-071;EGP;Net 45;23;Preferred;BRCGS Food Safety;2020-07-22;2028-04-02;Active
+SUP-0097;Rattana Food Ingredients Co., Ltd.;Food Additives & Ingredients;Manufacturer;CNT-018;CIT-107;THB;Net 60;19;Conditional;FSSC 22000;2020-03-21;2027-05-25;Active
+SUP-0098;Siam Food Ingredients Co., Ltd.;Food Additives & Ingredients;Distributor;CNT-018;CIT-108;THB;Net 45;10;Preferred;ISO 22000;2019-02-02;2025-06-06;Expired
+SUP-0099;Faisal Specialty Ingredients (Pvt.) Ltd.;Food Additives & Ingredients;Manufacturer;CNT-016;CIT-096;PKR;Net 60;13;Conditional;ISO 22000;2022-02-25;2026-08-08;Active
+SUP-0100;Al Nour Gas & Utility Services S.A.E.;Industrial Gases & Utilities;Manufacturer;CNT-012;CIT-070;EGP;Net 60;3;Strategic;ISO 9001 / ISO 14001;2021-06-21;2027-08-24;Active
+SUP-0101;Ayutthaya Gold Gas & Utility Services Co., Ltd.;Industrial Gases & Utilities;Manufacturer;CNT-018;CIT-105;THB;Net 30;5;Preferred;ISO 9001 / ISO 14001;2023-01-08;2026-01-06;Active
+SUP-0102;Al Yasmeen Industrial Gases Co. Ltd.;Industrial Gases & Utilities;Manufacturer;CNT-013;CIT-074;SAR;Net 60;3;Conditional;ISO 9001 / ISO 14001;2024-09-05;2028-11-07;Active
+SUP-0103;La Esperanza Gas & Utility Services S.R.L.;Industrial Gases & Utilities;Manufacturer;CNT-005;CIT-027;ARS;Net 90;2;Preferred;ISO 9001 / ISO 14001;2022-04-03;2026-07-13;Active
+SUP-0104;Silverline Industrial Gases Ltd.;Industrial Gases & Utilities;Manufacturer;CNT-002;CIT-008;CAD;Net 45;4;Approved;ISO 9001 / ISO 14001;2019-12-13;2027-04-21;Active
+SUP-0105;Sagar Gas & Utility Services Pvt. Ltd.;Industrial Gases & Utilities;Manufacturer;CNT-015;CIT-089;INR;Net 90;2;Strategic;ISO 9001 / ISO 14001;2023-07-03;2028-10-06;Active
+SUP-0106;Pioneer Industrial Gases Ltd.;Industrial Gases & Utilities;Manufacturer;CNT-002;CIT-011;CAD;Net 30;5;Strategic;ISO 9001 / ISO 14001;2021-11-27;2028-09-10;Active
+SUP-0107;Zam Zam Gas & Utility Services (Pvt.) Ltd.;Industrial Gases & Utilities;Manufacturer;CNT-016;CIT-094;PKR;Net 60;4;Preferred;ISO 9001 / ISO 14001;2021-05-01;2028-05-08;Active
+SUP-0108;Al Salam Preforms & Closures Co. Ltd.;Rigid Packaging (PET, Glass & Closures);Manufacturer;CNT-013;CIT-074;USD;Net 90;25;Preferred;BRCGS Packaging;2022-12-20;2028-04-03;Active
+SUP-0109;Al Safwa Preforms & Closures LLC;Rigid Packaging (PET, Glass & Closures);Distributor;CNT-014;CIT-081;AED;Net 60;10;Approved;FSSC 22000 (Packaging);2021-01-03;2026-12-26;Active
+SUP-0110;Lakeside PET Packaging Inc.;Rigid Packaging (PET, Glass & Closures);Distributor;CNT-001;CIT-001;USD;Net 30;29;Approved;BRCGS Packaging;2020-07-04;2028-11-22;Blocked
+SUP-0111;Santa Fe Plastics Packaging S.A.S.;Rigid Packaging (PET, Glass & Closures);Manufacturer;CNT-006;CIT-036;COP;Net 60;22;Conditional;FSSC 22000 (Packaging);2024-06-05;2026-10-11;Blocked
+SUP-0112;Polderweg Plastics Packaging B.V.;Rigid Packaging (PET, Glass & Closures);Distributor;CNT-008;CIT-048;USD;Net 30;15;Conditional;ISO 9001;2024-01-10;2026-05-29;Active
+SUP-0113;Ganga PET Packaging Pvt. Ltd.;Rigid Packaging (PET, Glass & Closures);Manufacturer;CNT-015;CIT-086;USD;Net 45;14;Approved;FSSC 22000 (Packaging);2023-02-20;2026-08-20;Active
+SUP-0114;Sombat Preforms & Closures Co., Ltd.;Rigid Packaging (PET, Glass & Closures);Manufacturer;CNT-018;CIT-104;THB;Net 90;10;Preferred;FSSC 22000 (Packaging);2022-05-19;2026-01-19;Active
+SUP-0115;Anadolu Plastics Packaging A.S.;Rigid Packaging (PET, Glass & Closures);Manufacturer;CNT-011;CIT-061;TRY;Net 45;22;Preferred;FSSC 22000 (Packaging);2022-01-27;2027-02-06;Active
+SUP-0116;Kalahari PET Packaging (Pty) Ltd;Rigid Packaging (PET, Glass & Closures);Distributor;CNT-020;CIT-116;ZAR;Net 30;27;Strategic;ISO 9001;2023-04-29;2028-09-29;Active
+SUP-0117;Santa Fe Plastics Packaging S.R.L.;Rigid Packaging (PET, Glass & Closures);Manufacturer;CNT-005;CIT-026;ARS;Net 30;16;Preferred;FSSC 22000 (Packaging);2023-08-03;2027-03-03;Active
+SUP-0118;Aurora PET Packaging Ltda.;Rigid Packaging (PET, Glass & Closures);Manufacturer;CNT-004;CIT-020;BRL;Net 90;21;Approved;FSSC 22000 (Packaging);2024-11-28;2028-01-29;Active
+SUP-0119;Pearl River Plastics Packaging Co., Ltd.;Rigid Packaging (PET, Glass & Closures);Manufacturer;CNT-017;CIT-100;CNY;Net 30;16;Approved;FSSC 22000 (Packaging);2019-01-08;2028-02-05;Active
+SUP-0120;Al Nour Preforms & Closures S.A.E.;Rigid Packaging (PET, Glass & Closures);Distributor;CNT-012;CIT-070;EGP;Net 30;14;Approved;FSSC 22000 (Packaging);2020-08-20;2028-10-25;Active
+SUP-0121;Brookfield Plastics Packaging Ltd;Rigid Packaging (PET, Glass & Closures);Manufacturer;CNT-007;CIT-039;USD;Net 45;17;Approved;BRCGS Packaging;2023-07-04;2026-02-20;Active
+SUP-0122;Evergreen Preforms & Closures Pty Ltd;Rigid Packaging (PET, Glass & Closures);Manufacturer;CNT-019;CIT-110;AUD;Net 60;10;Approved;BRCGS Packaging;2024-04-20;2025-06-30;Expired
+SUP-0123;Zloty Klos PET Packaging Sp. z o.o.;Rigid Packaging (PET, Glass & Closures);Distributor;CNT-010;CIT-059;PLN;Net 30;20;Strategic;BRCGS Packaging;2022-07-05;2026-03-22;Active
+SUP-0124;La Esperanza PET Packaging S.A. de C.V.;Rigid Packaging (PET, Glass & Closures);Manufacturer;CNT-003;CIT-016;MXN;Net 60;28;Strategic;FSSC 22000 (Packaging);2021-11-08;2027-02-24;Active
+SUP-0125;Los Andes Preforms & Closures S.L.;Rigid Packaging (PET, Glass & Closures);Distributor;CNT-009;CIT-054;EUR;Net 30;19;Approved;BRCGS Packaging;2019-07-10;2028-06-12;Active
+SUP-0126;Rehmat Plastics Packaging (Pvt.) Ltd.;Rigid Packaging (PET, Glass & Closures);Manufacturer;CNT-016;CIT-096;PKR;Net 45;30;Preferred;BRCGS Packaging;2024-04-07;2028-05-17;Active
+SUP-0127;Westfield Preforms & Closures Ltd.;Rigid Packaging (PET, Glass & Closures);Manufacturer;CNT-002;CIT-009;CAD;Net 30;28;Conditional;FSSC 22000 (Packaging);2020-10-11;2027-07-01;Active
+SUP-0128;Mitr Thai Can Manufacturing Co., Ltd.;Metal Packaging (Cans & Ends);Manufacturer;CNT-018;CIT-108;THB;Net 60;28;Approved;BRCGS Packaging;2020-05-30;2027-12-26;Active
+SUP-0129;Delta Metal Packaging LLC;Metal Packaging (Cans & Ends);Manufacturer;CNT-014;CIT-084;AED;Net 60;16;Approved;BRCGS Packaging;2022-09-14;2027-07-01;Active
+SUP-0130;Promyk Metal Packaging Sp. z o.o.;Metal Packaging (Cans & Ends);Distributor;CNT-010;CIT-057;PLN;Net 30;30;Preferred;ISO 9001;2022-11-03;2027-11-11;Active
+SUP-0131;Boa Vista Can Manufacturing Ltda.;Metal Packaging (Cans & Ends);Manufacturer;CNT-004;CIT-020;BRL;Net 45;21;Preferred;BRCGS Packaging;2021-08-28;2026-11-26;Active
+SUP-0132;Al Waha Can Manufacturing Co. Ltd.;Metal Packaging (Cans & Ends);Manufacturer;CNT-013;CIT-077;SAR;Net 30;20;Strategic;ISO 9001;2023-05-12;2028-01-22;Active
+SUP-0133;Het Hof Can Manufacturing B.V.;Metal Packaging (Cans & Ends);Distributor;CNT-008;CIT-048;EUR;Net 60;33;Approved;BRCGS Packaging;2019-10-21;2027-10-01;Active
+SUP-0134;El Sol Metal Packaging S.L.;Metal Packaging (Cans & Ends);Manufacturer;CNT-009;CIT-054;EUR;Net 30;15;Conditional;BRCGS Packaging;2019-08-02;2026-11-05;Active
+SUP-0135;El Sol Can Manufacturing S.R.L.;Metal Packaging (Cans & Ends);Manufacturer;CNT-005;CIT-028;ARS;Net 60;16;Preferred;FSSC 22000 (Packaging);2020-07-31;2027-06-12;Active
+SUP-0136;Table Mountain Can Manufacturing (Pty) Ltd;Metal Packaging (Cans & Ends);Manufacturer;CNT-020;CIT-119;ZAR;Net 90;17;Strategic;ISO 9001;2020-08-12;2026-01-12;Active
+SUP-0137;Prairie Metal Packaging Pty Ltd;Metal Packaging (Cans & Ends);Manufacturer;CNT-019;CIT-114;AUD;Net 45;27;Strategic;FSSC 22000 (Packaging);2022-07-29;2027-04-18;Active
+SUP-0138;Estrela Flexible Packaging Ltda.;Flexible Packaging;Manufacturer;CNT-004;CIT-020;BRL;Net 90;33;Approved;BRCGS Packaging;2023-06-05;2028-08-05;Active
+SUP-0139;La Estrella Converting S.A. de C.V.;Flexible Packaging;Distributor;CNT-003;CIT-014;MXN;Net 45;21;Strategic;BRCGS Packaging;2024-10-04;2028-05-31;Active
+SUP-0140;Westfield Converting Pty Ltd;Flexible Packaging;Manufacturer;CNT-019;CIT-114;AUD;Net 60;26;Preferred;ISO 9001;2023-12-28;2027-09-10;Active
+SUP-0141;Oranje Converting B.V.;Flexible Packaging;Manufacturer;CNT-008;CIT-048;EUR;Net 30;34;Approved;ISO 9001;2022-04-27;2027-08-30;Active
+SUP-0142;Westfield Flexible Packaging Ltd.;Flexible Packaging;Manufacturer;CNT-002;CIT-011;CAD;Net 60;24;Approved;ISO 9001;2024-01-13;2028-06-22;Blocked
+SUP-0143;Al Rehman Flexible Packaging (Pvt.) Ltd.;Flexible Packaging;Manufacturer;CNT-016;CIT-091;PKR;Net 30;19;Approved;FSSC 22000 (Packaging);2022-12-14;2028-02-26;Active
+SUP-0144;Delta Flexible Packaging Co. Ltd.;Flexible Packaging;Manufacturer;CNT-013;CIT-077;SAR;Net 45;27;Approved;ISO 9001;2020-06-04;2028-07-19;Active
+SUP-0145;Mazowsze Converting Sp. z o.o.;Flexible Packaging;Manufacturer;CNT-010;CIT-057;PLN;Net 45;31;Strategic;BRCGS Packaging;2024-11-03;2026-06-14;Active
+SUP-0146;Don Pepe Flexible Packaging S.L.;Flexible Packaging;Manufacturer;CNT-009;CIT-049;EUR;Net 45;16;Strategic;FSSC 22000 (Packaging);2024-03-15;2028-12-31;Active
+SUP-0147;Al Amal Converting LLC;Flexible Packaging;Manufacturer;CNT-014;CIT-084;AED;Net 30;29;Approved;BRCGS Packaging;2021-02-12;2028-09-07;Active
+SUP-0148;La Esperanza Flexible Packaging S.R.L.;Flexible Packaging;Manufacturer;CNT-005;CIT-028;ARS;Net 30;30;Strategic;ISO 9001;2021-06-12;2028-02-20;Active
+SUP-0149;Ubuntu Flexible Packaging (Pty) Ltd;Flexible Packaging;Distributor;CNT-020;CIT-115;USD;Net 45;16;Preferred;ISO 9001;2020-09-28;2028-01-22;Active
+SUP-0150;Toros Flexible Packaging A.S.;Flexible Packaging;Manufacturer;CNT-011;CIT-066;TRY;Net 30;19;Approved;BRCGS Packaging;2022-04-01;2026-11-11;Active
+SUP-0151;Prairie Films & Laminates Inc.;Flexible Packaging;Manufacturer;CNT-001;CIT-006;USD;Net 45;20;Preferred;ISO 9001;2024-03-04;2026-11-09;Active
+SUP-0152;Om Sai Flexible Packaging Pvt. Ltd.;Flexible Packaging;Distributor;CNT-015;CIT-090;USD;Net 90;19;Strategic;ISO 9001;2023-10-23;2025-05-07;Expired
+SUP-0153;Huamei Flexible Packaging Co., Ltd.;Flexible Packaging;Manufacturer;CNT-017;CIT-097;CNY;Net 90;34;Preferred;FSSC 22000 (Packaging);2019-09-20;2027-12-24;Active
+SUP-0154;Santa Fe Flexible Packaging S.A.S.;Flexible Packaging;Manufacturer;CNT-006;CIT-034;USD;Net 60;25;Approved;BRCGS Packaging;2023-12-18;2027-01-18;Active
+SUP-0155;Al Yasmeen Flexible Packaging S.A.E.;Flexible Packaging;Distributor;CNT-012;CIT-072;EGP;Net 30;21;Approved;ISO 9001;2022-10-19;2026-02-11;Active
+SUP-0156;Lanna Converting Co., Ltd.;Flexible Packaging;Distributor;CNT-018;CIT-105;THB;Net 45;35;Preferred;ISO 9001;2024-09-30;2028-12-06;Active
+SUP-0157;Maple Leaf Converting Ltd;Flexible Packaging;Distributor;CNT-007;CIT-037;GBP;Net 30;35;Preferred;ISO 9001;2022-08-03;2026-04-20;Active
+SUP-0158;Rehmat Carton Industries (Pvt.) Ltd.;Paper & Corrugated Packaging;Manufacturer;CNT-016;CIT-094;USD;Net 45;6;Approved;BRCGS Packaging;2023-10-09;2028-08-13;Active
+SUP-0159;Krishna Paper & Board Pvt. Ltd.;Paper & Corrugated Packaging;Manufacturer;CNT-015;CIT-090;INR;Net 30;14;Preferred;ISO 9001;2020-03-23;2026-11-21;Active
+SUP-0160;Oakwood Corrugated Boxes Ltd.;Paper & Corrugated Packaging;Manufacturer;CNT-002;CIT-008;CAD;Net 60;8;Strategic;FSSC 22000 (Packaging);2019-10-04;2026-03-22;Active
+SUP-0161;Gunes Corrugated Boxes A.S.;Paper & Corrugated Packaging;Manufacturer;CNT-011;CIT-066;TRY;Net 45;5;Strategic;FSSC 22000 (Packaging);2022-01-26;2025-05-13;Expired
+SUP-0162;La Estrella Paper & Board S.L.;Paper & Corrugated Packaging;Manufacturer;CNT-009;CIT-054;EUR;Net 60;13;Approved;ISO 9001;2024-05-10;2026-04-11;Active
+SUP-0163;Het Anker Corrugated Boxes B.V.;Paper & Corrugated Packaging;Manufacturer;CNT-008;CIT-047;USD;Net 60;9;Preferred;ISO 9001;2020-10-13;2028-04-06;Under Review
+SUP-0164;Al Manar Carton Industries LLC;Paper & Corrugated Packaging;Manufacturer;CNT-014;CIT-084;USD;Net 30;5;Approved;BRCGS Packaging;2023-01-12;2027-08-15;Active
+SUP-0165;Don Pepe Corrugated Boxes S.R.L.;Paper & Corrugated Packaging;Manufacturer;CNT-005;CIT-029;ARS;Net 90;12;Preferred;ISO 9001;2022-09-08;2026-01-27;Active
+SUP-0166;Tianhe Paper & Board Co., Ltd.;Paper & Corrugated Packaging;Manufacturer;CNT-017;CIT-100;CNY;Net 30;8;Approved;BRCGS Packaging;2021-05-02;2026-10-08;Active
+SUP-0167;Al Amal Corrugated Boxes Co. Ltd.;Paper & Corrugated Packaging;Manufacturer;CNT-013;CIT-074;SAR;Net 45;14;Preferred;FSSC 22000 (Packaging);2019-10-06;2027-01-21;Active
+SUP-0168;Wisla Corrugated Boxes Sp. z o.o.;Paper & Corrugated Packaging;Manufacturer;CNT-010;CIT-057;USD;Net 90;14;Approved;FSSC 22000 (Packaging);2023-08-30;2026-06-13;Active
+SUP-0169;Lakeside Paper & Board Pty Ltd;Paper & Corrugated Packaging;Distributor;CNT-019;CIT-110;AUD;Net 60;15;Approved;ISO 9001;2019-04-08;2025-09-11;Expired
+SUP-0170;Harbour Corrugated Boxes Ltd;Paper & Corrugated Packaging;Manufacturer;CNT-007;CIT-040;GBP;Net 90;7;Approved;FSSC 22000 (Packaging);2023-10-23;2027-07-14;Active
+SUP-0171;Chao Phraya Carton Industries Co., Ltd.;Paper & Corrugated Packaging;Manufacturer;CNT-018;CIT-103;THB;Net 45;14;Approved;FSSC 22000 (Packaging);2020-01-19;2028-04-12;Active
+SUP-0172;Hilltop Paper & Board Inc.;Paper & Corrugated Packaging;Manufacturer;CNT-001;CIT-003;USD;Net 30;11;Strategic;FSSC 22000 (Packaging);2021-02-23;2026-05-03;Active
+SUP-0173;La Esperanza Corrugated Boxes S.A. de C.V.;Paper & Corrugated Packaging;Distributor;CNT-003;CIT-014;MXN;Net 45;9;Approved;ISO 9001;2023-02-24;2027-04-17;Active
+SUP-0174;Sierra Verde Carton Industries S.A.S.;Paper & Corrugated Packaging;Manufacturer;CNT-006;CIT-036;COP;Net 45;15;Approved;FSSC 22000 (Packaging);2022-03-11;2027-06-12;Active
+SUP-0175;Sol Nascente Corrugated Boxes Ltda.;Paper & Corrugated Packaging;Manufacturer;CNT-004;CIT-024;BRL;Net 60;11;Preferred;FSSC 22000 (Packaging);2023-06-27;2028-08-22;Active
+SUP-0176;Protea Corrugated Boxes (Pty) Ltd;Paper & Corrugated Packaging;Manufacturer;CNT-020;CIT-116;ZAR;Net 45;13;Approved;FSSC 22000 (Packaging);2020-01-12;2027-04-06;Active
+SUP-0177;Al Nour Paper & Board S.A.E.;Paper & Corrugated Packaging;Manufacturer;CNT-012;CIT-068;EGP;Net 45;10;Preferred;FSSC 22000 (Packaging);2019-07-05;2028-12-09;Active
+SUP-0178;Al Shorouk Printing Solutions S.A.E.;Labels & Printing;Manufacturer;CNT-012;CIT-068;EGP;Net 30;25;Conditional;ISO 9001;2019-10-30;2026-02-21;Active
+SUP-0179;Al Manar Printing Solutions S.A.E.;Labels & Printing;Manufacturer;CNT-012;CIT-071;EGP;Net 60;12;Preferred;BRCGS Packaging;2022-04-29;2028-06-13;Active
+SUP-0180;Huaxing Labels & Print Co., Ltd.;Labels & Printing;Manufacturer;CNT-017;CIT-100;CNY;Net 90;19;Approved;BRCGS Packaging;2023-06-21;2027-08-21;Active
+SUP-0181;Lale Labels & Print A.S.;Labels & Printing;Distributor;CNT-011;CIT-064;USD;Net 90;17;Approved;ISO 9001;2023-03-03;2026-07-12;Active
+SUP-0182;Oranje Labels & Print B.V.;Labels & Printing;Manufacturer;CNT-008;CIT-048;USD;Net 60;22;Strategic;ISO 9001;2022-11-30;2027-01-28;Active
+SUP-0183;Oakwood Printing Solutions Inc.;Labels & Printing;Manufacturer;CNT-001;CIT-006;USD;Net 45;20;Strategic;BRCGS Packaging;2022-06-01;2028-02-28;Active
+SUP-0184;Huaxing Printing Solutions Co., Ltd.;Labels & Printing;Manufacturer;CNT-017;CIT-097;CNY;Net 30;16;Approved;FSSC 22000 (Packaging);2023-03-15;2027-02-28;Active
+SUP-0185;Kalahari Printing Solutions (Pty) Ltd;Labels & Printing;Manufacturer;CNT-020;CIT-117;ZAR;Net 45;10;Strategic;ISO 9001;2022-10-12;2026-06-13;Active
+SUP-0186;Al Yasmeen Printing Solutions S.A.E.;Labels & Printing;Manufacturer;CNT-012;CIT-067;EGP;Net 90;17;Strategic;ISO 9001;2019-05-11;2028-09-07;Active
+SUP-0187;Anadolu Printing Solutions A.S.;Labels & Printing;Distributor;CNT-011;CIT-065;TRY;Net 60;20;Preferred;ISO 9001;2019-09-19;2027-07-06;Active
+SUP-0188;Ege Technical Services & Chemicals A.S.;MRO & Chemicals;Manufacturer;CNT-011;CIT-063;TRY;Net 45;12;Approved;ISO 9001 / ISO 14001;2023-06-07;2028-09-24;Under Review
+SUP-0189;Santa Fe Technical Services & Chemicals S.R.L.;MRO & Chemicals;Distributor;CNT-005;CIT-029;ARS;Net 45;19;Approved;ISO 9001 / ISO 14001;2019-04-05;2028-08-14;Active
+SUP-0190;Estrela Industrial Supplies Ltda.;MRO & Chemicals;Manufacturer;CNT-004;CIT-024;BRL;Net 60;13;Approved;ISO 9001 / ISO 14001;2022-06-05;2028-06-06;Active
+SUP-0191;Harbour Industrial Supplies Inc.;MRO & Chemicals;Manufacturer;CNT-001;CIT-006;USD;Net 30;7;Approved;ISO 9001 / ISO 14001;2023-09-09;2027-09-05;Active
+SUP-0192;La Central Technical Services & Chemicals S.A.S.;MRO & Chemicals;Manufacturer;CNT-006;CIT-035;COP;Net 45;10;Approved;ISO 9001 / ISO 14001;2022-01-13;2028-11-03;Active
+SUP-0193;Rio Grande MRO Solutions S.A. de C.V.;MRO & Chemicals;Manufacturer;CNT-003;CIT-017;USD;Net 45;19;Preferred;ISO 9001 / ISO 14001;2022-07-10;2026-12-01;Active
+SUP-0194;Oranje Industrial Supplies B.V.;MRO & Chemicals;Distributor;CNT-008;CIT-045;EUR;Net 45;6;Strategic;ISO 9001 / ISO 14001;2019-05-21;2028-08-28;Active
+SUP-0195;Oakwood Industrial Supplies Pty Ltd;MRO & Chemicals;Manufacturer;CNT-019;CIT-112;AUD;Net 60;14;Approved;ISO 9001 / ISO 14001;2021-07-14;2028-12-29;Active
+SUP-0196;Royal MRO Solutions Pvt. Ltd.;MRO & Chemicals;Manufacturer;CNT-015;CIT-086;INR;Net 60;15;Strategic;ISO 9001 / ISO 14001;2021-10-23;2026-01-22;Active
+SUP-0197;Sunrise Technical Services & Chemicals Inc.;MRO & Chemicals;Manufacturer;CNT-001;CIT-003;USD;Net 45;20;Conditional;ISO 9001 / ISO 14001;2024-11-28;2027-03-17;Active
+SUP-0198;El Molino Industrial Supplies S.A.S.;MRO & Chemicals;Manufacturer;CNT-006;CIT-034;USD;Net 90;8;Approved;ISO 9001 / ISO 14001;2024-03-19;2028-04-04;Active
+SUP-0199;Ipe MRO Solutions Ltda.;MRO & Chemicals;Manufacturer;CNT-004;CIT-019;BRL;Net 45;17;Preferred;ISO 9001 / ISO 14001;2021-07-12;2027-10-04;Active
+SUP-0200;Tianhe Technical Services & Chemicals Co., Ltd.;MRO & Chemicals;Manufacturer;CNT-017;CIT-098;CNY;Net 60;6;Preferred;ISO 9001 / ISO 14001;2023-11-29;2026-11-28;Active

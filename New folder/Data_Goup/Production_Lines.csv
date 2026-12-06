@@ -1,0 +1,61 @@
+Production_Line_ID;Factory_ID;Line_Name;Line_Type;Product_Category;Design_Capacity_Units_per_Hour;Shifts_per_Day;Commissioning_Year;Automation_Level;OEE_Target_Pct;Line_Supervisor_Employee_ID;Line_Status
+LIN-001;FAC-001;Dallas Potato Chips Fryer L1;Potato Chips Fryer Line;Convenient Foods;23900;3;2008;Semi-Automated;0.759;EMP-0009;Active
+LIN-002;FAC-001;Dallas Tortilla & Corn Chips L2;Tortilla & Corn Chips Line;Convenient Foods;15700;3;2012;Fully Automated;0.722;EMP-0010;Active
+LIN-003;FAC-001;Dallas Isotonic Hot-Fill L3;Isotonic Hot-Fill Line;Beverages;18800;3;2019;Semi-Automated;0.815;EMP-0009;Active
+LIN-004;FAC-002;Peterborough Dry Foods Milling & Packing L1;Dry Foods Milling & Packing Line;Convenient Foods;7700;2;2016;Fully Automated;0.782;EMP-0025;Active
+LIN-005;FAC-002;Peterborough Cereal Extrusion & Packing L2;Cereal Extrusion & Packing Line;Convenient Foods;6100;2;2013;Fully Automated;0.841;EMP-0026;Active
+LIN-006;FAC-002;Peterborough Potato Chips Fryer L3;Potato Chips Fryer Line;Convenient Foods;21100;3;2017;Fully Automated;0.779;EMP-0025;Active
+LIN-007;FAC-003;Toluca Potato Chips Fryer L1;Potato Chips Fryer Line;Convenient Foods;23100;3;2023;Semi-Automated;0.82;EMP-0041;Active
+LIN-008;FAC-003;Toluca Tortilla & Corn Chips L2;Tortilla & Corn Chips Line;Convenient Foods;13200;3;2008;Fully Automated;0.836;EMP-0042;Active
+LIN-009;FAC-003;Toluca Extruded & Popped Snacks L3;Extruded & Popped Snacks Line;Convenient Foods;15800;3;2011;Semi-Automated;0.845;EMP-0041;Active
+LIN-010;FAC-004;Sorocaba Potato Chips Fryer L1;Potato Chips Fryer Line;Convenient Foods;24000;3;2018;Fully Automated;0.822;EMP-0057;Active
+LIN-011;FAC-004;Sorocaba Extruded & Popped Snacks L2;Extruded & Popped Snacks Line;Convenient Foods;10900;3;2011;Semi-Automated;0.822;EMP-0058;Active
+LIN-012;FAC-004;Sorocaba Dry Foods Milling & Packing L3;Dry Foods Milling & Packing Line;Convenient Foods;6300;2;2022;Semi-Automated;0.787;EMP-0057;Active
+LIN-013;FAC-005;Mar del Plata PET CSD Bottling L1;PET CSD Bottling Line;Beverages;33600;3;2016;Fully Automated;0.808;EMP-0073;Active
+LIN-014;FAC-005;Mar del Plata Potato Chips Fryer L2;Potato Chips Fryer Line;Convenient Foods;12600;3;2015;Fully Automated;0.764;EMP-0074;Active
+LIN-015;FAC-005;Mar del Plata Isotonic Hot-Fill L3;Isotonic Hot-Fill Line;Beverages;23100;3;2018;Semi-Automated;0.751;EMP-0073;Active
+LIN-016;FAC-006;Cali Potato Chips Fryer L1;Potato Chips Fryer Line;Convenient Foods;14800;3;2017;Semi-Automated;0.736;EMP-0089;Active
+LIN-017;FAC-006;Cali Tortilla & Corn Chips L2;Tortilla & Corn Chips Line;Convenient Foods;15200;3;2009;Fully Automated;0.71;EMP-0090;Active
+LIN-018;FAC-006;Cali Extruded & Popped Snacks L3;Extruded & Popped Snacks Line;Convenient Foods;11800;3;2010;Fully Automated;0.808;EMP-0089;Active
+LIN-019;FAC-007;Leicester Potato Chips Fryer L1;Potato Chips Fryer Line;Convenient Foods;23800;3;2022;Fully Automated;0.811;EMP-0105;Active
+LIN-020;FAC-007;Leicester Tortilla & Corn Chips L2;Tortilla & Corn Chips Line;Convenient Foods;16200;3;2019;Semi-Automated;0.746;EMP-0106;Active
+LIN-021;FAC-007;Leicester Extruded & Popped Snacks L3;Extruded & Popped Snacks Line;Convenient Foods;16800;3;2015;Semi-Automated;0.749;EMP-0105;Active
+LIN-022;FAC-008;Alkmaar Potato Chips Fryer L1;Potato Chips Fryer Line;Convenient Foods;22900;3;2012;Fully Automated;0.789;EMP-0121;Active
+LIN-023;FAC-008;Alkmaar Extruded & Popped Snacks L2;Extruded & Popped Snacks Line;Convenient Foods;12900;3;2009;Fully Automated;0.829;EMP-0122;Active
+LIN-024;FAC-008;Alkmaar Tortilla & Corn Chips L3;Tortilla & Corn Chips Line;Convenient Foods;12400;3;2014;Semi-Automated;0.78;EMP-0121;Active
+LIN-025;FAC-009;Seville PET CSD Bottling L1;PET CSD Bottling Line;Beverages;26000;3;2019;Fully Automated;0.744;EMP-0137;Active
+LIN-026;FAC-009;Seville Can Filling L2;Can Filling Line;Beverages;58900;3;2023;Fully Automated;0.781;EMP-0138;Active
+LIN-027;FAC-009;Seville Isotonic Hot-Fill L3;Isotonic Hot-Fill Line;Beverages;22500;3;2012;Semi-Automated;0.838;EMP-0137;Active
+LIN-028;FAC-010;Poznan Potato Chips Fryer L1;Potato Chips Fryer Line;Convenient Foods;12400;3;2014;Semi-Automated;0.833;EMP-0153;Active
+LIN-029;FAC-010;Poznan Extruded & Popped Snacks L2;Extruded & Popped Snacks Line;Convenient Foods;11000;3;2017;Fully Automated;0.743;EMP-0154;Active
+LIN-030;FAC-010;Poznan PET CSD Bottling L3;PET CSD Bottling Line;Beverages;33000;3;2015;Semi-Automated;0.708;EMP-0153;Active
+LIN-031;FAC-011;Kocaeli PET CSD Bottling L1;PET CSD Bottling Line;Beverages;35800;3;2023;Fully Automated;0.726;EMP-0169;Active
+LIN-032;FAC-011;Kocaeli Can Filling L2;Can Filling Line;Beverages;56400;3;2009;Semi-Automated;0.705;EMP-0170;Active
+LIN-033;FAC-011;Kocaeli Potato Chips Fryer L3;Potato Chips Fryer Line;Convenient Foods;15400;3;2018;Fully Automated;0.848;EMP-0169;Active
+LIN-034;FAC-012;6th of October City Potato Chips Fryer L1;Potato Chips Fryer Line;Convenient Foods;21900;3;2010;Semi-Automated;0.805;EMP-0185;Active
+LIN-035;FAC-012;6th of October City Extruded & Popped Snacks L2;Extruded & Popped Snacks Line;Convenient Foods;10900;3;2018;Fully Automated;0.714;EMP-0186;Active
+LIN-036;FAC-012;6th of October City PET CSD Bottling L3;PET CSD Bottling Line;Beverages;30600;3;2018;Semi-Automated;0.797;EMP-0185;Active
+LIN-037;FAC-013;Riyadh PET CSD Bottling L1;PET CSD Bottling Line;Beverages;28900;3;2006;Fully Automated;0.806;EMP-0201;Active
+LIN-038;FAC-013;Riyadh Can Filling L2;Can Filling Line;Beverages;40800;3;2021;Semi-Automated;0.751;EMP-0202;Active
+LIN-039;FAC-013;Riyadh Water Bottling L3;Water Bottling Line;Beverages;38400;3;2006;Fully Automated;0.724;EMP-0201;Active
+LIN-040;FAC-014;Dubai PET CSD Bottling L1;PET CSD Bottling Line;Beverages;32900;3;2011;Fully Automated;0.759;EMP-0217;Active
+LIN-041;FAC-014;Dubai Water Bottling L2;Water Bottling Line;Beverages;37400;3;2012;Semi-Automated;0.823;EMP-0218;Active
+LIN-042;FAC-014;Dubai Can Filling L3;Can Filling Line;Beverages;57800;3;2020;Fully Automated;0.723;EMP-0217;Active
+LIN-043;FAC-015;Ludhiana Potato Chips Fryer L1;Potato Chips Fryer Line;Convenient Foods;20400;3;2007;Fully Automated;0.718;EMP-0233;Active
+LIN-044;FAC-015;Ludhiana Extruded & Popped Snacks L2;Extruded & Popped Snacks Line;Convenient Foods;18000;3;2022;Semi-Automated;0.727;EMP-0234;Active
+LIN-045;FAC-015;Ludhiana PET CSD Bottling L3;PET CSD Bottling Line;Beverages;31900;3;2015;Fully Automated;0.746;EMP-0233;Active
+LIN-046;FAC-016;Lahore Potato Chips Fryer L1;Potato Chips Fryer Line;Convenient Foods;21100;3;2019;Fully Automated;0.733;EMP-0249;Active
+LIN-047;FAC-016;Lahore Extruded & Popped Snacks L2;Extruded & Popped Snacks Line;Convenient Foods;10200;3;2017;Semi-Automated;0.702;EMP-0250;Active
+LIN-048;FAC-016;Lahore PET CSD Bottling L3;PET CSD Bottling Line;Beverages;30600;3;2010;Semi-Automated;0.733;EMP-0249;Active
+LIN-049;FAC-017;Foshan Potato Chips Fryer L1;Potato Chips Fryer Line;Convenient Foods;19400;3;2019;Fully Automated;0.814;EMP-0265;Active
+LIN-050;FAC-017;Foshan Extruded & Popped Snacks L2;Extruded & Popped Snacks Line;Convenient Foods;16700;3;2012;Semi-Automated;0.752;EMP-0266;Active
+LIN-051;FAC-017;Foshan PET CSD Bottling L3;PET CSD Bottling Line;Beverages;20200;3;2014;Fully Automated;0.812;EMP-0265;Active
+LIN-052;FAC-018;Ayutthaya PET CSD Bottling L1;PET CSD Bottling Line;Beverages;25300;3;2012;Fully Automated;0.721;EMP-0281;Active
+LIN-053;FAC-018;Ayutthaya Can Filling L2;Can Filling Line;Beverages;52200;3;2010;Semi-Automated;0.765;EMP-0282;Active
+LIN-054;FAC-018;Ayutthaya Potato Chips Fryer L3;Potato Chips Fryer Line;Convenient Foods;14400;3;2022;Fully Automated;0.705;EMP-0281;Active
+LIN-055;FAC-019;Melbourne Potato Chips Fryer L1;Potato Chips Fryer Line;Convenient Foods;16800;3;2015;Semi-Automated;0.83;EMP-0297;Active
+LIN-056;FAC-019;Melbourne Extruded & Popped Snacks L2;Extruded & Popped Snacks Line;Convenient Foods;17000;3;2011;Semi-Automated;0.838;EMP-0298;Active
+LIN-057;FAC-019;Melbourne Tortilla & Corn Chips L3;Tortilla & Corn Chips Line;Convenient Foods;17800;3;2023;Fully Automated;0.789;EMP-0297;Active
+LIN-058;FAC-020;Johannesburg Potato Chips Fryer L1;Potato Chips Fryer Line;Convenient Foods;15000;3;2014;Semi-Automated;0.726;EMP-0313;Active
+LIN-059;FAC-020;Johannesburg Extruded & Popped Snacks L2;Extruded & Popped Snacks Line;Convenient Foods;14700;3;2011;Semi-Automated;0.735;EMP-0314;Active
+LIN-060;FAC-020;Johannesburg Tortilla & Corn Chips L3;Tortilla & Corn Chips Line;Convenient Foods;17900;3;2017;Semi-Automated;0.729;EMP-0313;Active
